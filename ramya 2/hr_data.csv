@@ -1,0 +1,1501 @@
+EmployeeID,Name,Gender,Department,Role,DateJoined,DateLeft,Attrition,Salary,PerformanceScore,SatisfactionScore,RecruitmentSource,WorkLifeBalance,TrainingTimesLastYear
+EMP-10000,Patricia Smith,Female,Engineering,DevOps Engineer,2021-03-09,2023-08-20,Yes,72483,4,5,LinkedIn,1,0
+EMP-10001,John Brown,Male,Finance,Finance Manager,2020-03-23,,No,109308,3,4,Website,2,3
+EMP-10002,Charles Jones,Male,Engineering,Engineering Manager,2022-11-23,,No,113238,3,5,Referral,1,3
+EMP-10003,Patricia Garcia,Female,Finance,Financial Analyst,2020-05-14,,No,77615,3,5,Career Fair,3,6
+EMP-10004,Karen Garcia,Male,Operations,Operations Analyst,2020-05-22,,No,48829,4,5,Indeed,1,3
+EMP-10005,William Davis,Female,Engineering,Data Scientist,2023-01-08,,No,68829,4,4,Indeed,1,4
+EMP-10006,Jennifer Rodriguez,Male,Engineering,Engineering Manager,2023-03-24,,No,117896,5,4,Referral,3,6
+EMP-10007,Mary Brown,Male,HR,Recruiter,2022-04-11,,No,53837,3,5,LinkedIn,3,1
+EMP-10008,Jessica Miller,Female,Engineering,Data Scientist,2021-03-09,,No,67652,4,4,Indeed,4,4
+EMP-10009,Richard Garcia,Male,Engineering,Engineering Manager,2020-10-09,2024-09-01,Yes,112712,4,3,LinkedIn,4,4
+EMP-10010,John Miller,Female,Finance,Financial Analyst,2024-07-01,2024-11-25,Yes,67682,5,5,Referral,3,6
+EMP-10011,David Johnson,Female,Marketing,Marketing Coordinator,2023-11-10,,No,47671,5,5,LinkedIn,2,4
+EMP-10012,Patricia Jones,Male,Engineering,Data Scientist,2021-05-16,,No,71209,5,5,Website,3,3
+EMP-10013,James Johnson,Female,HR,HR Specialist,2020-06-28,2023-04-19,Yes,40433,4,5,Indeed,1,6
+EMP-10014,Sarah Williams,Male,Operations,Operations Manager,2024-09-04,,No,81375,3,5,Indeed,2,4
+EMP-10015,Michael Jones,Female,Operations,Operations Manager,2023-09-23,2023-11-13,Yes,87188,3,3,Website,2,4
+EMP-10016,Linda Smith,Male,Operations,Operations Analyst,2021-12-12,2023-05-13,Yes,44935,5,5,LinkedIn,3,5
+EMP-10017,Jessica Brown,Male,Operations,Operations Manager,2022-01-24,2024-07-24,Yes,91571,4,3,Career Fair,3,3
+EMP-10018,Susan Davis,Male,Operations,Operations Analyst,2020-07-07,2021-09-02,Yes,45459,4,5,Career Fair,2,4
+EMP-10019,Joseph Williams,Female,Engineering,Data Scientist,2023-12-08,,No,62938,4,2,Indeed,1,0
+EMP-10020,Sarah Smith,Male,Engineering,DevOps Engineer,2023-06-16,,No,77328,3,5,Career Fair,2,3
+EMP-10021,James Miller,Female,Marketing,Content Strategist,2023-08-07,2024-04-15,Yes,48871,4,4,Website,1,4
+EMP-10022,Sarah Smith,Female,Sales,Sales Representative,2024-12-19,,No,50337,3,5,Career Fair,1,6
+EMP-10023,Jennifer Johnson,Male,Operations,Operations Analyst,2023-06-08,,No,42876,5,4,LinkedIn,1,4
+EMP-10024,John Miller,Female,HR,HR Specialist,2025-09-11,,No,47278,3,4,Referral,3,3
+EMP-10025,David Johnson,Male,Marketing,Marketing Manager,2024-10-15,2025-05-11,Yes,90554,2,3,LinkedIn,1,1
+EMP-10026,Barbara Jones,Male,Marketing,Marketing Manager,2025-12-25,,No,84245,3,5,Referral,1,5
+EMP-10027,Sarah Jones,Male,Engineering,Data Scientist,2020-12-24,,No,71878,4,3,LinkedIn,2,5
+EMP-10028,David Brown,Female,Finance,Financial Analyst,2022-02-19,2022-03-28,Yes,66996,2,4,LinkedIn,3,6
+EMP-10029,Robert Jones,Male,Operations,Operations Manager,2024-09-10,,No,88541,3,2,Career Fair,2,4
+EMP-10030,Mary Garcia,Male,Marketing,Marketing Coordinator,2020-05-09,,No,46991,3,5,Referral,1,2
+EMP-10031,Michael Brown,Male,HR,HR Manager,2023-06-16,,No,99261,4,5,Website,2,6
+EMP-10032,Jennifer Miller,Male,Engineering,Data Scientist,2023-07-03,2023-09-10,Yes,69932,3,5,Indeed,4,1
+EMP-10033,Michael Davis,Female,HR,HR Specialist,2021-11-23,,No,44711,4,4,LinkedIn,1,6
+EMP-10034,William Garcia,Female,Operations,Operations Manager,2020-03-26,,No,94112,4,3,LinkedIn,3,0
+EMP-10035,Patricia Martinez,Female,HR,HR Manager,2022-09-01,,No,83895,3,4,Career Fair,2,2
+EMP-10036,Mary Miller,Male,Finance,Finance Manager,2025-11-03,,No,111044,3,2,Indeed,3,4
+EMP-10037,David Johnson,Female,Finance,Financial Analyst,2025-09-02,,No,60201,3,4,Career Fair,2,3
+EMP-10038,Richard Williams,Female,Marketing,Marketing Manager,2020-01-02,,No,83359,3,4,Referral,3,3
+EMP-10039,Joseph Davis,Male,Finance,Financial Analyst,2021-06-11,,No,70984,3,4,LinkedIn,1,6
+EMP-10040,Linda Jones,Male,Engineering,DevOps Engineer,2020-03-16,,No,73692,3,4,LinkedIn,1,3
+EMP-10041,Susan Martinez,Male,Operations,Operations Manager,2024-03-15,2024-08-01,Yes,90856,3,4,Career Fair,4,1
+EMP-10042,Jennifer Rodriguez,Female,Sales,Account Executive,2022-02-13,,No,49421,3,5,LinkedIn,3,6
+EMP-10043,Joseph Martinez,Female,Finance,Financial Analyst,2021-05-09,,No,68494,3,5,Career Fair,3,6
+EMP-10044,Thomas Davis,Male,HR,Recruiter,2020-08-28,,No,42607,3,3,Referral,1,1
+EMP-10045,Robert Brown,Female,Operations,Operations Analyst,2021-10-26,,No,46400,3,3,LinkedIn,1,1
+EMP-10046,Susan Miller,Male,Finance,Financial Analyst,2024-01-21,,No,67696,5,3,LinkedIn,4,4
+EMP-10047,Sarah Martinez,Male,Marketing,Marketing Coordinator,2022-04-27,,No,55285,3,4,Career Fair,4,5
+EMP-10048,Jennifer Davis,Male,Finance,Finance Manager,2020-03-24,2025-02-11,Yes,111718,3,4,Career Fair,2,6
+EMP-10049,Joseph Williams,Male,HR,Recruiter,2022-10-14,,No,41184,3,3,Indeed,3,6
+EMP-10050,Susan Jones,Male,Marketing,Marketing Coordinator,2024-08-02,,No,51620,5,3,LinkedIn,1,6
+EMP-10051,James Brown,Male,Sales,Account Executive,2021-04-18,,No,48074,2,4,Indeed,2,3
+EMP-10052,William Garcia,Male,Finance,Finance Manager,2020-12-21,2022-10-20,Yes,106615,5,2,Indeed,4,3
+EMP-10053,Michael Johnson,Male,Sales,Account Executive,2022-07-25,,No,53058,4,5,Website,1,2
+EMP-10054,Sarah Miller,Female,Sales,Account Executive,2025-07-04,,No,55154,1,4,Referral,4,2
+EMP-10055,Joseph Williams,Female,Engineering,Data Scientist,2025-03-28,,No,74656,4,4,Website,3,2
+EMP-10056,Linda Johnson,Female,Marketing,Marketing Coordinator,2023-12-14,2024-12-10,Yes,45803,3,4,Website,2,3
+EMP-10057,Michael Garcia,Female,HR,Recruiter,2025-01-26,,No,48453,3,4,Referral,2,5
+EMP-10058,Susan Davis,Male,Operations,Operations Manager,2025-06-29,2025-11-09,Yes,91656,3,1,Career Fair,2,2
+EMP-10059,Charles Garcia,Female,Finance,Finance Manager,2022-12-04,,No,114877,5,4,Career Fair,4,2
+EMP-10060,Elizabeth Jones,Male,Sales,Account Executive,2021-08-21,,No,47604,2,4,Referral,2,1
+EMP-10061,Michael Davis,Female,Operations,Operations Manager,2020-11-08,,No,89071,3,4,Indeed,2,2
+EMP-10062,Mary Smith,Female,Operations,Operations Analyst,2025-06-04,2025-11-03,Yes,44468,2,1,Career Fair,4,2
+EMP-10063,Jennifer Smith,Female,Marketing,Marketing Coordinator,2020-07-22,,No,44018,3,4,Career Fair,2,1
+EMP-10064,Charles Jones,Male,Engineering,Software Engineer,2024-09-29,,No,74062,3,5,Career Fair,4,3
+EMP-10065,Joseph Jones,Female,HR,HR Manager,2025-04-13,,No,96781,3,4,LinkedIn,2,5
+EMP-10066,Michael Jones,Male,Engineering,DevOps Engineer,2021-06-24,2024-11-21,Yes,69639,2,1,Website,4,2
+EMP-10067,Mary Brown,Female,Operations,Operations Manager,2025-12-24,,No,95017,2,3,Career Fair,2,3
+EMP-10068,Patricia Rodriguez,Male,Operations,Operations Analyst,2022-04-05,2025-07-13,Yes,51808,2,3,Indeed,3,3
+EMP-10069,Patricia Davis,Female,Operations,Operations Manager,2022-04-25,,No,86774,3,4,Website,4,5
+EMP-10070,David Martinez,Female,Sales,Sales Representative,2021-12-12,,No,51806,3,1,Website,3,4
+EMP-10071,Mary Williams,Female,Finance,Finance Manager,2023-10-05,,No,117690,3,4,Referral,4,0
+EMP-10072,Jessica Garcia,Female,HR,Recruiter,2025-09-13,,No,49820,4,3,LinkedIn,3,5
+EMP-10073,Richard Rodriguez,Male,Marketing,Marketing Coordinator,2022-09-04,,No,57823,3,5,Referral,1,5
+EMP-10074,Sarah Davis,Female,Sales,Sales Representative,2024-05-29,,No,36901,3,4,Referral,1,1
+EMP-10075,William Rodriguez,Male,HR,Recruiter,2025-12-09,,No,54109,2,5,Career Fair,2,5
+EMP-10076,Jennifer Jones,Male,Finance,Financial Analyst,2020-10-16,,No,70435,5,5,Indeed,1,5
+EMP-10077,Robert Davis,Female,Finance,Finance Manager,2022-04-29,,No,108504,4,5,Career Fair,2,3
+EMP-10078,Michael Martinez,Male,Sales,Sales Manager,2023-07-13,,No,90458,5,4,Referral,3,5
+EMP-10079,Elizabeth Martinez,Female,Engineering,Engineering Manager,2024-07-31,,No,100062,3,4,Career Fair,4,2
+EMP-10080,Michael Brown,Female,Engineering,Engineering Manager,2020-05-15,,No,108901,4,4,Referral,4,5
+EMP-10081,Robert Davis,Male,Engineering,Data Scientist,2020-11-07,2021-09-28,Yes,71785,2,5,Career Fair,4,6
+EMP-10082,Robert Johnson,Female,HR,Recruiter,2025-04-20,,No,57389,3,5,Career Fair,4,2
+EMP-10083,Jessica Rodriguez,Male,Finance,Accountant,2021-12-30,,No,67408,5,4,Referral,1,6
+EMP-10084,Patricia Davis,Male,Operations,Operations Manager,2020-03-30,2025-02-26,Yes,85957,3,2,LinkedIn,2,1
+EMP-10085,Thomas Miller,Male,Engineering,DevOps Engineer,2020-09-02,,No,67491,4,4,Website,2,1
+EMP-10086,Joseph Jones,Female,HR,HR Manager,2020-01-30,2025-02-11,Yes,94577,5,4,Career Fair,3,4
+EMP-10087,Elizabeth Miller,Female,Marketing,Content Strategist,2021-09-10,2023-10-15,Yes,51643,4,2,Career Fair,3,5
+EMP-10088,Elizabeth Smith,Female,HR,HR Specialist,2024-10-24,,No,47351,5,4,LinkedIn,3,6
+EMP-10089,Linda Martinez,Female,Engineering,DevOps Engineer,2025-04-13,,No,72566,4,4,Referral,2,5
+EMP-10090,Patricia Smith,Female,Marketing,Marketing Coordinator,2024-12-05,2025-08-04,Yes,50485,4,2,Referral,2,1
+EMP-10091,Robert Rodriguez,Female,Finance,Finance Manager,2022-04-26,,No,114843,3,5,Indeed,3,5
+EMP-10092,David Johnson,Female,Sales,Sales Representative,2021-12-01,,No,46489,5,5,Career Fair,4,0
+EMP-10093,William Rodriguez,Male,Marketing,Content Strategist,2025-09-21,,No,48361,3,5,Referral,1,5
+EMP-10094,Linda Davis,Male,Finance,Finance Manager,2022-10-16,,No,108039,3,2,Website,3,5
+EMP-10095,Susan Johnson,Male,Sales,Sales Representative,2022-08-03,,No,42682,2,3,Career Fair,4,3
+EMP-10096,Barbara Rodriguez,Female,Finance,Finance Manager,2021-04-25,,No,111480,4,5,Career Fair,3,0
+EMP-10097,Barbara Brown,Female,Marketing,Marketing Coordinator,2023-01-31,,No,51305,5,4,LinkedIn,3,0
+EMP-10098,Richard Jones,Male,Sales,Sales Manager,2020-10-11,2025-04-09,Yes,90025,3,4,Indeed,3,1
+EMP-10099,Robert Martinez,Male,Sales,Account Executive,2021-10-05,,No,48827,3,5,Website,2,6
+EMP-10100,Karen Smith,Female,Engineering,DevOps Engineer,2024-08-05,,No,62923,4,2,Referral,2,0
+EMP-10101,Barbara Brown,Female,Sales,Sales Representative,2022-04-04,2022-09-11,Yes,47896,2,4,LinkedIn,4,3
+EMP-10102,Barbara Rodriguez,Male,Marketing,Marketing Manager,2021-11-19,,No,88286,1,5,Website,3,3
+EMP-10103,James Smith,Female,Marketing,Content Strategist,2025-11-01,2025-12-06,Yes,45988,3,5,LinkedIn,3,4
+EMP-10104,Robert Johnson,Male,HR,HR Manager,2025-05-20,,No,89193,3,3,Website,3,3
+EMP-10105,Thomas Martinez,Female,Sales,Account Executive,2020-12-21,,No,52020,4,3,Website,2,3
+EMP-10106,David Davis,Female,Marketing,Marketing Manager,2020-10-22,,No,99430,3,4,Referral,2,5
+EMP-10107,Jessica Johnson,Male,Sales,Sales Representative,2023-09-03,2023-12-03,Yes,50872,4,4,LinkedIn,3,5
+EMP-10108,Patricia Miller,Female,Operations,Operations Manager,2020-06-08,,No,91287,3,4,Referral,2,1
+EMP-10109,Jessica Brown,Male,HR,HR Manager,2023-02-15,,No,89627,4,4,LinkedIn,1,4
+EMP-10110,William Smith,Male,HR,HR Manager,2022-08-17,2024-12-14,Yes,80406,3,3,Referral,1,1
+EMP-10111,James Johnson,Male,Marketing,Content Strategist,2023-11-10,,No,49867,3,3,Referral,1,0
+EMP-10112,Robert Williams,Male,Operations,Operations Analyst,2022-04-25,,No,50301,4,4,Career Fair,3,1
+EMP-10113,Thomas Johnson,Female,Marketing,Marketing Coordinator,2022-05-30,2024-09-15,Yes,62316,3,4,Website,1,0
+EMP-10114,Michael Jones,Male,Engineering,Data Scientist,2022-06-18,,No,69038,2,4,Referral,2,3
+EMP-10115,Sarah Brown,Female,Sales,Sales Manager,2020-05-11,,No,91507,1,5,Career Fair,4,4
+EMP-10116,Richard Miller,Female,Sales,Sales Manager,2020-03-05,,No,89826,3,5,Referral,3,0
+EMP-10117,Susan Johnson,Male,Marketing,Marketing Manager,2023-05-29,,No,84156,2,5,Website,2,2
+EMP-10118,Jennifer Johnson,Male,Finance,Finance Manager,2021-08-25,,No,115714,3,5,Referral,2,1
+EMP-10119,Patricia Williams,Female,Engineering,DevOps Engineer,2025-02-14,,No,73759,4,4,Indeed,4,3
+EMP-10120,Charles Martinez,Female,Operations,Operations Manager,2025-05-02,,No,93955,3,2,Referral,3,6
+EMP-10121,William Martinez,Male,HR,HR Manager,2020-08-18,2022-04-27,Yes,85453,3,1,Referral,1,5
+EMP-10122,John Martinez,Female,Marketing,Marketing Manager,2024-09-18,,No,97013,3,5,LinkedIn,3,4
+EMP-10123,Jessica Rodriguez,Male,Sales,Sales Manager,2020-11-17,,No,82990,5,2,Referral,1,1
+EMP-10124,Joseph Davis,Male,HR,Recruiter,2022-05-28,,No,52934,3,3,Career Fair,3,0
+EMP-10125,David Johnson,Female,HR,Recruiter,2025-08-01,,No,60952,4,3,Website,2,2
+EMP-10126,Elizabeth Miller,Male,Finance,Finance Manager,2020-09-20,,No,105047,3,4,Referral,2,5
+EMP-10127,Thomas Johnson,Female,Finance,Financial Analyst,2020-02-26,,No,67168,3,5,Referral,4,1
+EMP-10128,Linda Williams,Male,Sales,Sales Manager,2020-11-10,,No,90498,4,5,Website,1,5
+EMP-10129,David Martinez,Male,Finance,Financial Analyst,2021-04-24,,No,67482,3,4,Indeed,2,5
+EMP-10130,Joseph Smith,Female,HR,HR Manager,2022-01-07,,No,82246,3,5,Career Fair,2,4
+EMP-10131,Linda Jones,Female,Engineering,Data Scientist,2025-10-08,,No,70342,5,4,Website,4,4
+EMP-10132,Thomas Miller,Male,Engineering,DevOps Engineer,2022-02-15,,No,64688,3,5,LinkedIn,1,5
+EMP-10133,Thomas Johnson,Female,Sales,Sales Representative,2022-04-27,2023-08-24,Yes,52367,5,2,Career Fair,4,2
+EMP-10134,James Miller,Male,Marketing,Marketing Manager,2023-03-07,2024-02-26,Yes,85402,3,2,Indeed,1,6
+EMP-10135,David Williams,Male,Sales,Sales Manager,2024-01-07,,No,97749,4,4,Indeed,1,0
+EMP-10136,William Brown,Male,Finance,Finance Manager,2025-03-06,,No,106083,3,5,Website,1,0
+EMP-10137,Linda Miller,Female,Sales,Sales Representative,2024-04-01,,No,48389,3,4,Website,2,2
+EMP-10138,Susan Smith,Female,Engineering,Engineering Manager,2021-08-04,,No,114067,3,4,LinkedIn,1,3
+EMP-10139,Jessica Smith,Female,HR,Recruiter,2020-02-20,,No,43845,4,3,Referral,1,6
+EMP-10140,Charles Garcia,Male,Sales,Sales Manager,2024-08-23,,No,91137,4,3,Referral,4,5
+EMP-10141,Jessica Williams,Male,Sales,Account Executive,2023-11-22,2024-02-02,Yes,56535,3,1,LinkedIn,3,2
+EMP-10142,Thomas Miller,Female,HR,HR Specialist,2025-07-02,2025-10-24,Yes,41962,3,5,Indeed,3,0
+EMP-10143,Barbara Miller,Female,Operations,Operations Manager,2023-04-16,,No,90923,5,4,Referral,3,6
+EMP-10144,John Miller,Male,Marketing,Marketing Manager,2021-07-14,2023-04-10,Yes,91299,3,2,Website,3,3
+EMP-10145,Karen Miller,Male,Operations,Operations Manager,2022-12-28,2025-07-05,Yes,93909,1,5,Career Fair,3,5
+EMP-10146,Mary Johnson,Female,HR,HR Manager,2025-10-11,,No,83815,5,2,Indeed,4,0
+EMP-10147,Robert Johnson,Male,Operations,Operations Manager,2023-01-30,2025-09-07,Yes,83397,5,1,Career Fair,3,2
+EMP-10148,Joseph Johnson,Male,Finance,Financial Analyst,2023-05-21,2025-07-12,Yes,72609,3,3,Referral,2,3
+EMP-10149,Thomas Miller,Male,HR,Recruiter,2025-12-27,,No,51484,3,4,Career Fair,4,1
+EMP-10150,Patricia Williams,Male,Marketing,Marketing Coordinator,2023-10-14,,No,51252,4,5,LinkedIn,3,5
+EMP-10151,John Rodriguez,Female,HR,HR Specialist,2025-12-15,,No,51732,4,4,Indeed,2,6
+EMP-10152,Robert Brown,Female,Sales,Sales Manager,2024-09-17,,No,86599,3,5,Website,1,0
+EMP-10153,Elizabeth Miller,Female,Finance,Financial Analyst,2023-06-26,,No,71161,2,5,Website,4,3
+EMP-10154,Thomas Garcia,Male,Finance,Finance Manager,2024-12-31,,No,111465,4,2,Indeed,1,6
+EMP-10155,Patricia Rodriguez,Male,HR,HR Specialist,2021-05-18,,No,46428,5,3,Referral,3,6
+EMP-10156,John Jones,Male,Operations,Operations Manager,2021-01-23,,No,99328,3,2,Referral,2,1
+EMP-10157,Karen Martinez,Female,Finance,Accountant,2020-03-29,,No,72369,1,4,LinkedIn,2,6
+EMP-10158,Charles Miller,Male,Marketing,Marketing Manager,2024-08-22,,No,84043,3,3,Referral,4,2
+EMP-10159,Joseph Johnson,Male,Engineering,Engineering Manager,2023-07-15,2025-08-18,Yes,113282,3,3,Career Fair,3,5
+EMP-10160,Barbara Miller,Male,HR,HR Manager,2024-10-10,,No,85126,3,4,LinkedIn,2,1
+EMP-10161,Patricia Smith,Female,Marketing,Marketing Manager,2023-07-23,,No,93935,5,5,Indeed,3,1
+EMP-10162,Jennifer Davis,Female,Marketing,Content Strategist,2024-03-25,,No,55792,2,4,LinkedIn,2,1
+EMP-10163,Charles Garcia,Male,Sales,Sales Manager,2024-03-17,,No,85896,4,4,Website,1,6
+EMP-10164,Patricia Miller,Male,HR,HR Manager,2023-02-10,,No,94816,3,4,Career Fair,2,2
+EMP-10165,Sarah Jones,Male,Marketing,Marketing Manager,2023-10-31,,No,92063,3,5,Website,1,1
+EMP-10166,Patricia Miller,Female,HR,HR Manager,2023-02-09,,No,94110,3,4,Indeed,1,0
+EMP-10167,Robert Garcia,Female,Finance,Financial Analyst,2021-04-07,,No,79483,4,2,Website,3,1
+EMP-10168,Richard Martinez,Female,Finance,Financial Analyst,2024-04-25,,No,68773,3,4,Website,1,2
+EMP-10169,David Johnson,Female,Finance,Financial Analyst,2025-11-07,,No,66231,3,3,LinkedIn,2,5
+EMP-10170,Mary Martinez,Female,Engineering,Engineering Manager,2021-04-04,2021-06-11,Yes,105552,1,5,Indeed,4,2
+EMP-10171,Susan Williams,Female,Operations,Operations Analyst,2023-06-28,,No,45920,4,5,Website,1,5
+EMP-10172,Robert Rodriguez,Male,Finance,Financial Analyst,2025-08-19,,No,69614,3,3,Career Fair,3,4
+EMP-10173,Barbara Jones,Female,Engineering,DevOps Engineer,2022-05-16,,No,71705,3,5,Website,3,5
+EMP-10174,Michael Davis,Female,Marketing,Content Strategist,2024-10-07,,No,51383,3,4,Referral,4,6
+EMP-10175,Barbara Williams,Female,Sales,Sales Manager,2020-09-02,,No,94135,5,4,Referral,2,1
+EMP-10176,Sarah Jones,Female,Engineering,Software Engineer,2025-03-27,,No,70065,3,2,Website,2,5
+EMP-10177,Linda Smith,Male,Marketing,Content Strategist,2024-01-07,,No,57267,4,2,LinkedIn,2,3
+EMP-10178,Jessica Davis,Male,HR,Recruiter,2022-06-05,,No,48676,5,2,LinkedIn,1,1
+EMP-10179,Susan Williams,Male,Marketing,Content Strategist,2021-08-01,,No,63600,4,1,Referral,1,2
+EMP-10180,Elizabeth Davis,Female,Engineering,Engineering Manager,2022-04-27,,No,113128,4,3,Indeed,3,5
+EMP-10181,Jennifer Smith,Female,HR,HR Manager,2025-09-26,,No,85714,3,5,Indeed,4,4
+EMP-10182,David Johnson,Female,Operations,Operations Analyst,2021-07-28,2023-10-21,Yes,44645,3,5,Indeed,2,3
+EMP-10183,William Garcia,Female,Finance,Finance Manager,2024-11-14,,No,112412,3,4,LinkedIn,1,3
+EMP-10184,Elizabeth Williams,Female,Operations,Operations Manager,2025-11-14,,No,88882,3,5,LinkedIn,2,1
+EMP-10185,Robert Davis,Male,Marketing,Marketing Manager,2025-02-24,,No,93570,3,4,Referral,2,6
+EMP-10186,Linda Martinez,Male,Finance,Financial Analyst,2024-06-28,2025-12-27,Yes,72366,2,4,Referral,2,4
+EMP-10187,Sarah Williams,Male,HR,HR Manager,2023-10-04,,No,89635,4,4,LinkedIn,4,6
+EMP-10188,Mary Davis,Male,Finance,Financial Analyst,2023-11-20,,No,65766,2,4,Website,1,3
+EMP-10189,William Smith,Male,Finance,Accountant,2020-05-20,,No,62425,3,2,Career Fair,1,3
+EMP-10190,Mary Jones,Female,Engineering,DevOps Engineer,2025-06-16,,No,67767,3,5,Career Fair,4,3
+EMP-10191,John Rodriguez,Male,Operations,Operations Manager,2021-01-03,2022-05-04,Yes,94281,5,4,Indeed,1,6
+EMP-10192,James Jones,Female,Operations,Operations Manager,2024-07-10,,No,91070,4,3,Career Fair,3,1
+EMP-10193,Patricia Smith,Female,Finance,Accountant,2022-01-17,,No,63771,2,4,Indeed,1,1
+EMP-10194,Mary Miller,Female,Engineering,DevOps Engineer,2020-06-24,,No,70865,3,3,Indeed,3,4
+EMP-10195,Karen Garcia,Male,HR,HR Specialist,2025-08-13,2025-11-26,Yes,51926,3,3,Website,2,5
+EMP-10196,Susan Rodriguez,Female,Sales,Sales Manager,2025-06-21,,No,85580,4,3,Career Fair,2,2
+EMP-10197,Richard Williams,Female,Engineering,DevOps Engineer,2022-07-23,,No,70768,4,5,Indeed,4,4
+EMP-10198,Thomas Williams,Female,Engineering,Data Scientist,2021-09-23,,No,70291,3,5,Referral,1,4
+EMP-10199,Michael Smith,Female,Marketing,Marketing Manager,2025-02-22,,No,84285,1,2,Website,2,3
+EMP-10200,Michael Garcia,Female,Sales,Sales Representative,2021-08-13,,No,51788,4,5,LinkedIn,2,3
+EMP-10201,Linda Rodriguez,Female,HR,Recruiter,2023-12-19,,No,52803,3,3,Website,4,3
+EMP-10202,Patricia Davis,Female,Engineering,Data Scientist,2022-08-30,,No,75415,1,5,Career Fair,1,2
+EMP-10203,Sarah Martinez,Female,HR,HR Specialist,2021-09-01,,No,55269,3,4,Referral,3,2
+EMP-10204,Jessica Davis,Female,Engineering,Data Scientist,2021-06-09,,No,63111,4,4,Indeed,1,4
+EMP-10205,Mary Johnson,Male,Sales,Sales Manager,2021-03-03,2023-10-22,Yes,85310,2,3,Indeed,3,0
+EMP-10206,Karen Martinez,Female,Operations,Operations Manager,2020-02-18,2023-04-18,Yes,92575,3,4,LinkedIn,3,0
+EMP-10207,Thomas Miller,Male,Sales,Sales Representative,2024-06-17,,No,52568,3,4,Indeed,3,2
+EMP-10208,Richard Johnson,Female,Marketing,Content Strategist,2024-10-21,,No,52575,5,3,Indeed,1,5
+EMP-10209,Mary Johnson,Female,Marketing,Content Strategist,2024-09-13,2025-06-25,Yes,69263,2,1,Career Fair,4,5
+EMP-10210,David Martinez,Male,Finance,Accountant,2021-12-14,,No,72854,5,4,Indeed,3,0
+EMP-10211,John Jones,Male,Engineering,Data Scientist,2020-02-18,,No,75677,3,5,Indeed,4,0
+EMP-10212,Elizabeth Williams,Male,Finance,Financial Analyst,2025-10-04,,No,74770,3,5,Website,1,4
+EMP-10213,Barbara Smith,Male,Marketing,Marketing Coordinator,2020-08-24,,No,53256,3,4,Referral,3,0
+EMP-10214,William Davis,Female,Engineering,Data Scientist,2024-09-14,,No,68423,3,4,Career Fair,1,6
+EMP-10215,Karen Jones,Male,Operations,Operations Analyst,2020-09-11,,No,53794,3,4,Referral,4,2
+EMP-10216,Barbara Johnson,Male,Sales,Sales Manager,2023-10-13,2025-01-26,Yes,86135,4,2,Referral,4,4
+EMP-10217,Sarah Rodriguez,Female,Sales,Sales Representative,2020-10-05,,No,48815,3,4,Referral,4,0
+EMP-10218,Elizabeth Miller,Female,Sales,Account Executive,2024-10-04,,No,47573,3,3,Indeed,2,2
+EMP-10219,Elizabeth Jones,Female,Engineering,Software Engineer,2021-06-03,,No,70409,3,3,Career Fair,3,2
+EMP-10220,Linda Davis,Male,Marketing,Marketing Coordinator,2021-02-24,,No,61573,1,4,Referral,4,6
+EMP-10221,David Davis,Female,Marketing,Marketing Manager,2025-01-20,,No,80663,3,4,Indeed,4,2
+EMP-10222,Jennifer Miller,Female,HR,HR Manager,2025-11-29,,No,93431,5,5,Career Fair,3,6
+EMP-10223,Richard Garcia,Male,Finance,Accountant,2025-01-13,2025-10-06,Yes,61936,3,5,Website,2,3
+EMP-10224,Elizabeth Johnson,Female,Operations,Operations Manager,2021-03-08,,No,87640,3,4,Referral,4,0
+EMP-10225,Joseph Martinez,Female,Finance,Financial Analyst,2024-07-18,,No,75444,5,5,Website,1,6
+EMP-10226,Barbara Rodriguez,Male,Sales,Sales Representative,2025-08-05,,No,50321,3,4,Referral,4,6
+EMP-10227,David Miller,Male,Sales,Sales Representative,2022-03-14,,No,44611,3,4,Indeed,2,3
+EMP-10228,Barbara Miller,Female,Operations,Operations Analyst,2022-12-07,,No,46423,3,3,LinkedIn,1,0
+EMP-10229,Robert Garcia,Female,HR,Recruiter,2021-10-04,,No,53397,3,4,Website,4,2
+EMP-10230,John Jones,Male,Operations,Operations Analyst,2020-03-11,2023-01-04,Yes,46348,3,4,Referral,2,4
+EMP-10231,Jennifer Garcia,Female,Marketing,Marketing Coordinator,2023-06-12,,No,51082,3,4,Indeed,2,3
+EMP-10232,Charles Miller,Female,Sales,Account Executive,2021-10-29,,No,50227,3,4,Indeed,1,6
+EMP-10233,Sarah Williams,Female,HR,HR Specialist,2023-11-22,,No,46741,3,5,LinkedIn,3,4
+EMP-10234,Richard Martinez,Female,Finance,Accountant,2022-12-16,,No,80719,4,4,Referral,3,4
+EMP-10235,Charles Johnson,Male,HR,HR Specialist,2022-01-11,2024-04-15,Yes,53169,2,4,Referral,4,4
+EMP-10236,Robert Martinez,Female,Marketing,Marketing Coordinator,2024-02-21,,No,39874,4,4,Website,2,3
+EMP-10237,Elizabeth Williams,Male,HR,Recruiter,2025-04-08,,No,50932,4,5,LinkedIn,2,6
+EMP-10238,Richard Rodriguez,Female,Marketing,Marketing Manager,2024-03-07,,No,86691,4,4,Career Fair,1,6
+EMP-10239,Linda Jones,Male,HR,HR Specialist,2024-07-28,,No,54262,3,4,Referral,4,4
+EMP-10240,Thomas Johnson,Male,HR,HR Manager,2023-02-13,,No,86037,4,1,Website,2,3
+EMP-10241,Patricia Brown,Female,Sales,Sales Manager,2022-03-27,,No,89426,4,2,Referral,1,6
+EMP-10242,Linda Brown,Female,Operations,Operations Manager,2021-05-30,2021-10-28,Yes,92524,2,3,Website,3,4
+EMP-10243,William Martinez,Male,HR,HR Manager,2022-06-28,,No,94328,3,5,Referral,1,1
+EMP-10244,Susan Smith,Female,Operations,Operations Analyst,2025-12-19,,No,43998,3,4,Indeed,4,3
+EMP-10245,Robert Martinez,Female,Operations,Operations Manager,2023-03-11,,No,88327,2,5,Career Fair,4,4
+EMP-10246,William Garcia,Female,Marketing,Content Strategist,2024-12-13,2025-09-03,Yes,47625,4,5,LinkedIn,3,6
+EMP-10247,John Rodriguez,Female,Engineering,Engineering Manager,2021-10-20,,No,106733,3,5,Career Fair,2,4
+EMP-10248,Jessica Garcia,Male,Sales,Sales Representative,2025-04-29,2025-09-22,Yes,58827,1,5,Career Fair,1,3
+EMP-10249,Michael Williams,Female,Engineering,Data Scientist,2020-10-16,,No,72024,3,4,Referral,2,0
+EMP-10250,Richard Jones,Male,Marketing,Marketing Manager,2020-10-10,2022-02-15,Yes,83695,1,4,LinkedIn,4,0
+EMP-10251,James Garcia,Male,Marketing,Marketing Manager,2021-02-14,,No,94589,2,4,Career Fair,1,0
+EMP-10252,David Garcia,Female,Engineering,Engineering Manager,2021-02-17,,No,120610,2,4,Indeed,2,3
+EMP-10253,Barbara Brown,Male,Marketing,Marketing Manager,2025-11-03,2025-12-10,Yes,95162,4,2,Career Fair,4,2
+EMP-10254,Susan Garcia,Male,Engineering,Data Scientist,2025-06-25,,No,62403,3,4,LinkedIn,3,6
+EMP-10255,James Jones,Male,Finance,Finance Manager,2024-05-02,2025-02-01,Yes,107578,4,3,Indeed,4,3
+EMP-10256,Patricia Brown,Female,Operations,Operations Analyst,2024-06-29,,No,56334,5,5,LinkedIn,4,2
+EMP-10257,Sarah Williams,Female,Sales,Sales Representative,2024-12-29,,No,46461,1,3,LinkedIn,4,4
+EMP-10258,Elizabeth Rodriguez,Female,Marketing,Marketing Manager,2023-06-03,2023-09-26,Yes,92219,3,4,LinkedIn,3,0
+EMP-10259,Thomas Brown,Male,Finance,Financial Analyst,2023-04-28,,No,73873,3,5,Website,1,2
+EMP-10260,Susan Brown,Male,Engineering,Software Engineer,2023-09-11,,No,65365,3,4,LinkedIn,2,0
+EMP-10261,James Williams,Male,Engineering,Engineering Manager,2022-12-13,,No,109702,3,5,Website,3,1
+EMP-10262,William Johnson,Male,HR,Recruiter,2022-04-25,,No,33793,2,4,Website,1,3
+EMP-10263,Joseph Rodriguez,Female,Sales,Sales Manager,2024-10-27,,No,84878,3,3,Indeed,1,1
+EMP-10264,Thomas Smith,Male,Sales,Sales Representative,2020-05-22,2025-11-08,Yes,48737,3,5,Career Fair,1,4
+EMP-10265,Susan Brown,Female,Engineering,Engineering Manager,2022-09-21,2023-02-05,Yes,103761,4,4,Referral,2,1
+EMP-10266,Thomas Smith,Female,Sales,Sales Manager,2022-05-27,2023-08-10,Yes,98162,3,4,Referral,3,4
+EMP-10267,Elizabeth Martinez,Male,Marketing,Content Strategist,2025-01-12,,No,42849,5,5,Career Fair,2,1
+EMP-10268,James Miller,Male,Engineering,Data Scientist,2025-05-29,,No,67799,5,1,LinkedIn,3,0
+EMP-10269,Michael Rodriguez,Male,Marketing,Content Strategist,2020-07-05,,No,50653,4,2,Indeed,4,5
+EMP-10270,Barbara Davis,Male,Finance,Accountant,2024-04-19,,No,77206,3,4,Indeed,1,3
+EMP-10271,Robert Brown,Female,HR,Recruiter,2023-05-05,2023-12-28,Yes,42820,3,3,Referral,2,6
+EMP-10272,Charles Johnson,Male,Sales,Sales Representative,2023-10-28,2024-06-26,Yes,55815,3,2,Career Fair,4,2
+EMP-10273,Joseph Jones,Male,Sales,Sales Representative,2025-11-01,2025-12-21,Yes,50051,4,4,Referral,2,0
+EMP-10274,Linda Garcia,Female,Finance,Accountant,2025-10-04,2025-12-24,Yes,65092,3,5,Referral,4,4
+EMP-10275,Sarah Brown,Male,Marketing,Marketing Coordinator,2021-03-10,,No,52310,1,5,LinkedIn,2,1
+EMP-10276,Richard Garcia,Male,Finance,Finance Manager,2022-03-15,,No,110995,1,2,LinkedIn,4,6
+EMP-10277,Robert Johnson,Female,Sales,Sales Representative,2023-12-03,,No,46998,3,4,LinkedIn,4,3
+EMP-10278,James Miller,Female,Engineering,Data Scientist,2021-10-29,2025-05-08,Yes,70349,3,4,Indeed,2,5
+EMP-10279,Elizabeth Davis,Female,Finance,Financial Analyst,2020-07-08,2025-07-23,Yes,68073,3,2,LinkedIn,2,5
+EMP-10280,Sarah Smith,Female,Operations,Operations Manager,2024-01-30,,No,90567,4,3,Website,3,3
+EMP-10281,William Williams,Male,HR,HR Manager,2021-11-11,2024-08-03,Yes,93310,4,5,LinkedIn,3,6
+EMP-10282,Charles Brown,Male,Sales,Sales Representative,2025-08-02,,No,57930,3,5,Indeed,1,6
+EMP-10283,Linda Martinez,Female,HR,HR Specialist,2021-07-01,,No,43810,3,5,Indeed,1,5
+EMP-10284,Barbara Martinez,Male,Finance,Accountant,2024-03-09,2024-12-02,Yes,80665,3,4,Website,2,0
+EMP-10285,Thomas Davis,Male,HR,HR Manager,2021-09-17,,No,80239,3,3,Indeed,3,0
+EMP-10286,James Williams,Male,Sales,Account Executive,2023-02-07,,No,49241,3,5,LinkedIn,1,2
+EMP-10287,Elizabeth Garcia,Male,Engineering,Engineering Manager,2025-06-09,,No,112941,3,3,Career Fair,3,1
+EMP-10288,Charles Williams,Female,HR,HR Manager,2025-11-09,,No,91404,2,4,Referral,4,6
+EMP-10289,Charles Smith,Male,Finance,Financial Analyst,2025-03-14,,No,66886,3,2,Indeed,3,5
+EMP-10290,John Brown,Female,HR,HR Specialist,2025-05-30,,No,48959,4,4,LinkedIn,3,3
+EMP-10291,James Jones,Male,Engineering,Software Engineer,2022-12-24,2025-07-08,Yes,67534,4,4,Referral,4,1
+EMP-10292,Susan Davis,Female,HR,HR Manager,2023-03-12,,No,87053,4,5,LinkedIn,2,1
+EMP-10293,Joseph Johnson,Male,HR,HR Specialist,2022-09-17,2024-11-23,Yes,54248,5,2,Referral,2,5
+EMP-10294,John Rodriguez,Male,HR,HR Manager,2025-03-21,,No,91785,4,4,Career Fair,4,1
+EMP-10295,Mary Johnson,Female,Engineering,DevOps Engineer,2023-06-25,,No,66535,4,4,Website,3,2
+EMP-10296,Linda Johnson,Male,Marketing,Marketing Manager,2024-09-03,,No,94497,3,4,Career Fair,3,6
+EMP-10297,Karen Davis,Male,Sales,Sales Representative,2021-10-04,,No,51536,3,5,Indeed,1,2
+EMP-10298,Richard Davis,Female,Operations,Operations Manager,2020-10-10,,No,94064,3,4,Website,2,3
+EMP-10299,Mary Jones,Female,Marketing,Content Strategist,2021-12-03,,No,53148,3,3,Referral,1,0
+EMP-10300,Barbara Rodriguez,Female,Finance,Accountant,2024-09-15,,No,65855,4,5,LinkedIn,4,4
+EMP-10301,Linda Davis,Female,Sales,Sales Manager,2020-04-17,,No,87199,3,4,Website,2,0
+EMP-10302,Joseph Williams,Male,Engineering,DevOps Engineer,2021-01-27,,No,73736,3,5,LinkedIn,2,6
+EMP-10303,Karen Jones,Female,Operations,Operations Analyst,2020-09-27,,No,53051,3,4,Career Fair,4,6
+EMP-10304,James Martinez,Female,Sales,Sales Manager,2021-04-09,,No,89895,3,4,Indeed,1,0
+EMP-10305,Charles Johnson,Female,Finance,Financial Analyst,2023-06-30,,No,70586,3,4,Referral,1,1
+EMP-10306,William Miller,Male,Finance,Finance Manager,2025-10-16,,No,116388,1,5,Career Fair,2,0
+EMP-10307,Jessica Jones,Female,Sales,Sales Manager,2022-07-30,,No,87042,3,4,Referral,1,6
+EMP-10308,Linda Williams,Female,Operations,Operations Manager,2022-09-23,2025-04-14,Yes,92735,4,4,Referral,2,6
+EMP-10309,Susan Davis,Female,Sales,Account Executive,2021-05-08,2024-05-15,Yes,48989,3,4,LinkedIn,1,1
+EMP-10310,Michael Brown,Male,Engineering,Software Engineer,2023-11-19,,No,68911,5,4,LinkedIn,4,4
+EMP-10311,Richard Johnson,Male,Engineering,Data Scientist,2024-02-27,,No,75493,3,5,Website,3,2
+EMP-10312,Jennifer Jones,Male,HR,HR Specialist,2023-04-16,,No,54127,3,4,LinkedIn,2,5
+EMP-10313,Linda Brown,Female,Operations,Operations Manager,2024-05-13,,No,94067,4,5,LinkedIn,4,1
+EMP-10314,Jennifer Martinez,Male,Engineering,Data Scientist,2025-03-05,,No,76527,4,4,Referral,4,6
+EMP-10315,Barbara Davis,Female,Engineering,Engineering Manager,2022-07-27,2025-07-08,Yes,110105,4,4,Website,3,4
+EMP-10316,Karen Martinez,Female,HR,HR Manager,2020-12-01,,No,93409,2,5,Career Fair,3,2
+EMP-10317,Elizabeth Brown,Male,Finance,Accountant,2020-06-25,2020-09-15,Yes,68448,3,3,Website,4,2
+EMP-10318,William Miller,Female,Marketing,Marketing Manager,2020-04-19,2022-11-15,Yes,91620,4,4,Website,4,5
+EMP-10319,Barbara Rodriguez,Female,Engineering,DevOps Engineer,2022-07-01,,No,69349,3,4,LinkedIn,2,5
+EMP-10320,David Johnson,Male,HR,HR Specialist,2022-08-12,,No,50484,4,3,Career Fair,3,3
+EMP-10321,Patricia Davis,Male,Operations,Operations Analyst,2024-01-07,,No,52975,3,5,Indeed,3,3
+EMP-10322,Mary Williams,Male,Engineering,Data Scientist,2023-06-25,2025-12-24,Yes,65908,4,5,Website,2,6
+EMP-10323,John Davis,Female,Operations,Operations Analyst,2022-08-31,,No,60461,1,3,LinkedIn,2,4
+EMP-10324,Jennifer Davis,Male,Engineering,Engineering Manager,2025-05-22,,No,104969,3,5,Career Fair,1,4
+EMP-10325,Michael Garcia,Male,HR,HR Manager,2021-08-15,,No,83929,4,4,LinkedIn,3,2
+EMP-10326,Robert Johnson,Female,Finance,Finance Manager,2022-08-09,,No,115790,2,1,Indeed,4,5
+EMP-10327,Thomas Martinez,Female,Marketing,Marketing Manager,2021-02-19,,No,93958,5,4,Referral,2,6
+EMP-10328,Richard Smith,Male,Engineering,DevOps Engineer,2021-10-18,,No,73120,3,3,LinkedIn,1,3
+EMP-10329,William Rodriguez,Male,Finance,Accountant,2025-08-18,,No,73141,4,1,LinkedIn,4,3
+EMP-10330,Richard Johnson,Female,Marketing,Marketing Manager,2021-04-20,,No,89938,4,4,Indeed,1,5
+EMP-10331,Thomas Jones,Male,Marketing,Marketing Coordinator,2024-05-08,2024-12-27,Yes,45513,2,2,Website,2,6
+EMP-10332,William Rodriguez,Male,HR,HR Manager,2023-06-27,,No,90379,3,4,Referral,4,2
+EMP-10333,Linda Smith,Male,Operations,Operations Analyst,2020-12-09,2023-11-21,Yes,46614,4,2,Website,1,5
+EMP-10334,Patricia Jones,Male,Marketing,Content Strategist,2022-03-31,,No,54875,2,5,Career Fair,3,2
+EMP-10335,David Miller,Male,Sales,Sales Representative,2020-01-31,,No,49264,4,3,Indeed,4,4
+EMP-10336,William Johnson,Female,HR,HR Specialist,2020-12-19,,No,45872,3,4,Career Fair,4,6
+EMP-10337,Susan Williams,Male,Engineering,Software Engineer,2021-05-10,,No,68393,3,4,LinkedIn,4,1
+EMP-10338,Karen Miller,Female,Finance,Accountant,2025-10-27,,No,72064,3,4,Indeed,4,0
+EMP-10339,John Jones,Female,Sales,Account Executive,2025-10-07,,No,47181,4,4,Website,3,4
+EMP-10340,Thomas Martinez,Male,Marketing,Marketing Manager,2022-02-11,,No,85888,3,4,Career Fair,1,0
+EMP-10341,Jennifer Rodriguez,Female,Marketing,Marketing Coordinator,2020-08-20,,No,51218,3,3,Career Fair,2,4
+EMP-10342,Richard Miller,Male,Sales,Sales Manager,2023-10-12,,No,91224,3,5,Website,1,3
+EMP-10343,James Johnson,Female,Marketing,Marketing Coordinator,2024-09-26,,No,47465,1,2,Website,3,4
+EMP-10344,Sarah Brown,Female,HR,Recruiter,2020-06-17,,No,47644,4,3,Indeed,4,5
+EMP-10345,Barbara Davis,Male,Sales,Account Executive,2021-11-19,,No,51160,3,5,LinkedIn,3,4
+EMP-10346,Thomas Garcia,Male,Sales,Sales Representative,2024-03-09,,No,42759,4,4,Indeed,3,4
+EMP-10347,Michael Brown,Male,Marketing,Marketing Coordinator,2023-11-20,2025-09-28,Yes,42962,4,2,Indeed,1,6
+EMP-10348,Joseph Davis,Male,Marketing,Marketing Coordinator,2024-07-05,,No,46407,3,4,LinkedIn,2,5
+EMP-10349,Charles Williams,Male,Sales,Sales Manager,2025-08-04,,No,88932,3,3,Website,4,4
+EMP-10350,Linda Jones,Female,HR,Recruiter,2023-11-07,,No,51554,2,4,Indeed,3,6
+EMP-10351,Sarah Garcia,Male,Engineering,DevOps Engineer,2025-04-23,,No,77376,4,5,Referral,2,4
+EMP-10352,Sarah Garcia,Male,HR,HR Manager,2024-02-01,,No,94288,3,4,Website,3,6
+EMP-10353,Susan Smith,Male,Sales,Sales Manager,2021-03-27,,No,89200,4,3,LinkedIn,2,2
+EMP-10354,William Williams,Male,Operations,Operations Manager,2021-09-25,2025-08-08,Yes,89904,1,5,Website,2,5
+EMP-10355,Sarah Miller,Male,Finance,Finance Manager,2022-06-12,,No,104987,5,4,LinkedIn,3,4
+EMP-10356,Mary Smith,Female,Engineering,Engineering Manager,2021-12-01,,No,109907,4,4,Referral,2,2
+EMP-10357,Joseph Williams,Male,Engineering,DevOps Engineer,2024-05-15,,No,68556,3,4,LinkedIn,2,1
+EMP-10358,Charles Jones,Male,HR,Recruiter,2021-04-25,2024-11-25,Yes,51613,3,3,LinkedIn,3,3
+EMP-10359,Charles Rodriguez,Female,Sales,Account Executive,2022-09-14,2025-08-13,Yes,45863,3,3,Website,2,3
+EMP-10360,Sarah Rodriguez,Female,Sales,Sales Manager,2021-11-18,,No,92596,4,3,Indeed,4,4
+EMP-10361,James Johnson,Female,Marketing,Marketing Coordinator,2025-06-18,2025-10-08,Yes,57663,5,3,Website,4,6
+EMP-10362,Patricia Miller,Female,Finance,Finance Manager,2022-05-28,,No,109456,5,5,LinkedIn,4,3
+EMP-10363,Mary Jones,Male,HR,HR Manager,2020-09-12,,No,92008,3,5,LinkedIn,1,5
+EMP-10364,John Brown,Male,Operations,Operations Manager,2020-11-18,,No,93450,3,4,Indeed,4,5
+EMP-10365,John Williams,Male,Marketing,Marketing Manager,2022-10-27,,No,87993,2,2,LinkedIn,1,4
+EMP-10366,Linda Jones,Female,Marketing,Content Strategist,2025-05-12,,No,51120,3,1,Career Fair,1,5
+EMP-10367,Karen Johnson,Male,Operations,Operations Analyst,2023-01-16,2023-08-11,Yes,50062,2,5,Website,3,6
+EMP-10368,Joseph Miller,Female,Operations,Operations Analyst,2024-01-12,2025-08-22,Yes,50488,3,2,Indeed,3,5
+EMP-10369,Robert Jones,Female,Sales,Account Executive,2024-09-20,2025-07-22,Yes,46134,2,1,Indeed,1,2
+EMP-10370,Michael Garcia,Male,Marketing,Marketing Manager,2024-05-11,,No,90122,3,3,Indeed,2,0
+EMP-10371,Jennifer Martinez,Male,Finance,Financial Analyst,2025-06-25,2025-09-13,Yes,72489,2,4,Website,4,2
+EMP-10372,Barbara Williams,Male,Sales,Sales Manager,2025-04-08,,No,97255,5,3,LinkedIn,3,5
+EMP-10373,Charles Williams,Female,HR,Recruiter,2021-06-07,,No,54796,3,5,LinkedIn,4,2
+EMP-10374,Barbara Williams,Female,Marketing,Content Strategist,2023-10-15,2025-09-05,Yes,60765,4,4,Referral,1,6
+EMP-10375,William Williams,Male,HR,HR Manager,2025-04-30,,No,86163,4,5,LinkedIn,1,6
+EMP-10376,Charles Martinez,Female,Finance,Accountant,2020-04-23,,No,74361,3,5,Website,2,2
+EMP-10377,Richard Brown,Female,Engineering,Engineering Manager,2024-04-05,2025-01-04,Yes,110916,2,4,Website,2,6
+EMP-10378,Thomas Williams,Female,Engineering,DevOps Engineer,2024-10-25,,No,80949,4,5,Website,4,2
+EMP-10379,Mary Brown,Female,Engineering,Software Engineer,2022-04-01,,No,65958,3,4,Referral,3,3
+EMP-10380,Jessica Davis,Male,Sales,Account Executive,2022-10-03,,No,45801,4,4,LinkedIn,3,4
+EMP-10381,Sarah Martinez,Male,Marketing,Marketing Manager,2023-03-22,2024-01-03,Yes,87003,3,5,Referral,4,1
+EMP-10382,Thomas Miller,Female,HR,Recruiter,2024-02-06,,No,39380,1,5,Website,2,0
+EMP-10383,Thomas Jones,Male,Engineering,DevOps Engineer,2021-05-03,,No,67371,3,5,Referral,4,6
+EMP-10384,David Johnson,Female,Operations,Operations Manager,2024-01-28,,No,86204,3,4,Indeed,2,0
+EMP-10385,Robert Martinez,Male,Engineering,Software Engineer,2024-11-12,2025-07-07,Yes,70751,2,3,Indeed,1,5
+EMP-10386,Elizabeth Johnson,Male,Marketing,Marketing Manager,2024-01-04,,No,91708,3,5,Career Fair,2,4
+EMP-10387,Thomas Jones,Male,Operations,Operations Manager,2023-11-09,,No,99380,3,3,Website,1,0
+EMP-10388,Michael Rodriguez,Female,Engineering,Software Engineer,2021-07-05,,No,74752,5,4,Career Fair,1,0
+EMP-10389,Jessica Williams,Male,Operations,Operations Manager,2024-06-09,,No,87115,3,1,Career Fair,2,6
+EMP-10390,Jessica Miller,Female,Finance,Finance Manager,2025-12-04,2026-01-04,Yes,105507,2,2,Website,1,2
+EMP-10391,Karen Rodriguez,Female,HR,HR Specialist,2020-01-17,2022-06-06,Yes,52459,3,2,LinkedIn,3,3
+EMP-10392,Barbara Johnson,Male,Marketing,Marketing Manager,2024-12-23,,No,83398,3,4,Referral,3,5
+EMP-10393,Richard Brown,Female,Finance,Finance Manager,2024-02-07,,No,119157,3,4,Indeed,3,4
+EMP-10394,Barbara Miller,Male,Operations,Operations Analyst,2021-12-14,2024-11-19,Yes,55897,4,5,Career Fair,4,6
+EMP-10395,David Rodriguez,Male,Engineering,Engineering Manager,2025-05-29,,No,107654,4,5,LinkedIn,4,0
+EMP-10396,John Jones,Male,HR,HR Specialist,2025-03-07,,No,41434,4,5,LinkedIn,3,5
+EMP-10397,Karen Smith,Male,Operations,Operations Manager,2023-09-25,,No,96769,3,4,LinkedIn,3,1
+EMP-10398,Mary Martinez,Male,Finance,Accountant,2025-09-25,,No,69427,3,4,LinkedIn,1,2
+EMP-10399,Richard Garcia,Female,Marketing,Marketing Manager,2021-09-14,,No,96189,1,4,Website,3,5
+EMP-10400,Sarah Martinez,Female,HR,Recruiter,2021-12-04,,No,42027,5,4,Website,1,2
+EMP-10401,Jennifer Miller,Male,Finance,Accountant,2024-04-12,,No,67003,3,2,Referral,3,4
+EMP-10402,Charles Jones,Female,Marketing,Marketing Manager,2024-02-11,,No,90026,4,5,Indeed,4,4
+EMP-10403,James Davis,Male,HR,HR Specialist,2023-04-03,,No,50234,4,3,Indeed,3,4
+EMP-10404,Sarah Smith,Female,Engineering,Data Scientist,2020-10-15,2021-11-14,Yes,67749,4,5,Career Fair,4,2
+EMP-10405,Barbara Brown,Female,Engineering,DevOps Engineer,2024-03-30,,No,73114,3,3,Indeed,2,1
+EMP-10406,Linda Martinez,Female,Engineering,Software Engineer,2021-01-07,,No,64661,4,4,LinkedIn,1,6
+EMP-10407,Jessica Garcia,Female,Marketing,Marketing Manager,2022-05-03,,No,89288,3,5,Career Fair,4,1
+EMP-10408,Charles Williams,Male,Finance,Financial Analyst,2024-01-26,,No,70601,1,3,Website,2,3
+EMP-10409,Patricia Rodriguez,Female,HR,HR Manager,2020-01-27,2024-03-17,Yes,92572,4,4,LinkedIn,3,1
+EMP-10410,Sarah Jones,Male,HR,Recruiter,2025-03-19,,No,53558,3,4,Referral,3,2
+EMP-10411,Richard Jones,Female,Engineering,DevOps Engineer,2024-11-24,,No,64376,4,4,Indeed,4,6
+EMP-10412,Richard Brown,Male,Operations,Operations Analyst,2024-01-09,,No,42329,3,4,LinkedIn,3,6
+EMP-10413,Jessica Jones,Female,Finance,Finance Manager,2020-05-28,2021-11-29,Yes,116388,2,3,Career Fair,4,6
+EMP-10414,Patricia Davis,Female,HR,Recruiter,2023-01-24,,No,51661,3,5,Website,4,0
+EMP-10415,Barbara Martinez,Male,Finance,Finance Manager,2025-07-12,,No,106257,3,5,Website,4,6
+EMP-10416,Joseph Johnson,Female,Finance,Financial Analyst,2023-12-11,,No,77755,4,4,Indeed,4,5
+EMP-10417,Karen Martinez,Female,Sales,Sales Representative,2021-05-18,,No,50578,3,3,Referral,3,4
+EMP-10418,Richard Jones,Female,HR,HR Manager,2024-12-28,,No,95896,5,4,Website,1,1
+EMP-10419,Linda Jones,Male,Engineering,DevOps Engineer,2023-05-18,,No,70337,2,5,LinkedIn,1,0
+EMP-10420,Richard Rodriguez,Male,Sales,Sales Manager,2025-04-04,,No,100303,2,5,Indeed,2,1
+EMP-10421,Elizabeth Davis,Male,Engineering,DevOps Engineer,2020-03-29,,No,78776,4,5,LinkedIn,4,3
+EMP-10422,Sarah Jones,Female,Engineering,DevOps Engineer,2025-01-09,,No,68755,3,4,Website,4,4
+EMP-10423,Sarah Jones,Female,Marketing,Marketing Manager,2021-12-06,,No,94857,3,4,LinkedIn,3,0
+EMP-10424,James Rodriguez,Male,HR,Recruiter,2023-12-28,,No,53226,1,5,Website,4,2
+EMP-10425,James Miller,Female,Finance,Accountant,2020-01-23,,No,76843,3,4,Website,4,1
+EMP-10426,Jennifer Miller,Female,Engineering,Data Scientist,2020-09-03,,No,65175,3,4,Career Fair,3,2
+EMP-10427,Sarah Jones,Female,Engineering,Software Engineer,2021-07-20,,No,73430,3,4,Indeed,3,5
+EMP-10428,Karen Davis,Male,HR,HR Specialist,2021-04-17,,No,55292,5,1,LinkedIn,3,2
+EMP-10429,Robert Davis,Male,Engineering,Software Engineer,2021-04-13,,No,61206,3,3,LinkedIn,4,2
+EMP-10430,Joseph Smith,Female,Sales,Sales Representative,2020-06-23,2021-08-20,Yes,44083,4,2,Referral,3,6
+EMP-10431,Richard Smith,Male,Operations,Operations Analyst,2023-04-10,2025-05-31,Yes,39803,3,5,Career Fair,1,4
+EMP-10432,Michael Davis,Female,Operations,Operations Manager,2022-09-30,,No,88652,3,1,Indeed,1,2
+EMP-10433,Jessica Jones,Male,HR,HR Specialist,2025-09-02,,No,53587,5,3,Indeed,1,1
+EMP-10434,William Martinez,Male,Marketing,Marketing Coordinator,2020-01-28,,No,57511,3,4,LinkedIn,2,2
+EMP-10435,John Brown,Male,Marketing,Marketing Coordinator,2025-11-01,,No,50370,3,5,Website,1,0
+EMP-10436,Barbara Williams,Male,Engineering,Engineering Manager,2021-12-23,,No,118143,5,5,Referral,4,5
+EMP-10437,Michael Smith,Female,HR,HR Manager,2021-02-22,,No,83099,4,4,Referral,3,4
+EMP-10438,Jessica Brown,Male,Finance,Financial Analyst,2022-10-02,,No,61483,3,5,Career Fair,2,0
+EMP-10439,Thomas Williams,Female,HR,Recruiter,2024-08-09,,No,49722,3,5,Referral,2,0
+EMP-10440,Karen Garcia,Male,HR,HR Manager,2020-07-15,,No,91920,4,3,Website,2,4
+EMP-10441,Elizabeth Garcia,Female,Operations,Operations Manager,2020-12-09,,No,89836,3,2,LinkedIn,2,1
+EMP-10442,Mary Brown,Male,Marketing,Marketing Coordinator,2020-11-02,,No,39662,3,5,LinkedIn,3,0
+EMP-10443,Barbara Brown,Male,Sales,Sales Representative,2025-07-30,,No,49554,5,5,Career Fair,1,2
+EMP-10444,Sarah Miller,Female,Operations,Operations Analyst,2025-03-31,,No,43477,3,4,Referral,1,1
+EMP-10445,Thomas Johnson,Male,Operations,Operations Analyst,2024-07-09,,No,53348,3,4,Career Fair,2,4
+EMP-10446,Sarah Miller,Male,Operations,Operations Manager,2025-09-26,,No,91832,4,4,Career Fair,2,4
+EMP-10447,Richard Rodriguez,Female,Operations,Operations Analyst,2024-07-16,,No,45300,3,4,Website,3,6
+EMP-10448,Barbara Miller,Female,Operations,Operations Manager,2025-03-05,,No,87430,3,3,Indeed,3,2
+EMP-10449,Joseph Davis,Female,Sales,Account Executive,2020-04-17,,No,44703,3,4,Referral,3,0
+EMP-10450,Elizabeth Brown,Male,HR,HR Specialist,2025-11-12,,No,49686,5,4,Referral,2,0
+EMP-10451,Mary Davis,Female,Engineering,DevOps Engineer,2022-04-03,,No,74775,4,3,Referral,3,0
+EMP-10452,Charles Miller,Male,Operations,Operations Analyst,2022-10-05,,No,45071,3,5,Career Fair,1,4
+EMP-10453,Elizabeth Smith,Female,Sales,Sales Representative,2022-11-04,,No,52520,4,4,Referral,1,6
+EMP-10454,Linda Martinez,Male,Operations,Operations Manager,2020-06-17,,No,87348,3,3,Referral,3,4
+EMP-10455,Linda Williams,Male,Operations,Operations Manager,2023-10-16,2024-12-22,Yes,86035,3,2,Website,2,1
+EMP-10456,David Johnson,Female,Finance,Finance Manager,2020-06-02,,No,109464,3,2,Website,2,6
+EMP-10457,Robert Davis,Male,Marketing,Content Strategist,2025-07-19,,No,44823,3,4,Website,2,1
+EMP-10458,John Jones,Female,HR,HR Manager,2024-11-24,,No,87231,2,4,LinkedIn,2,2
+EMP-10459,Barbara Martinez,Male,HR,HR Specialist,2022-12-22,,No,44010,4,5,Website,4,0
+EMP-10460,Linda Brown,Female,Engineering,Software Engineer,2020-12-15,2025-09-14,Yes,79823,3,4,LinkedIn,3,0
+EMP-10461,David Johnson,Female,Marketing,Content Strategist,2020-03-11,,No,50176,3,4,Referral,3,4
+EMP-10462,Jessica Martinez,Male,Operations,Operations Analyst,2023-03-16,,No,46501,5,4,Website,1,2
+EMP-10463,Michael Martinez,Female,Sales,Sales Manager,2025-07-27,,No,91069,2,4,LinkedIn,3,6
+EMP-10464,Patricia Smith,Female,Operations,Operations Manager,2021-12-19,,No,89438,3,4,Career Fair,4,6
+EMP-10465,Karen Rodriguez,Male,Engineering,DevOps Engineer,2024-04-04,2025-10-28,Yes,68895,3,4,Career Fair,3,2
+EMP-10466,Jessica Miller,Male,Sales,Sales Manager,2025-10-27,,No,93070,3,3,Referral,3,6
+EMP-10467,Mary Jones,Female,Sales,Account Executive,2022-05-20,,No,53787,3,5,Indeed,1,5
+EMP-10468,Richard Rodriguez,Male,Marketing,Marketing Coordinator,2024-11-14,,No,47347,3,3,Indeed,4,4
+EMP-10469,Robert Brown,Male,Finance,Finance Manager,2025-10-26,,No,107120,4,3,Indeed,2,3
+EMP-10470,Robert Martinez,Male,HR,HR Specialist,2024-09-27,2025-01-09,Yes,48624,5,2,Website,1,6
+EMP-10471,David Miller,Female,HR,Recruiter,2025-06-01,,No,38490,3,3,Referral,1,6
+EMP-10472,Karen Martinez,Female,Finance,Finance Manager,2025-03-17,2025-05-26,Yes,102424,3,3,Indeed,4,1
+EMP-10473,Thomas Martinez,Female,Operations,Operations Manager,2021-07-25,2021-10-29,Yes,96834,3,2,Career Fair,4,6
+EMP-10474,James Jones,Female,Engineering,DevOps Engineer,2021-09-27,,No,78224,3,5,LinkedIn,4,5
+EMP-10475,David Davis,Male,Marketing,Content Strategist,2020-05-09,,No,48754,4,4,Website,1,4
+EMP-10476,Patricia Davis,Female,Sales,Sales Representative,2024-05-30,,No,52882,3,4,Website,1,1
+EMP-10477,Elizabeth Davis,Female,HR,Recruiter,2023-12-04,2025-06-15,Yes,51556,3,4,Indeed,2,3
+EMP-10478,Joseph Johnson,Male,Engineering,DevOps Engineer,2023-05-06,2025-12-09,Yes,85394,3,1,Career Fair,2,3
+EMP-10479,John Jones,Female,Operations,Operations Analyst,2021-01-18,2024-01-25,Yes,55597,2,4,LinkedIn,4,5
+EMP-10480,Thomas Martinez,Male,Marketing,Marketing Manager,2023-03-28,,No,89360,4,5,LinkedIn,2,1
+EMP-10481,Robert Williams,Male,Marketing,Content Strategist,2022-08-19,,No,45222,3,3,Career Fair,2,0
+EMP-10482,Karen Jones,Male,Marketing,Content Strategist,2024-03-29,,No,41967,4,4,Website,2,4
+EMP-10483,Jessica Davis,Female,Marketing,Marketing Coordinator,2025-02-10,2025-12-22,Yes,51017,1,5,Website,2,0
+EMP-10484,Jennifer Williams,Male,Operations,Operations Manager,2020-04-24,,No,86218,4,4,Indeed,3,2
+EMP-10485,John Smith,Male,Marketing,Marketing Coordinator,2021-05-16,,No,42888,3,4,Referral,2,3
+EMP-10486,Charles Garcia,Male,Sales,Sales Manager,2022-09-29,,No,86767,4,5,Referral,1,2
+EMP-10487,Jessica Williams,Male,Operations,Operations Manager,2022-10-19,,No,84592,3,3,Website,1,0
+EMP-10488,Charles Rodriguez,Male,Marketing,Marketing Manager,2025-11-09,,No,98435,5,5,Website,3,2
+EMP-10489,Thomas Martinez,Female,Engineering,Engineering Manager,2024-06-02,,No,114408,3,3,Career Fair,3,1
+EMP-10490,James Johnson,Male,Marketing,Marketing Manager,2021-01-01,,No,89960,4,5,Indeed,3,2
+EMP-10491,Sarah Brown,Male,Operations,Operations Analyst,2025-11-13,2025-12-30,Yes,57399,3,2,Referral,3,6
+EMP-10492,James Johnson,Female,HR,Recruiter,2024-11-02,,No,50386,5,5,Website,3,5
+EMP-10493,Jessica Davis,Male,Operations,Operations Analyst,2024-02-04,,No,45693,3,5,Indeed,3,3
+EMP-10494,Susan Smith,Female,Finance,Finance Manager,2025-10-08,,No,117615,3,1,Referral,3,6
+EMP-10495,Barbara Johnson,Male,HR,HR Specialist,2022-11-19,,No,52694,3,5,Career Fair,4,1
+EMP-10496,Karen Johnson,Female,Operations,Operations Manager,2020-04-08,,No,84813,3,4,Referral,4,6
+EMP-10497,Elizabeth Brown,Female,Engineering,Software Engineer,2023-03-08,,No,69048,4,5,LinkedIn,1,6
+EMP-10498,Jessica Rodriguez,Male,Engineering,Data Scientist,2024-02-11,,No,65621,3,3,Website,1,6
+EMP-10499,Thomas Williams,Male,Operations,Operations Analyst,2023-11-28,2024-02-11,Yes,43086,4,4,Career Fair,1,2
+EMP-10500,Joseph Smith,Male,Finance,Finance Manager,2022-08-28,,No,114630,3,3,LinkedIn,3,1
+EMP-10501,Michael Jones,Female,Finance,Financial Analyst,2023-10-02,2025-07-30,Yes,79547,3,3,LinkedIn,1,1
+EMP-10502,Sarah Garcia,Female,HR,HR Specialist,2025-12-28,,No,43007,3,3,Referral,3,4
+EMP-10503,Joseph Smith,Male,Sales,Sales Manager,2025-09-29,2025-11-20,Yes,92814,2,2,LinkedIn,4,4
+EMP-10504,Barbara Jones,Female,Engineering,Software Engineer,2023-12-17,,No,66746,2,5,Website,4,0
+EMP-10505,Joseph Jones,Female,Marketing,Marketing Coordinator,2021-11-26,,No,47564,4,4,Indeed,4,1
+EMP-10506,David Garcia,Female,Marketing,Marketing Coordinator,2020-07-22,,No,47038,2,4,Career Fair,3,6
+EMP-10507,Barbara Martinez,Male,Finance,Accountant,2023-06-14,,No,65680,3,4,LinkedIn,4,3
+EMP-10508,Charles Miller,Male,Finance,Accountant,2024-08-29,,No,70242,5,4,Indeed,4,6
+EMP-10509,Susan Martinez,Female,Finance,Finance Manager,2022-01-03,,No,105845,4,2,Indeed,4,0
+EMP-10510,Charles Martinez,Female,HR,HR Manager,2020-10-30,2021-07-09,Yes,91352,3,5,Career Fair,4,2
+EMP-10511,Jessica Smith,Male,Engineering,DevOps Engineer,2024-12-09,,No,69748,4,4,LinkedIn,3,3
+EMP-10512,Karen Martinez,Female,Engineering,DevOps Engineer,2025-10-18,,No,68805,3,5,Referral,4,5
+EMP-10513,Barbara Johnson,Male,Finance,Finance Manager,2023-06-09,,No,105462,4,2,Indeed,1,0
+EMP-10514,Sarah Garcia,Male,HR,HR Specialist,2021-12-31,,No,47116,4,4,Career Fair,4,3
+EMP-10515,Richard Miller,Male,Operations,Operations Analyst,2024-01-15,,No,53776,3,4,Indeed,4,1
+EMP-10516,Elizabeth Williams,Male,Sales,Sales Representative,2025-07-07,,No,52504,2,5,LinkedIn,2,0
+EMP-10517,Robert Miller,Female,Operations,Operations Manager,2025-04-20,,No,85112,3,4,Indeed,4,2
+EMP-10518,Linda Williams,Female,Finance,Accountant,2024-11-30,,No,70496,4,3,Career Fair,4,4
+EMP-10519,Charles Garcia,Male,Sales,Account Executive,2024-02-10,,No,53756,2,4,Referral,2,5
+EMP-10520,Thomas Jones,Female,Finance,Accountant,2024-06-14,,No,61652,2,4,Website,1,5
+EMP-10521,Sarah Martinez,Female,Finance,Accountant,2022-12-03,,No,72716,4,4,Website,4,4
+EMP-10522,David Miller,Female,HR,Recruiter,2021-06-04,,No,46686,4,4,LinkedIn,3,0
+EMP-10523,Jessica Martinez,Male,Finance,Accountant,2025-08-01,,No,72852,4,4,Referral,1,1
+EMP-10524,Thomas Johnson,Female,HR,HR Specialist,2025-03-28,,No,46183,3,3,Referral,2,4
+EMP-10525,Robert Davis,Female,Engineering,Data Scientist,2025-12-17,,No,60975,3,5,Indeed,3,0
+EMP-10526,Robert Martinez,Male,Marketing,Content Strategist,2023-04-05,2024-12-16,Yes,41862,4,4,Indeed,3,0
+EMP-10527,William Johnson,Male,Engineering,Engineering Manager,2023-05-23,,No,110240,3,4,Career Fair,2,3
+EMP-10528,Richard Davis,Female,Engineering,Engineering Manager,2020-02-06,,No,111298,5,4,Referral,1,0
+EMP-10529,Sarah Garcia,Female,Finance,Finance Manager,2022-04-26,,No,105478,3,5,Referral,4,3
+EMP-10530,Linda Martinez,Male,Finance,Financial Analyst,2025-10-06,2025-11-09,Yes,73192,3,1,Indeed,1,3
+EMP-10531,Patricia Rodriguez,Male,Operations,Operations Manager,2022-12-28,2023-08-03,Yes,81692,4,3,Indeed,1,4
+EMP-10532,Michael Martinez,Male,Operations,Operations Analyst,2020-09-25,,No,49669,2,4,Website,2,0
+EMP-10533,Jennifer Jones,Female,Marketing,Marketing Manager,2020-08-23,,No,83944,5,3,Career Fair,3,2
+EMP-10534,Jennifer Johnson,Female,Sales,Sales Manager,2023-04-22,,No,86740,5,3,Referral,2,3
+EMP-10535,John Davis,Male,Finance,Financial Analyst,2021-07-08,,No,70236,2,4,Career Fair,1,3
+EMP-10536,William Johnson,Male,Sales,Sales Representative,2024-11-10,,No,45697,4,1,Referral,1,0
+EMP-10537,Richard Jones,Male,Operations,Operations Manager,2023-04-30,,No,88077,1,4,Website,4,3
+EMP-10538,Richard Johnson,Male,Sales,Sales Manager,2025-11-11,,No,95031,2,4,Career Fair,3,5
+EMP-10539,Elizabeth Miller,Male,Operations,Operations Analyst,2023-02-09,,No,47115,4,3,Website,3,5
+EMP-10540,Michael Williams,Male,Marketing,Marketing Manager,2021-08-16,,No,94178,4,5,Referral,3,3
+EMP-10541,John Davis,Male,Engineering,Software Engineer,2021-08-22,,No,64351,4,4,LinkedIn,1,6
+EMP-10542,Sarah Jones,Female,Finance,Financial Analyst,2020-02-21,,No,72649,3,3,LinkedIn,4,0
+EMP-10543,Michael Rodriguez,Female,Operations,Operations Analyst,2024-12-04,2025-12-03,Yes,57207,5,1,Indeed,1,3
+EMP-10544,Karen Smith,Male,Operations,Operations Analyst,2020-02-14,,No,37641,3,5,Indeed,1,3
+EMP-10545,Karen Williams,Male,Sales,Sales Representative,2024-03-24,,No,46015,4,3,Website,4,2
+EMP-10546,Richard Garcia,Male,Operations,Operations Analyst,2022-09-26,,No,52885,4,4,Indeed,1,2
+EMP-10547,Robert Miller,Male,Operations,Operations Manager,2024-09-15,2024-12-05,Yes,88984,3,5,Indeed,4,6
+EMP-10548,Jennifer Smith,Female,Sales,Sales Representative,2020-01-23,,No,51855,5,4,Indeed,3,3
+EMP-10549,Jessica Williams,Male,Engineering,Data Scientist,2024-06-13,,No,66980,3,5,Career Fair,1,4
+EMP-10550,Jennifer Davis,Male,Operations,Operations Manager,2022-12-16,2026-01-04,Yes,90432,1,3,Career Fair,1,4
+EMP-10551,Barbara Rodriguez,Male,Marketing,Marketing Manager,2025-08-10,,No,89221,3,3,Indeed,4,3
+EMP-10552,Jennifer Williams,Male,Sales,Account Executive,2023-02-05,,No,55838,3,3,Referral,4,0
+EMP-10553,Patricia Smith,Male,Engineering,Software Engineer,2024-02-16,,No,71272,2,5,Website,3,3
+EMP-10554,Michael Garcia,Male,Sales,Sales Manager,2021-12-08,2023-04-03,Yes,91688,3,4,LinkedIn,1,3
+EMP-10555,Charles Davis,Male,Marketing,Marketing Coordinator,2021-11-02,2025-12-15,Yes,47940,3,4,Website,2,5
+EMP-10556,Barbara Jones,Male,HR,HR Specialist,2020-04-09,,No,47561,2,2,Website,4,3
+EMP-10557,Jennifer Garcia,Male,HR,HR Manager,2021-05-02,,No,87837,5,4,Website,2,0
+EMP-10558,Susan Rodriguez,Female,Engineering,Engineering Manager,2023-12-08,,No,111972,1,4,Referral,2,2
+EMP-10559,Susan Martinez,Male,Finance,Accountant,2024-11-17,,No,67895,3,1,LinkedIn,1,3
+EMP-10560,Thomas Miller,Female,Operations,Operations Analyst,2023-11-06,2025-12-24,Yes,51448,3,4,Career Fair,4,1
+EMP-10561,Robert Garcia,Female,Engineering,Software Engineer,2020-02-19,,No,80377,4,3,Career Fair,1,3
+EMP-10562,Joseph Williams,Female,Engineering,Data Scientist,2025-05-01,,No,74355,4,1,Career Fair,4,5
+EMP-10563,David Rodriguez,Male,HR,Recruiter,2022-04-18,,No,48369,3,5,Website,1,4
+EMP-10564,David Smith,Female,Sales,Sales Representative,2023-04-04,2025-02-25,Yes,56006,3,1,Referral,1,4
+EMP-10565,Michael Williams,Female,Engineering,Software Engineer,2025-07-09,,No,67959,4,5,Career Fair,2,6
+EMP-10566,Linda Garcia,Female,HR,HR Manager,2025-10-14,2025-12-14,Yes,79809,3,2,Career Fair,1,3
+EMP-10567,Sarah Rodriguez,Female,Marketing,Marketing Manager,2023-02-17,2025-05-27,Yes,84959,3,5,LinkedIn,2,2
+EMP-10568,John Johnson,Male,HR,HR Specialist,2025-12-05,,No,40646,3,5,Indeed,1,2
+EMP-10569,Susan Rodriguez,Male,Marketing,Content Strategist,2023-07-29,2023-09-19,Yes,48242,4,1,Career Fair,2,6
+EMP-10570,Thomas Garcia,Female,Finance,Financial Analyst,2025-07-30,,No,70092,3,4,Referral,4,3
+EMP-10571,Elizabeth Martinez,Male,HR,HR Specialist,2022-03-18,,No,58382,3,5,Indeed,1,1
+EMP-10572,Barbara Jones,Female,Engineering,DevOps Engineer,2024-07-21,,No,71634,3,3,Referral,2,1
+EMP-10573,Linda Johnson,Male,HR,HR Manager,2021-01-27,,No,88904,3,3,Career Fair,1,5
+EMP-10574,David Garcia,Male,HR,Recruiter,2024-08-04,2025-12-23,Yes,54147,3,2,Indeed,4,6
+EMP-10575,Robert Davis,Female,Engineering,Software Engineer,2024-08-23,,No,58944,3,4,Website,3,6
+EMP-10576,Charles Williams,Female,HR,HR Manager,2020-12-14,,No,91178,5,2,Career Fair,3,0
+EMP-10577,Richard Martinez,Male,Marketing,Content Strategist,2020-10-14,,No,53854,2,4,Referral,2,6
+EMP-10578,William Brown,Male,Sales,Account Executive,2023-10-15,,No,42607,5,4,LinkedIn,1,5
+EMP-10579,Barbara Miller,Male,Operations,Operations Manager,2023-02-22,,No,95718,3,3,Career Fair,4,6
+EMP-10580,Sarah Johnson,Male,Operations,Operations Manager,2023-07-15,,No,91692,3,5,Career Fair,4,5
+EMP-10581,Susan Williams,Male,Engineering,DevOps Engineer,2022-07-31,,No,67923,5,4,Career Fair,4,0
+EMP-10582,James Miller,Female,Marketing,Marketing Coordinator,2024-09-22,,No,53163,4,5,Career Fair,2,6
+EMP-10583,Richard Jones,Female,Sales,Sales Manager,2024-12-23,,No,101353,3,4,Referral,1,1
+EMP-10584,William Jones,Female,Sales,Account Executive,2025-08-30,,No,50909,3,4,Referral,2,0
+EMP-10585,Patricia Jones,Female,Sales,Account Executive,2023-01-28,,No,51241,3,4,Website,4,5
+EMP-10586,Patricia Garcia,Male,HR,HR Specialist,2024-12-12,,No,47703,2,4,LinkedIn,3,1
+EMP-10587,Mary Jones,Female,Marketing,Marketing Manager,2023-01-11,,No,85750,3,4,LinkedIn,2,6
+EMP-10588,Jennifer Johnson,Male,Finance,Financial Analyst,2022-09-09,,No,74151,3,4,Referral,3,6
+EMP-10589,Robert Smith,Male,Finance,Financial Analyst,2023-03-04,2023-11-12,Yes,65719,3,5,Career Fair,2,4
+EMP-10590,Linda Brown,Male,Marketing,Content Strategist,2020-08-25,,No,50357,4,5,LinkedIn,3,5
+EMP-10591,Barbara Williams,Female,Finance,Finance Manager,2022-11-28,,No,107611,4,1,Indeed,2,1
+EMP-10592,Robert Brown,Female,Engineering,DevOps Engineer,2021-02-08,2021-04-17,Yes,72394,3,5,LinkedIn,4,6
+EMP-10593,Susan Smith,Male,Sales,Sales Representative,2025-08-11,,No,51668,3,4,Website,1,0
+EMP-10594,Elizabeth Smith,Male,Sales,Account Executive,2021-09-30,,No,55187,5,3,Website,1,1
+EMP-10595,William Martinez,Female,HR,HR Specialist,2024-04-04,2025-12-17,Yes,47449,3,4,Website,1,4
+EMP-10596,Michael Brown,Female,Engineering,Software Engineer,2020-11-02,,No,68650,5,5,Indeed,2,3
+EMP-10597,Patricia Williams,Female,Marketing,Content Strategist,2021-10-27,,No,45106,3,2,Website,1,3
+EMP-10598,Patricia Rodriguez,Male,Marketing,Content Strategist,2025-12-29,,No,47778,3,1,Referral,1,3
+EMP-10599,Elizabeth Davis,Female,Operations,Operations Manager,2021-12-02,,No,91886,3,5,Website,1,6
+EMP-10600,Jessica Garcia,Male,Sales,Account Executive,2024-03-07,,No,53784,3,4,LinkedIn,1,1
+EMP-10601,Richard Miller,Male,Operations,Operations Analyst,2020-07-20,,No,45389,5,3,Referral,4,0
+EMP-10602,Linda Miller,Female,HR,HR Manager,2024-12-12,,No,94348,3,5,Website,4,2
+EMP-10603,Jessica Martinez,Female,Marketing,Marketing Manager,2022-05-16,2025-03-29,Yes,96778,4,2,Indeed,2,5
+EMP-10604,Robert Smith,Male,Operations,Operations Analyst,2020-07-30,,No,52067,4,5,Career Fair,3,1
+EMP-10605,Elizabeth Martinez,Male,Sales,Account Executive,2024-06-03,,No,59383,4,3,Career Fair,4,4
+EMP-10606,William Rodriguez,Female,Finance,Finance Manager,2020-02-24,2025-04-11,Yes,106131,5,5,LinkedIn,3,6
+EMP-10607,Richard Davis,Female,Sales,Sales Representative,2021-07-03,,No,43776,4,5,Website,2,3
+EMP-10608,Susan Williams,Female,Operations,Operations Manager,2024-02-23,,No,81106,3,4,LinkedIn,4,3
+EMP-10609,Sarah Williams,Male,Marketing,Content Strategist,2024-03-16,,No,57480,5,4,Website,3,2
+EMP-10610,Mary Smith,Male,Engineering,Data Scientist,2022-12-19,2023-08-05,Yes,73271,1,5,Website,4,2
+EMP-10611,Barbara Miller,Female,Sales,Account Executive,2022-01-28,2026-01-06,Yes,49722,3,3,Indeed,1,6
+EMP-10612,Elizabeth Johnson,Female,Engineering,Software Engineer,2024-07-30,,No,71399,1,4,Referral,4,2
+EMP-10613,James Davis,Male,HR,Recruiter,2024-11-07,,No,44372,3,2,Career Fair,2,2
+EMP-10614,Jessica Rodriguez,Female,Engineering,Data Scientist,2023-02-02,,No,82228,3,4,Career Fair,1,6
+EMP-10615,Sarah Brown,Female,HR,HR Specialist,2022-07-12,,No,50646,3,3,Website,1,5
+EMP-10616,Charles Johnson,Female,HR,HR Specialist,2024-10-25,,No,50546,3,3,Website,3,4
+EMP-10617,Elizabeth Miller,Female,Engineering,Engineering Manager,2023-06-03,,No,113628,3,4,Referral,2,0
+EMP-10618,Thomas Williams,Female,Engineering,Engineering Manager,2022-04-12,,No,112405,4,5,Website,1,4
+EMP-10619,Michael Garcia,Female,Engineering,DevOps Engineer,2021-04-12,,No,71119,4,4,Referral,1,5
+EMP-10620,Michael Miller,Female,HR,HR Manager,2021-05-13,,No,86047,4,3,Referral,2,1
+EMP-10621,James Brown,Female,Marketing,Content Strategist,2024-10-05,,No,52357,3,5,Career Fair,3,1
+EMP-10622,James Jones,Female,Operations,Operations Analyst,2025-06-24,2025-08-14,Yes,59410,5,4,LinkedIn,3,4
+EMP-10623,Elizabeth Johnson,Female,HR,HR Manager,2025-08-04,,No,96727,3,5,LinkedIn,2,0
+EMP-10624,Charles Rodriguez,Male,Finance,Finance Manager,2024-12-08,,No,117965,3,5,Website,1,6
+EMP-10625,David Garcia,Female,Operations,Operations Analyst,2023-08-06,,No,47443,2,3,Indeed,4,3
+EMP-10626,William Martinez,Male,Marketing,Marketing Manager,2023-03-10,,No,85051,3,4,LinkedIn,3,6
+EMP-10627,Robert Garcia,Female,Operations,Operations Manager,2022-08-15,2023-01-03,Yes,89371,3,5,LinkedIn,2,2
+EMP-10628,Sarah Miller,Female,Operations,Operations Manager,2025-10-29,,No,90278,3,3,LinkedIn,1,3
+EMP-10629,William Jones,Male,Engineering,Data Scientist,2021-10-15,,No,75470,5,4,Indeed,4,6
+EMP-10630,Mary Jones,Male,Marketing,Content Strategist,2023-07-07,,No,41537,4,5,Referral,2,5
+EMP-10631,William Rodriguez,Male,HR,Recruiter,2025-02-13,2025-04-10,Yes,57647,4,4,Website,2,5
+EMP-10632,Joseph Williams,Male,Marketing,Marketing Coordinator,2025-05-06,2025-10-15,Yes,49209,3,2,Referral,2,6
+EMP-10633,Karen Miller,Female,Marketing,Content Strategist,2021-02-18,,No,47865,3,4,Referral,3,1
+EMP-10634,John Miller,Female,Engineering,Engineering Manager,2023-03-18,,No,104939,3,5,Website,2,0
+EMP-10635,Joseph Brown,Female,Operations,Operations Analyst,2020-06-03,2025-11-16,Yes,41725,3,4,Career Fair,3,1
+EMP-10636,Charles Johnson,Male,Operations,Operations Manager,2023-11-10,2024-09-07,Yes,94115,2,4,Career Fair,3,5
+EMP-10637,Jessica Miller,Male,Marketing,Marketing Coordinator,2025-02-07,,No,50366,5,3,Indeed,4,1
+EMP-10638,Susan Williams,Male,HR,Recruiter,2022-01-01,,No,43550,3,3,Website,4,0
+EMP-10639,James Davis,Male,HR,HR Manager,2023-05-20,,No,83524,4,4,Indeed,3,0
+EMP-10640,Patricia Rodriguez,Male,Sales,Sales Manager,2021-12-30,,No,88321,5,5,Career Fair,1,0
+EMP-10641,William Rodriguez,Female,HR,Recruiter,2025-09-16,2025-11-07,Yes,58345,2,5,Referral,3,1
+EMP-10642,Thomas Davis,Female,Marketing,Marketing Coordinator,2020-10-05,,No,48702,4,4,Referral,3,0
+EMP-10643,Robert Davis,Female,Operations,Operations Manager,2023-08-29,,No,82484,5,3,Referral,3,4
+EMP-10644,David Miller,Male,HR,HR Manager,2024-03-06,,No,88771,3,5,Indeed,4,0
+EMP-10645,Michael Williams,Male,Engineering,DevOps Engineer,2020-04-21,,No,68636,3,4,Career Fair,4,0
+EMP-10646,Joseph Garcia,Female,Marketing,Content Strategist,2020-12-15,,No,36515,2,2,Indeed,2,6
+EMP-10647,Jennifer Rodriguez,Female,Finance,Finance Manager,2024-12-24,,No,109728,3,5,Indeed,2,3
+EMP-10648,John Brown,Female,Operations,Operations Analyst,2022-10-18,2024-12-21,Yes,48845,3,5,LinkedIn,1,6
+EMP-10649,David Williams,Male,Sales,Sales Manager,2025-08-11,,No,93481,3,5,Career Fair,1,2
+EMP-10650,Mary Martinez,Female,HR,HR Manager,2024-11-03,,No,99244,3,1,Indeed,3,6
+EMP-10651,Mary Johnson,Female,Sales,Sales Manager,2022-03-03,,No,95632,3,5,Indeed,1,6
+EMP-10652,Michael Williams,Female,Marketing,Content Strategist,2025-07-03,,No,48655,2,4,Indeed,3,5
+EMP-10653,Karen Williams,Female,Operations,Operations Analyst,2023-02-15,,No,44467,3,4,Website,3,4
+EMP-10654,Karen Miller,Male,Marketing,Content Strategist,2025-03-22,2025-10-12,Yes,62866,3,4,Indeed,4,5
+EMP-10655,Linda Williams,Female,Finance,Finance Manager,2025-07-03,2025-12-02,Yes,110296,2,4,Website,3,1
+EMP-10656,Robert Jones,Male,Finance,Financial Analyst,2022-07-07,2023-03-14,Yes,70069,1,2,Website,4,3
+EMP-10657,Patricia Davis,Female,HR,Recruiter,2024-12-24,,No,49879,4,1,LinkedIn,4,1
+EMP-10658,Jennifer Miller,Male,Sales,Sales Manager,2025-12-28,,No,90990,3,4,Referral,4,4
+EMP-10659,William Garcia,Male,Engineering,DevOps Engineer,2020-08-31,,No,69278,3,4,Website,1,0
+EMP-10660,Richard Johnson,Male,Engineering,Engineering Manager,2023-11-30,,No,107131,4,5,Career Fair,4,2
+EMP-10661,Karen Martinez,Female,Operations,Operations Manager,2022-07-29,2022-09-29,Yes,87265,2,1,LinkedIn,2,6
+EMP-10662,James Brown,Female,Operations,Operations Analyst,2025-07-11,,No,49836,3,4,Indeed,2,0
+EMP-10663,Elizabeth Davis,Male,Marketing,Content Strategist,2020-03-08,,No,47282,3,3,LinkedIn,4,3
+EMP-10664,James Davis,Male,Engineering,Data Scientist,2024-11-04,,No,66435,2,1,Career Fair,4,3
+EMP-10665,Jessica Martinez,Female,Sales,Sales Manager,2023-05-26,,No,90532,3,4,Career Fair,4,1
+EMP-10666,Mary Rodriguez,Male,Marketing,Marketing Manager,2022-09-08,,No,88725,2,5,Website,4,0
+EMP-10667,Jessica Martinez,Female,Marketing,Marketing Manager,2023-09-17,,No,97519,3,4,LinkedIn,4,1
+EMP-10668,Thomas Brown,Female,Finance,Finance Manager,2025-08-03,,No,96745,2,3,Career Fair,4,6
+EMP-10669,Barbara Davis,Male,Finance,Accountant,2022-05-27,2025-11-17,Yes,75457,4,2,LinkedIn,4,0
+EMP-10670,Susan Davis,Female,Engineering,DevOps Engineer,2024-09-26,,No,76230,5,4,LinkedIn,2,1
+EMP-10671,Thomas Smith,Male,HR,Recruiter,2020-12-20,,No,39633,3,4,Website,3,6
+EMP-10672,Barbara Smith,Female,Engineering,Software Engineer,2020-06-05,,No,68286,4,5,Career Fair,1,6
+EMP-10673,Karen Martinez,Male,Finance,Accountant,2024-04-25,2025-05-30,Yes,68142,3,2,LinkedIn,2,5
+EMP-10674,Elizabeth Davis,Female,Operations,Operations Analyst,2021-04-24,,No,42962,3,2,Referral,4,3
+EMP-10675,James Brown,Female,HR,Recruiter,2024-04-18,,No,46110,2,4,Indeed,3,5
+EMP-10676,Linda Williams,Female,Engineering,DevOps Engineer,2023-08-25,,No,64447,5,5,Career Fair,3,0
+EMP-10677,Joseph Williams,Male,Operations,Operations Analyst,2020-09-20,2021-02-22,Yes,58761,3,5,Referral,4,6
+EMP-10678,Mary Williams,Male,Operations,Operations Manager,2023-07-26,,No,94678,4,4,Career Fair,3,2
+EMP-10679,James Jones,Male,Operations,Operations Manager,2023-10-18,,No,96357,4,4,Indeed,4,5
+EMP-10680,Barbara Miller,Male,HR,HR Specialist,2020-04-24,,No,53608,3,4,Website,2,4
+EMP-10681,Sarah Jones,Male,Sales,Account Executive,2024-09-10,,No,44354,3,5,Referral,1,6
+EMP-10682,Sarah Martinez,Female,Engineering,Data Scientist,2023-08-06,2025-06-08,Yes,67377,2,2,Website,3,0
+EMP-10683,Mary Johnson,Female,HR,HR Manager,2020-01-17,,No,92446,3,3,Career Fair,2,2
+EMP-10684,Elizabeth Jones,Male,Operations,Operations Manager,2024-06-02,2025-07-06,Yes,83889,2,4,Indeed,4,0
+EMP-10685,Robert Miller,Female,Sales,Sales Representative,2020-07-12,,No,53564,4,4,Career Fair,3,5
+EMP-10686,Thomas Miller,Female,HR,HR Manager,2024-03-29,,No,88798,5,4,Career Fair,4,6
+EMP-10687,Jennifer Williams,Male,Marketing,Marketing Manager,2023-11-23,,No,88125,5,4,Indeed,2,3
+EMP-10688,Jessica Smith,Male,Finance,Financial Analyst,2021-01-03,2022-09-18,Yes,73554,4,2,Website,1,4
+EMP-10689,Robert Johnson,Female,HR,Recruiter,2022-07-31,2025-12-19,Yes,52221,3,5,Referral,4,0
+EMP-10690,Elizabeth Jones,Male,Engineering,Engineering Manager,2020-01-07,2025-06-29,Yes,108195,3,2,LinkedIn,3,4
+EMP-10691,Joseph Garcia,Female,Marketing,Marketing Manager,2025-02-24,,No,95796,4,4,Indeed,4,5
+EMP-10692,Joseph Williams,Female,Sales,Account Executive,2025-08-26,,No,44594,3,3,Website,1,5
+EMP-10693,Joseph Jones,Male,Engineering,Software Engineer,2024-11-12,,No,73079,3,2,Referral,2,4
+EMP-10694,Sarah Martinez,Male,Finance,Finance Manager,2021-08-11,,No,112965,3,1,Career Fair,2,0
+EMP-10695,William Brown,Male,Operations,Operations Manager,2020-09-19,2025-08-19,Yes,88452,3,4,Website,1,2
+EMP-10696,Susan Williams,Female,Sales,Account Executive,2022-09-13,2023-09-22,Yes,51630,3,2,Career Fair,3,1
+EMP-10697,Jennifer Jones,Male,Engineering,Data Scientist,2023-06-19,2025-07-18,Yes,63744,2,5,Indeed,1,2
+EMP-10698,Richard Johnson,Female,Engineering,Engineering Manager,2022-10-04,2023-12-22,Yes,114620,3,5,Referral,2,6
+EMP-10699,Karen Martinez,Male,Marketing,Marketing Manager,2024-04-16,,No,89075,5,3,Career Fair,4,0
+EMP-10700,Jessica Smith,Female,Operations,Operations Analyst,2020-02-27,2021-08-24,Yes,47386,3,4,Referral,3,4
+EMP-10701,Susan Davis,Male,Operations,Operations Analyst,2021-03-18,,No,55245,3,3,Referral,4,4
+EMP-10702,Joseph Smith,Male,Marketing,Marketing Manager,2022-06-17,,No,86478,1,5,Indeed,3,6
+EMP-10703,Richard Garcia,Male,Finance,Finance Manager,2022-05-24,2022-12-23,Yes,102957,3,4,LinkedIn,4,5
+EMP-10704,Patricia Williams,Female,Marketing,Marketing Coordinator,2025-03-11,,No,42216,5,3,Website,3,5
+EMP-10705,William Davis,Female,Engineering,Data Scientist,2022-11-27,2023-09-26,Yes,73030,3,4,Indeed,1,4
+EMP-10706,Jessica Smith,Male,Operations,Operations Analyst,2023-07-07,,No,43597,4,4,Website,1,6
+EMP-10707,John Rodriguez,Male,Operations,Operations Manager,2025-09-19,,No,98773,3,5,LinkedIn,3,3
+EMP-10708,Jennifer Smith,Male,Marketing,Content Strategist,2021-08-22,,No,39590,1,4,Career Fair,3,1
+EMP-10709,John Martinez,Female,Operations,Operations Analyst,2021-12-28,2025-06-21,Yes,58482,5,1,Career Fair,2,0
+EMP-10710,Michael Miller,Male,HR,HR Manager,2024-04-03,,No,91055,3,3,Career Fair,2,0
+EMP-10711,Charles Williams,Male,Engineering,Data Scientist,2024-11-05,,No,69516,4,4,Indeed,1,5
+EMP-10712,Sarah Martinez,Female,Operations,Operations Manager,2020-01-07,2023-09-21,Yes,87275,3,5,Career Fair,4,6
+EMP-10713,Susan Jones,Male,Operations,Operations Manager,2024-03-19,,No,91995,3,1,Referral,1,2
+EMP-10714,Susan Rodriguez,Female,HR,HR Specialist,2023-05-02,,No,49811,3,5,Indeed,2,5
+EMP-10715,Susan Johnson,Male,Engineering,DevOps Engineer,2022-10-19,2025-04-20,Yes,75516,2,4,Referral,1,4
+EMP-10716,David Jones,Male,Sales,Sales Manager,2022-01-10,,No,90571,4,5,Referral,2,0
+EMP-10717,Karen Martinez,Female,Sales,Account Executive,2023-10-19,,No,50751,2,5,Website,4,2
+EMP-10718,John Williams,Male,Marketing,Marketing Coordinator,2022-07-25,,No,48181,3,2,Website,1,2
+EMP-10719,Richard Miller,Male,Finance,Financial Analyst,2021-12-25,,No,69715,4,4,Website,4,6
+EMP-10720,Susan Martinez,Male,HR,HR Manager,2025-09-30,,No,91539,3,3,LinkedIn,1,0
+EMP-10721,Karen Johnson,Male,Finance,Accountant,2025-06-03,,No,61449,3,4,Website,4,1
+EMP-10722,Linda Williams,Male,Sales,Sales Representative,2022-08-26,,No,43259,3,5,Website,3,4
+EMP-10723,Sarah Williams,Male,Marketing,Content Strategist,2025-02-17,,No,53716,3,5,Referral,2,0
+EMP-10724,Linda Rodriguez,Male,Marketing,Content Strategist,2021-08-30,2022-10-21,Yes,50854,3,3,Indeed,4,5
+EMP-10725,Joseph Martinez,Female,Finance,Finance Manager,2022-11-08,2023-03-04,Yes,109080,3,3,Website,4,1
+EMP-10726,James Brown,Male,Marketing,Marketing Manager,2021-10-24,,No,90092,3,5,Indeed,4,1
+EMP-10727,Richard Williams,Male,HR,HR Specialist,2020-08-17,2021-10-19,Yes,51737,1,2,Referral,3,0
+EMP-10728,James Brown,Male,HR,HR Specialist,2021-11-11,,No,47301,4,3,Referral,2,1
+EMP-10729,James Williams,Female,Sales,Sales Representative,2025-10-05,,No,46108,3,5,Indeed,2,2
+EMP-10730,Joseph Brown,Female,HR,HR Manager,2021-06-16,,No,90979,5,5,Website,1,0
+EMP-10731,Robert Williams,Male,Engineering,Engineering Manager,2025-11-27,,No,105108,3,4,Referral,1,6
+EMP-10732,Karen Martinez,Male,Finance,Financial Analyst,2021-04-06,,No,72041,3,4,Referral,2,6
+EMP-10733,Thomas Martinez,Female,Engineering,Software Engineer,2024-01-02,,No,61487,2,4,Website,3,3
+EMP-10734,Thomas Davis,Male,HR,HR Manager,2023-03-07,,No,95145,4,4,Website,3,4
+EMP-10735,Richard Martinez,Male,Engineering,DevOps Engineer,2021-09-22,,No,72362,4,4,Career Fair,4,4
+EMP-10736,Jennifer Garcia,Female,Finance,Accountant,2021-02-21,,No,71280,3,4,LinkedIn,1,3
+EMP-10737,Thomas Martinez,Female,Marketing,Content Strategist,2023-12-23,,No,54913,3,5,Career Fair,4,0
+EMP-10738,Jennifer Davis,Male,HR,HR Manager,2020-08-23,,No,98327,5,3,Referral,1,6
+EMP-10739,William Brown,Male,Sales,Sales Representative,2023-01-24,,No,55071,3,3,LinkedIn,3,2
+EMP-10740,William Brown,Male,Operations,Operations Manager,2020-01-27,,No,80795,3,3,Referral,4,6
+EMP-10741,Charles Smith,Female,Operations,Operations Analyst,2023-05-20,,No,43602,3,4,Indeed,4,5
+EMP-10742,Joseph Garcia,Male,HR,HR Specialist,2023-08-25,,No,46875,3,4,Career Fair,3,1
+EMP-10743,Charles Williams,Female,Operations,Operations Analyst,2024-04-01,,No,50130,3,4,Referral,4,6
+EMP-10744,Sarah Jones,Female,Finance,Accountant,2024-10-29,,No,72588,5,3,LinkedIn,3,4
+EMP-10745,Karen Martinez,Female,Marketing,Marketing Coordinator,2023-04-28,2024-12-31,Yes,46371,3,3,LinkedIn,4,5
+EMP-10746,Elizabeth Johnson,Male,Sales,Account Executive,2024-09-13,,No,50933,1,4,Indeed,2,1
+EMP-10747,John Miller,Female,Engineering,DevOps Engineer,2022-06-23,2023-07-09,Yes,66223,2,2,Website,3,6
+EMP-10748,Susan Miller,Male,Sales,Sales Representative,2024-07-24,,No,46942,3,2,Career Fair,2,1
+EMP-10749,Michael Jones,Female,Operations,Operations Manager,2021-05-08,,No,82966,3,3,Website,4,2
+EMP-10750,Michael Smith,Male,Marketing,Marketing Coordinator,2023-05-25,,No,45383,4,4,Website,4,3
+EMP-10751,Joseph Martinez,Male,Operations,Operations Analyst,2022-06-13,,No,43241,3,5,Career Fair,4,4
+EMP-10752,Jennifer Miller,Male,Engineering,Engineering Manager,2023-11-23,,No,105120,5,3,Career Fair,4,5
+EMP-10753,Mary Brown,Male,HR,HR Manager,2024-07-28,,No,95268,4,2,Referral,2,3
+EMP-10754,Susan Rodriguez,Male,HR,HR Specialist,2020-11-22,,No,45253,4,3,Website,3,1
+EMP-10755,Thomas Smith,Female,Sales,Sales Representative,2025-06-07,,No,63161,3,4,Career Fair,4,0
+EMP-10756,James Jones,Male,Operations,Operations Analyst,2022-10-13,,No,52466,3,2,Career Fair,2,5
+EMP-10757,Joseph Williams,Female,HR,HR Specialist,2021-06-14,2025-09-09,Yes,50924,3,3,LinkedIn,4,1
+EMP-10758,John Smith,Female,Engineering,Engineering Manager,2023-01-17,,No,105708,3,1,Indeed,2,3
+EMP-10759,Mary Rodriguez,Male,Marketing,Marketing Manager,2022-08-15,,No,93501,2,1,Career Fair,2,1
+EMP-10760,Barbara Brown,Male,Sales,Sales Representative,2023-08-03,2025-07-18,Yes,47121,5,3,LinkedIn,1,1
+EMP-10761,Patricia Williams,Male,Sales,Sales Manager,2024-05-11,,No,90610,4,3,LinkedIn,2,4
+EMP-10762,Richard Miller,Male,Engineering,DevOps Engineer,2020-11-24,,No,82800,3,1,Referral,1,3
+EMP-10763,Michael Davis,Male,Sales,Account Executive,2022-05-15,2024-02-21,Yes,49519,3,2,Website,4,0
+EMP-10764,Sarah Martinez,Male,HR,HR Specialist,2025-02-06,,No,55746,5,4,Referral,2,2
+EMP-10765,Jennifer Garcia,Female,Sales,Sales Manager,2020-02-24,,No,86484,5,4,Website,2,4
+EMP-10766,Charles Smith,Male,Sales,Account Executive,2021-01-20,,No,49825,3,4,Referral,1,0
+EMP-10767,Robert Garcia,Female,HR,HR Specialist,2021-04-16,,No,58854,3,1,Career Fair,4,5
+EMP-10768,David Williams,Female,HR,HR Manager,2020-05-03,,No,86865,4,4,Website,1,1
+EMP-10769,David Garcia,Male,Engineering,Software Engineer,2025-08-28,,No,79062,4,4,Indeed,4,4
+EMP-10770,David Williams,Female,Operations,Operations Analyst,2020-07-19,,No,53538,2,3,Career Fair,2,1
+EMP-10771,Robert Johnson,Male,Finance,Finance Manager,2021-09-26,,No,107187,3,4,Indeed,2,5
+EMP-10772,Michael Brown,Female,Engineering,DevOps Engineer,2022-07-30,,No,73162,3,5,Referral,4,0
+EMP-10773,Barbara Miller,Female,Engineering,Engineering Manager,2023-10-03,,No,114862,3,4,Career Fair,4,0
+EMP-10774,Richard Miller,Male,HR,HR Manager,2024-07-27,,No,93109,3,3,Indeed,3,3
+EMP-10775,Elizabeth Miller,Female,Sales,Sales Manager,2021-02-28,2024-01-19,Yes,82148,3,5,Career Fair,3,3
+EMP-10776,Richard Miller,Female,Operations,Operations Manager,2023-04-08,2025-10-30,Yes,86364,3,5,Career Fair,1,0
+EMP-10777,Richard Martinez,Male,Engineering,Engineering Manager,2022-03-04,,No,108762,3,4,Referral,1,5
+EMP-10778,Richard Miller,Male,Engineering,Engineering Manager,2020-04-17,,No,109627,3,4,Referral,2,2
+EMP-10779,Karen Davis,Male,HR,HR Specialist,2025-02-13,2025-05-01,Yes,53103,5,5,Website,4,3
+EMP-10780,Charles Johnson,Male,Marketing,Marketing Coordinator,2023-08-19,,No,50888,4,4,Referral,4,4
+EMP-10781,Elizabeth Miller,Male,Sales,Account Executive,2024-11-14,,No,43323,4,3,Referral,4,5
+EMP-10782,Elizabeth Smith,Male,Marketing,Marketing Coordinator,2020-10-27,,No,51900,4,4,LinkedIn,3,5
+EMP-10783,Susan Williams,Male,HR,HR Specialist,2025-12-27,,No,53052,3,3,Indeed,4,4
+EMP-10784,Michael Williams,Male,Sales,Account Executive,2021-07-21,,No,52798,3,5,Indeed,1,6
+EMP-10785,Jennifer Johnson,Female,Sales,Sales Manager,2021-01-22,2023-11-11,Yes,95403,2,1,Referral,1,0
+EMP-10786,Mary Jones,Male,Operations,Operations Analyst,2020-10-27,,No,54169,3,1,Indeed,3,3
+EMP-10787,Jessica Garcia,Female,HR,Recruiter,2025-10-19,,No,52295,5,5,Referral,4,3
+EMP-10788,Karen Smith,Female,HR,HR Specialist,2020-01-10,,No,49649,4,4,Career Fair,2,0
+EMP-10789,Karen Johnson,Female,Operations,Operations Analyst,2023-02-18,,No,41695,3,4,Career Fair,4,5
+EMP-10790,Michael Smith,Female,Sales,Account Executive,2023-01-24,,No,52148,5,4,LinkedIn,2,4
+EMP-10791,Jessica Miller,Male,HR,Recruiter,2024-01-19,,No,51038,4,3,LinkedIn,2,6
+EMP-10792,Thomas Martinez,Male,Engineering,Engineering Manager,2020-09-27,,No,111357,4,5,Referral,4,1
+EMP-10793,Joseph Johnson,Female,Operations,Operations Analyst,2022-01-26,,No,43616,3,5,Indeed,1,3
+EMP-10794,James Williams,Female,Marketing,Content Strategist,2021-11-15,,No,44594,4,5,Referral,2,4
+EMP-10795,Jessica Johnson,Female,Engineering,Software Engineer,2025-06-23,,No,75265,3,4,Referral,4,5
+EMP-10796,Sarah Miller,Male,Engineering,Data Scientist,2020-12-25,,No,69802,2,2,Referral,2,5
+EMP-10797,Patricia Martinez,Female,Engineering,Data Scientist,2023-03-27,,No,73407,4,3,Website,2,6
+EMP-10798,Richard Miller,Female,HR,HR Manager,2021-01-27,2021-03-16,Yes,90141,4,4,Website,4,2
+EMP-10799,Robert Jones,Male,Marketing,Marketing Manager,2023-11-17,,No,90148,3,2,Indeed,1,4
+EMP-10800,David Jones,Male,HR,HR Manager,2024-11-18,,No,94691,3,3,Career Fair,4,0
+EMP-10801,David Williams,Male,Operations,Operations Analyst,2025-12-16,,No,47419,5,5,LinkedIn,4,2
+EMP-10802,Jennifer Smith,Female,HR,Recruiter,2025-10-07,,No,50480,5,5,Career Fair,3,2
+EMP-10803,Michael Rodriguez,Female,Sales,Sales Representative,2022-10-01,,No,47688,4,2,Website,3,3
+EMP-10804,Jennifer Martinez,Male,Marketing,Marketing Manager,2024-02-07,,No,87827,4,3,Referral,2,5
+EMP-10805,James Garcia,Male,Operations,Operations Analyst,2023-03-15,2024-04-12,Yes,48454,4,3,Career Fair,4,1
+EMP-10806,Mary Johnson,Female,Finance,Financial Analyst,2021-04-06,2023-01-15,Yes,71110,3,2,Career Fair,2,5
+EMP-10807,Richard Johnson,Female,Operations,Operations Manager,2022-05-05,2025-03-01,Yes,87606,3,2,Career Fair,2,0
+EMP-10808,Charles Martinez,Female,HR,HR Manager,2020-10-20,,No,96278,3,4,Website,4,2
+EMP-10809,Charles Williams,Male,HR,HR Specialist,2024-07-27,,No,45526,3,4,Indeed,4,0
+EMP-10810,Thomas Martinez,Male,Engineering,Software Engineer,2021-07-15,2023-05-19,Yes,69065,4,1,Website,1,0
+EMP-10811,Robert Martinez,Male,Operations,Operations Analyst,2020-09-29,2021-07-11,Yes,47801,3,5,Website,3,2
+EMP-10812,Sarah Williams,Female,Operations,Operations Analyst,2022-02-10,,No,57234,1,5,Referral,3,5
+EMP-10813,Sarah Davis,Male,Finance,Financial Analyst,2025-11-29,,No,70982,3,5,Referral,2,5
+EMP-10814,Patricia Smith,Male,Sales,Sales Representative,2021-03-16,2024-05-19,Yes,55159,4,3,Referral,2,4
+EMP-10815,Barbara Jones,Male,Operations,Operations Manager,2020-08-19,,No,82572,3,4,Website,4,3
+EMP-10816,John Jones,Female,Operations,Operations Analyst,2024-07-22,,No,51335,2,4,Indeed,2,5
+EMP-10817,Barbara Martinez,Male,Marketing,Marketing Coordinator,2022-09-09,,No,54448,3,5,Career Fair,3,0
+EMP-10818,Sarah Johnson,Female,Sales,Sales Manager,2025-06-11,,No,90411,3,3,LinkedIn,2,2
+EMP-10819,James Johnson,Female,Engineering,Engineering Manager,2020-11-22,,No,115327,3,4,LinkedIn,4,0
+EMP-10820,Thomas Garcia,Female,Finance,Financial Analyst,2025-03-02,,No,67413,4,3,LinkedIn,4,1
+EMP-10821,Barbara Rodriguez,Female,Marketing,Marketing Manager,2021-01-31,2021-11-15,Yes,97046,1,4,Referral,2,3
+EMP-10822,Charles Jones,Male,Operations,Operations Manager,2022-02-12,,No,101494,3,4,Website,3,6
+EMP-10823,Joseph Rodriguez,Female,HR,Recruiter,2024-06-05,,No,48185,3,5,Indeed,4,6
+EMP-10824,David Johnson,Male,Sales,Account Executive,2022-01-15,,No,47772,3,2,LinkedIn,4,6
+EMP-10825,James Miller,Male,Marketing,Content Strategist,2024-05-19,,No,57266,4,4,Website,1,5
+EMP-10826,Susan Rodriguez,Female,Engineering,Software Engineer,2025-03-02,,No,77897,5,4,Career Fair,2,1
+EMP-10827,John Garcia,Male,Finance,Financial Analyst,2020-06-07,,No,67385,3,3,Career Fair,3,5
+EMP-10828,Linda Rodriguez,Male,HR,Recruiter,2024-02-10,,No,47899,3,1,Referral,4,1
+EMP-10829,Elizabeth Rodriguez,Male,Marketing,Marketing Manager,2024-02-25,,No,88591,3,4,LinkedIn,3,0
+EMP-10830,James Garcia,Male,Marketing,Content Strategist,2020-01-28,,No,43277,3,3,LinkedIn,2,3
+EMP-10831,Patricia Davis,Male,Engineering,Data Scientist,2021-12-03,,No,65406,3,3,Career Fair,2,4
+EMP-10832,William Johnson,Female,Operations,Operations Manager,2021-05-17,,No,84979,3,4,Indeed,2,0
+EMP-10833,Michael Jones,Male,Engineering,Engineering Manager,2023-08-01,2025-01-02,Yes,106161,5,3,Referral,3,0
+EMP-10834,Susan Davis,Female,Operations,Operations Analyst,2022-10-06,,No,49826,3,5,Career Fair,4,1
+EMP-10835,Patricia Johnson,Male,Engineering,DevOps Engineer,2022-12-05,2024-12-04,Yes,71171,1,4,Website,4,4
+EMP-10836,James Miller,Female,HR,Recruiter,2024-02-18,,No,57752,4,3,LinkedIn,2,1
+EMP-10837,William Johnson,Female,Operations,Operations Analyst,2025-09-01,,No,45008,3,4,Career Fair,2,1
+EMP-10838,Charles Williams,Male,Sales,Sales Representative,2023-05-31,2023-07-18,Yes,54921,3,3,LinkedIn,2,0
+EMP-10839,Mary Miller,Female,Finance,Financial Analyst,2025-12-15,,No,68930,3,4,Indeed,4,5
+EMP-10840,Mary Jones,Male,HR,Recruiter,2022-05-21,,No,49752,4,3,Referral,2,0
+EMP-10841,James Smith,Female,Engineering,Data Scientist,2024-01-06,2025-06-22,Yes,73374,5,2,Referral,3,2
+EMP-10842,Elizabeth Johnson,Male,Operations,Operations Analyst,2025-10-22,2025-12-14,Yes,44386,4,2,Website,3,1
+EMP-10843,William Brown,Female,Sales,Sales Representative,2021-02-09,,No,51912,2,4,Website,2,1
+EMP-10844,Joseph Johnson,Male,Finance,Finance Manager,2022-12-01,,No,110832,4,5,Referral,2,0
+EMP-10845,Robert Brown,Female,Finance,Finance Manager,2022-02-23,,No,112462,5,5,Website,1,3
+EMP-10846,John Davis,Female,Finance,Finance Manager,2020-03-08,2020-10-10,Yes,111445,3,4,Indeed,1,6
+EMP-10847,Michael Miller,Female,Operations,Operations Analyst,2021-05-29,,No,62276,4,4,Career Fair,4,4
+EMP-10848,William Brown,Male,Sales,Sales Representative,2024-11-11,,No,46811,3,1,Indeed,4,4
+EMP-10849,Thomas Jones,Female,Engineering,Data Scientist,2022-04-14,,No,67345,2,3,Website,3,0
+EMP-10850,Robert Jones,Male,HR,HR Specialist,2025-06-18,,No,46884,5,3,Indeed,3,5
+EMP-10851,Karen Garcia,Female,Sales,Account Executive,2024-09-02,,No,47222,4,4,Referral,3,0
+EMP-10852,James Garcia,Male,Operations,Operations Manager,2021-07-03,,No,86813,5,4,Referral,1,5
+EMP-10853,Richard Jones,Male,Marketing,Marketing Coordinator,2022-10-04,,No,55945,3,4,Referral,4,1
+EMP-10854,Joseph Brown,Female,HR,HR Specialist,2024-01-28,,No,57102,3,4,LinkedIn,2,1
+EMP-10855,Charles Davis,Male,Operations,Operations Manager,2020-03-06,,No,87146,3,3,Referral,2,0
+EMP-10856,Robert Johnson,Female,Engineering,Engineering Manager,2025-06-27,,No,105838,2,4,Career Fair,1,4
+EMP-10857,Patricia Miller,Female,Sales,Sales Representative,2020-02-12,2020-05-07,Yes,52357,2,5,LinkedIn,1,6
+EMP-10858,Patricia Rodriguez,Female,Operations,Operations Analyst,2021-09-20,,No,47238,3,4,Indeed,2,2
+EMP-10859,David Davis,Male,Engineering,Software Engineer,2024-08-15,,No,73164,3,2,Referral,1,4
+EMP-10860,Elizabeth Johnson,Female,Engineering,Software Engineer,2021-11-27,,No,71014,3,4,LinkedIn,3,1
+EMP-10861,Richard Johnson,Female,Engineering,Software Engineer,2021-11-28,2023-11-11,Yes,62421,5,3,LinkedIn,1,2
+EMP-10862,John Smith,Male,Engineering,Engineering Manager,2024-07-06,,No,117737,3,4,Referral,3,4
+EMP-10863,Elizabeth Garcia,Male,HR,Recruiter,2025-08-17,,No,58979,5,5,Referral,1,6
+EMP-10864,James Williams,Male,HR,HR Specialist,2023-04-28,,No,46936,4,5,Career Fair,1,0
+EMP-10865,Charles Miller,Female,Engineering,Software Engineer,2022-09-30,,No,68061,3,4,Indeed,4,3
+EMP-10866,Susan Martinez,Female,Engineering,DevOps Engineer,2023-04-05,,No,71429,3,4,Career Fair,2,3
+EMP-10867,John Martinez,Female,Finance,Finance Manager,2025-11-24,2026-01-06,Yes,111672,4,3,Indeed,1,2
+EMP-10868,Sarah Davis,Male,Sales,Sales Representative,2022-12-21,,No,53292,4,5,Referral,3,3
+EMP-10869,Robert Rodriguez,Female,Engineering,DevOps Engineer,2021-11-28,,No,80051,4,2,LinkedIn,2,3
+EMP-10870,James Miller,Female,Sales,Account Executive,2020-11-25,,No,49115,2,5,Website,1,1
+EMP-10871,Barbara Williams,Male,Engineering,Software Engineer,2020-02-08,,No,66008,4,4,Website,4,5
+EMP-10872,Robert Rodriguez,Female,Marketing,Content Strategist,2022-11-14,,No,43103,4,4,Career Fair,2,0
+EMP-10873,Mary Martinez,Male,Finance,Accountant,2020-02-03,,No,66345,4,4,Career Fair,3,4
+EMP-10874,Thomas Jones,Male,Marketing,Marketing Coordinator,2022-04-24,2023-07-31,Yes,49834,3,5,LinkedIn,4,4
+EMP-10875,Mary Brown,Female,Engineering,Software Engineer,2025-11-21,,No,78972,3,4,Career Fair,4,1
+EMP-10876,Mary Garcia,Female,Engineering,Data Scientist,2020-12-02,,No,67411,2,4,LinkedIn,1,1
+EMP-10877,Elizabeth Williams,Male,Sales,Sales Representative,2025-01-29,,No,51118,4,3,LinkedIn,1,1
+EMP-10878,William Johnson,Male,Finance,Financial Analyst,2020-05-21,2022-06-20,Yes,69917,3,5,LinkedIn,3,3
+EMP-10879,Thomas Brown,Female,Marketing,Marketing Manager,2023-01-10,2025-12-06,Yes,95941,4,2,Indeed,1,4
+EMP-10880,Robert Smith,Female,Marketing,Marketing Manager,2020-04-26,2021-06-12,Yes,102634,3,4,Referral,2,1
+EMP-10881,Robert Williams,Female,Marketing,Marketing Coordinator,2022-11-19,,No,47345,3,5,Referral,4,1
+EMP-10882,Michael Martinez,Male,Engineering,Engineering Manager,2020-10-29,,No,107552,2,5,LinkedIn,1,3
+EMP-10883,Patricia Davis,Female,Engineering,Data Scientist,2021-05-16,2022-06-16,Yes,75220,3,4,LinkedIn,4,2
+EMP-10884,Jessica Jones,Female,Operations,Operations Analyst,2021-01-20,,No,53409,3,4,Website,4,6
+EMP-10885,Karen Williams,Female,HR,HR Manager,2025-04-24,,No,99233,3,4,Referral,3,5
+EMP-10886,Mary Martinez,Male,Operations,Operations Analyst,2025-12-14,,No,52919,1,5,Website,2,4
+EMP-10887,Richard Johnson,Male,Marketing,Content Strategist,2025-09-09,,No,48203,3,4,LinkedIn,4,0
+EMP-10888,John Williams,Male,Marketing,Content Strategist,2021-09-11,,No,52953,3,3,Career Fair,4,1
+EMP-10889,Jessica Johnson,Female,Marketing,Marketing Coordinator,2024-08-20,2025-07-06,Yes,55543,5,2,Indeed,1,4
+EMP-10890,Richard Smith,Female,Marketing,Content Strategist,2021-10-25,,No,54102,3,1,LinkedIn,4,2
+EMP-10891,William Williams,Male,Engineering,Software Engineer,2022-04-30,,No,72536,2,5,Career Fair,4,4
+EMP-10892,Michael Jones,Male,Sales,Sales Representative,2023-08-24,2024-11-25,Yes,55333,5,3,Referral,4,3
+EMP-10893,Sarah Williams,Female,HR,HR Manager,2024-11-06,,No,95846,4,4,Career Fair,2,0
+EMP-10894,Charles Martinez,Male,HR,HR Manager,2022-09-10,2024-07-19,Yes,96910,3,4,LinkedIn,1,6
+EMP-10895,Susan Jones,Male,Marketing,Marketing Coordinator,2025-05-24,2025-12-30,Yes,53243,3,4,Career Fair,2,3
+EMP-10896,Sarah Williams,Female,Engineering,Data Scientist,2021-10-13,2023-11-27,Yes,69164,5,4,Indeed,1,2
+EMP-10897,Elizabeth Rodriguez,Male,Operations,Operations Manager,2025-07-09,,No,90733,3,4,Career Fair,4,4
+EMP-10898,David Johnson,Male,Marketing,Content Strategist,2023-03-05,,No,56032,3,3,Indeed,3,6
+EMP-10899,Susan Jones,Male,Sales,Sales Representative,2020-10-05,,No,45915,3,4,LinkedIn,1,5
+EMP-10900,Joseph Rodriguez,Male,Operations,Operations Manager,2023-07-30,,No,91843,3,4,Indeed,2,6
+EMP-10901,Jessica Johnson,Female,Marketing,Content Strategist,2025-06-26,2025-10-06,Yes,48033,1,4,Career Fair,3,5
+EMP-10902,William Jones,Female,Operations,Operations Analyst,2020-01-13,,No,50143,1,1,Career Fair,3,2
+EMP-10903,Jennifer Martinez,Female,Engineering,Engineering Manager,2021-08-21,,No,116392,3,5,Website,4,1
+EMP-10904,Richard Williams,Female,HR,HR Manager,2021-05-07,2022-02-03,Yes,90955,3,4,Career Fair,4,6
+EMP-10905,William Rodriguez,Male,HR,HR Specialist,2020-10-16,,No,50232,1,1,LinkedIn,2,0
+EMP-10906,Karen Rodriguez,Male,Finance,Financial Analyst,2020-03-19,,No,63200,5,4,Indeed,2,1
+EMP-10907,Linda Jones,Male,Finance,Accountant,2023-03-20,,No,73731,4,3,Referral,1,5
+EMP-10908,Charles Johnson,Male,Marketing,Marketing Manager,2021-01-16,2021-07-23,Yes,93227,2,3,LinkedIn,4,6
+EMP-10909,Barbara Brown,Female,Sales,Sales Manager,2020-03-09,2024-12-22,Yes,100816,2,5,Career Fair,4,2
+EMP-10910,Joseph Williams,Male,HR,HR Specialist,2021-07-09,2023-07-11,Yes,48461,3,5,Website,3,3
+EMP-10911,Karen Martinez,Male,Engineering,Data Scientist,2021-01-12,,No,71095,3,4,Indeed,2,1
+EMP-10912,Barbara Johnson,Male,Sales,Sales Manager,2021-03-06,2022-10-17,Yes,91246,2,4,Indeed,4,1
+EMP-10913,John Garcia,Female,Marketing,Marketing Manager,2024-03-20,,No,97887,3,4,Career Fair,2,1
+EMP-10914,William Miller,Male,Finance,Finance Manager,2022-08-26,,No,109523,4,5,Indeed,4,3
+EMP-10915,Karen Jones,Female,Finance,Accountant,2025-03-01,,No,71395,3,4,Career Fair,1,3
+EMP-10916,Jennifer Smith,Female,Finance,Financial Analyst,2022-06-30,,No,73039,4,4,Website,3,3
+EMP-10917,James Johnson,Male,HR,Recruiter,2021-07-31,,No,50933,3,3,Referral,2,6
+EMP-10918,David Johnson,Male,HR,HR Manager,2020-02-03,,No,87767,3,4,Referral,2,4
+EMP-10919,John Miller,Female,Finance,Accountant,2024-06-26,,No,70970,2,3,Indeed,1,4
+EMP-10920,Susan Miller,Female,HR,HR Specialist,2021-09-04,,No,55368,4,4,LinkedIn,4,0
+EMP-10921,Patricia Davis,Male,Finance,Financial Analyst,2025-01-10,2025-11-30,Yes,64867,3,1,Career Fair,1,3
+EMP-10922,Elizabeth Williams,Female,Sales,Account Executive,2024-06-26,,No,50664,3,1,LinkedIn,4,5
+EMP-10923,Elizabeth Jones,Female,HR,Recruiter,2020-09-04,2022-06-07,Yes,46499,4,4,Website,4,3
+EMP-10924,Patricia Garcia,Male,Sales,Sales Representative,2020-05-28,,No,55975,2,5,LinkedIn,4,1
+EMP-10925,Jennifer Johnson,Male,Operations,Operations Manager,2024-07-28,,No,82384,5,5,LinkedIn,1,0
+EMP-10926,Mary Jones,Male,HR,Recruiter,2025-11-07,,No,47205,4,4,Website,2,4
+EMP-10927,Joseph Johnson,Male,HR,HR Specialist,2024-12-19,,No,51886,3,4,Career Fair,2,4
+EMP-10928,Jessica Davis,Female,HR,HR Manager,2024-02-08,,No,97827,2,5,Indeed,3,4
+EMP-10929,Linda Brown,Male,Sales,Sales Manager,2020-07-06,,No,89671,1,3,Indeed,2,3
+EMP-10930,Patricia Garcia,Male,Finance,Finance Manager,2024-05-15,,No,107224,4,3,Referral,2,6
+EMP-10931,Thomas Johnson,Male,Engineering,Data Scientist,2023-04-12,,No,79405,4,4,Career Fair,2,0
+EMP-10932,William Miller,Male,Operations,Operations Manager,2024-11-28,,No,82759,2,5,LinkedIn,2,0
+EMP-10933,Joseph Williams,Female,Sales,Sales Manager,2025-08-18,,No,79005,3,3,Website,1,2
+EMP-10934,Susan Brown,Male,Marketing,Marketing Manager,2023-08-31,,No,92200,3,4,Website,1,5
+EMP-10935,Richard Miller,Male,HR,HR Specialist,2023-06-05,,No,47489,3,4,Indeed,4,0
+EMP-10936,Mary Brown,Male,Engineering,Software Engineer,2020-06-14,,No,64893,3,3,LinkedIn,3,1
+EMP-10937,Karen Miller,Female,Marketing,Marketing Coordinator,2021-11-14,,No,53541,3,3,Referral,3,5
+EMP-10938,Karen Jones,Male,Sales,Sales Representative,2024-04-12,,No,51219,3,3,Website,2,1
+EMP-10939,David Johnson,Male,Engineering,Data Scientist,2023-11-15,,No,67179,5,4,Indeed,1,1
+EMP-10940,William Johnson,Male,Operations,Operations Analyst,2025-01-19,,No,43598,5,4,Referral,2,3
+EMP-10941,Patricia Smith,Male,Finance,Finance Manager,2022-06-22,2023-01-30,Yes,114362,3,3,Indeed,1,2
+EMP-10942,David Davis,Female,Operations,Operations Manager,2024-08-22,,No,93251,4,3,Referral,3,2
+EMP-10943,David Rodriguez,Female,Sales,Sales Manager,2025-10-31,,No,89504,4,1,Website,2,5
+EMP-10944,Robert Garcia,Female,Sales,Sales Representative,2024-11-29,,No,59233,3,4,Career Fair,4,5
+EMP-10945,Patricia Jones,Female,Finance,Accountant,2022-04-04,,No,64649,4,4,Referral,3,2
+EMP-10946,Michael Smith,Female,Finance,Accountant,2023-09-08,,No,62372,3,5,Career Fair,1,0
+EMP-10947,Jessica Williams,Female,Operations,Operations Analyst,2024-06-13,,No,46540,3,4,Referral,3,0
+EMP-10948,Elizabeth Smith,Female,Sales,Sales Representative,2022-05-29,2024-06-18,Yes,49772,2,4,Website,1,0
+EMP-10949,William Williams,Female,HR,HR Manager,2025-08-29,2025-12-30,Yes,91216,3,2,Website,2,3
+EMP-10950,Charles Johnson,Female,Engineering,Software Engineer,2024-01-10,,No,68793,3,4,Referral,4,0
+EMP-10951,William Jones,Female,Engineering,Engineering Manager,2025-10-10,,No,111760,4,2,Referral,3,1
+EMP-10952,Susan Rodriguez,Male,HR,Recruiter,2020-09-22,,No,43742,3,4,Referral,4,6
+EMP-10953,Susan Johnson,Male,Finance,Financial Analyst,2025-11-26,,No,77218,3,4,Referral,3,3
+EMP-10954,Joseph Miller,Female,Marketing,Marketing Coordinator,2024-10-02,,No,49589,5,4,LinkedIn,3,6
+EMP-10955,Linda Martinez,Female,Engineering,Data Scientist,2020-06-15,,No,75586,2,4,Career Fair,4,6
+EMP-10956,Mary Johnson,Male,HR,HR Manager,2020-11-28,,No,91713,3,5,Referral,3,6
+EMP-10957,Mary Johnson,Male,Operations,Operations Analyst,2024-05-22,,No,52283,3,5,Indeed,2,2
+EMP-10958,Elizabeth Smith,Female,Finance,Finance Manager,2021-09-15,,No,112848,2,3,LinkedIn,1,1
+EMP-10959,Michael Johnson,Female,Sales,Account Executive,2023-10-10,2024-05-15,Yes,52238,2,2,Career Fair,2,6
+EMP-10960,Sarah Jones,Female,Operations,Operations Analyst,2023-09-05,,No,53213,3,3,Indeed,2,1
+EMP-10961,Thomas Rodriguez,Male,Marketing,Content Strategist,2022-06-20,,No,56645,4,5,Referral,3,3
+EMP-10962,Richard Johnson,Female,Marketing,Content Strategist,2021-04-05,2024-08-05,Yes,50982,3,2,LinkedIn,3,0
+EMP-10963,Karen Davis,Male,HR,HR Specialist,2023-12-24,,No,53545,3,5,Career Fair,2,2
+EMP-10964,Thomas Miller,Male,Engineering,DevOps Engineer,2022-12-29,,No,69551,3,4,Website,3,6
+EMP-10965,Elizabeth Miller,Male,Operations,Operations Manager,2023-03-15,,No,97200,3,3,Career Fair,3,1
+EMP-10966,David Martinez,Female,Finance,Finance Manager,2023-06-08,2023-10-14,Yes,106618,1,5,LinkedIn,1,3
+EMP-10967,Jessica Garcia,Male,Operations,Operations Analyst,2020-11-23,,No,59004,4,4,Indeed,1,0
+EMP-10968,Karen Jones,Male,Sales,Account Executive,2020-08-14,,No,49799,4,4,Career Fair,2,2
+EMP-10969,Patricia Davis,Female,Engineering,DevOps Engineer,2021-08-31,,No,62846,3,4,Referral,2,3
+EMP-10970,Thomas Brown,Male,Finance,Accountant,2025-05-08,,No,70640,3,5,LinkedIn,3,6
+EMP-10971,Susan Martinez,Male,HR,HR Specialist,2025-10-21,,No,46594,3,5,Website,4,4
+EMP-10972,Barbara Garcia,Male,Sales,Sales Manager,2023-08-21,2025-03-02,Yes,94203,4,4,Career Fair,3,0
+EMP-10973,Patricia Davis,Male,Sales,Account Executive,2024-08-06,2025-11-03,Yes,46736,1,5,Referral,3,3
+EMP-10974,Barbara Johnson,Male,HR,HR Specialist,2024-07-18,,No,47769,3,4,Website,3,3
+EMP-10975,Karen Smith,Male,Finance,Financial Analyst,2022-03-28,2022-08-26,Yes,60552,1,4,LinkedIn,2,1
+EMP-10976,Sarah Garcia,Male,Engineering,Engineering Manager,2020-08-14,,No,107738,5,4,Website,1,2
+EMP-10977,John Miller,Male,Finance,Financial Analyst,2021-02-06,2022-06-12,Yes,57880,4,2,Referral,3,3
+EMP-10978,Jessica Jones,Male,Sales,Sales Representative,2020-03-22,,No,42080,3,5,Indeed,1,4
+EMP-10979,Jessica Smith,Female,Marketing,Marketing Manager,2021-01-24,2021-10-22,Yes,93802,4,4,Career Fair,3,2
+EMP-10980,Michael Garcia,Female,Sales,Sales Representative,2021-12-21,,No,53929,3,3,LinkedIn,1,6
+EMP-10981,James Brown,Male,Sales,Sales Representative,2021-01-28,2024-10-30,Yes,52127,3,1,Career Fair,2,2
+EMP-10982,Robert Martinez,Female,Marketing,Marketing Manager,2021-01-15,2025-01-28,Yes,85165,2,5,LinkedIn,3,6
+EMP-10983,Linda Davis,Female,HR,HR Manager,2022-06-28,,No,89761,3,3,Indeed,1,0
+EMP-10984,Barbara Miller,Female,HR,HR Specialist,2021-09-24,,No,49981,4,4,Indeed,2,0
+EMP-10985,Barbara Williams,Male,Engineering,Engineering Manager,2025-07-12,,No,104208,5,1,Career Fair,3,2
+EMP-10986,Charles Miller,Female,Sales,Sales Representative,2022-05-17,2024-12-11,Yes,57516,3,1,Website,1,1
+EMP-10987,Michael Miller,Male,Operations,Operations Manager,2024-07-12,,No,94386,4,1,LinkedIn,1,4
+EMP-10988,David Jones,Male,Sales,Sales Manager,2025-04-15,,No,88895,4,5,Career Fair,1,6
+EMP-10989,Patricia Rodriguez,Female,Operations,Operations Manager,2024-07-19,,No,90134,3,4,Career Fair,3,1
+EMP-10990,Richard Davis,Male,Engineering,Software Engineer,2022-05-22,,No,71041,2,3,Referral,3,4
+EMP-10991,Richard Smith,Female,HR,Recruiter,2025-08-10,,No,39791,4,5,Referral,1,2
+EMP-10992,Charles Garcia,Female,Engineering,Engineering Manager,2023-12-08,,No,108764,3,4,LinkedIn,4,5
+EMP-10993,Sarah Brown,Female,Sales,Account Executive,2020-09-04,,No,46590,4,4,Referral,4,1
+EMP-10994,William Jones,Female,Marketing,Marketing Coordinator,2021-12-07,2022-08-28,Yes,44991,2,4,Indeed,1,1
+EMP-10995,Thomas Davis,Female,Sales,Account Executive,2021-12-09,,No,48594,5,5,LinkedIn,1,5
+EMP-10996,Barbara Rodriguez,Male,Finance,Accountant,2022-12-22,,No,78988,2,4,LinkedIn,2,1
+EMP-10997,David Martinez,Female,Operations,Operations Manager,2020-08-09,2025-02-08,Yes,93204,4,2,Career Fair,3,2
+EMP-10998,Susan Garcia,Female,HR,HR Manager,2020-04-06,2020-08-18,Yes,87144,3,3,Indeed,1,4
+EMP-10999,Michael Garcia,Female,Engineering,Engineering Manager,2024-12-15,,No,112862,4,3,LinkedIn,1,0
+EMP-11000,Linda Martinez,Female,Finance,Finance Manager,2021-01-11,,No,116996,4,4,Website,4,2
+EMP-11001,William Brown,Female,Engineering,Data Scientist,2022-01-25,,No,74623,3,3,Referral,2,3
+EMP-11002,Susan Garcia,Male,HR,HR Manager,2024-04-19,,No,90298,5,4,LinkedIn,4,6
+EMP-11003,Susan Brown,Male,Finance,Accountant,2023-06-20,,No,66765,4,4,Website,3,2
+EMP-11004,Patricia Johnson,Female,Marketing,Marketing Manager,2021-04-06,2022-05-09,Yes,93491,3,5,Website,4,0
+EMP-11005,Jennifer Johnson,Female,HR,HR Manager,2023-12-30,2026-01-04,Yes,91967,2,1,LinkedIn,2,0
+EMP-11006,Robert Rodriguez,Female,Marketing,Content Strategist,2021-01-30,,No,54475,4,3,Career Fair,3,6
+EMP-11007,David Martinez,Male,Operations,Operations Analyst,2020-08-17,,No,53175,5,5,Referral,4,2
+EMP-11008,Jessica Williams,Male,Operations,Operations Analyst,2021-04-18,,No,55247,3,4,LinkedIn,4,2
+EMP-11009,Joseph Williams,Female,Sales,Sales Representative,2022-07-12,,No,47323,3,4,Career Fair,4,2
+EMP-11010,David Miller,Female,Engineering,DevOps Engineer,2020-05-10,,No,76586,3,3,Indeed,3,0
+EMP-11011,Barbara Jones,Male,Sales,Sales Manager,2022-04-30,,No,90987,3,5,Career Fair,3,4
+EMP-11012,Patricia Brown,Female,Engineering,Software Engineer,2021-10-04,2022-01-23,Yes,80376,4,5,Website,2,0
+EMP-11013,Jessica Smith,Female,Engineering,Data Scientist,2024-11-09,,No,66554,4,4,Career Fair,3,0
+EMP-11014,Patricia Davis,Female,Marketing,Content Strategist,2020-09-26,2022-10-20,Yes,58679,5,4,Indeed,1,5
+EMP-11015,Linda Johnson,Female,Engineering,Data Scientist,2022-05-07,,No,70989,3,4,Career Fair,3,0
+EMP-11016,Susan Johnson,Female,Engineering,Software Engineer,2025-05-25,,No,66742,3,4,LinkedIn,2,5
+EMP-11017,Michael Jones,Female,Engineering,Engineering Manager,2021-08-04,,No,107580,3,3,Career Fair,2,0
+EMP-11018,Susan Johnson,Female,Finance,Finance Manager,2021-10-09,,No,108398,1,4,Indeed,2,5
+EMP-11019,Barbara Davis,Male,HR,HR Specialist,2022-06-26,,No,52120,3,4,Career Fair,4,2
+EMP-11020,Patricia Brown,Male,HR,Recruiter,2023-10-21,2024-10-11,Yes,52614,3,4,Referral,1,2
+EMP-11021,Richard Williams,Female,Marketing,Marketing Manager,2023-07-04,2025-12-21,Yes,87131,1,3,Indeed,4,0
+EMP-11022,Sarah Garcia,Female,Operations,Operations Manager,2023-07-01,,No,89878,4,4,Career Fair,1,2
+EMP-11023,Jessica Brown,Female,Operations,Operations Analyst,2022-08-16,2023-11-11,Yes,60711,3,4,Career Fair,1,4
+EMP-11024,Karen Garcia,Male,Finance,Finance Manager,2020-03-02,,No,118637,4,2,LinkedIn,3,6
+EMP-11025,Sarah Johnson,Male,Finance,Accountant,2023-01-29,,No,72181,3,3,Website,2,2
+EMP-11026,Jennifer Garcia,Female,Marketing,Marketing Coordinator,2024-09-13,2025-07-09,Yes,50190,5,1,Indeed,1,4
+EMP-11027,Richard Davis,Male,Engineering,Data Scientist,2022-07-25,,No,70600,3,5,LinkedIn,3,5
+EMP-11028,Patricia Miller,Female,Engineering,Data Scientist,2020-09-20,,No,73067,2,4,LinkedIn,4,0
+EMP-11029,James Rodriguez,Male,Sales,Account Executive,2025-01-01,,No,44886,3,4,Career Fair,3,3
+EMP-11030,Thomas Smith,Female,HR,Recruiter,2021-09-21,,No,48713,3,4,LinkedIn,3,3
+EMP-11031,John Brown,Female,Finance,Financial Analyst,2024-02-10,,No,61657,5,4,Referral,1,3
+EMP-11032,Richard Garcia,Male,Marketing,Marketing Coordinator,2024-11-30,,No,51996,3,3,LinkedIn,1,5
+EMP-11033,Elizabeth Garcia,Male,Operations,Operations Analyst,2020-10-23,,No,53235,3,5,Website,2,0
+EMP-11034,Robert Miller,Female,Finance,Finance Manager,2024-10-26,,No,107584,2,4,Indeed,3,6
+EMP-11035,Robert Smith,Female,Operations,Operations Manager,2020-01-18,,No,97869,4,5,Referral,4,2
+EMP-11036,Linda Garcia,Female,Operations,Operations Manager,2024-05-17,2024-10-01,Yes,83871,4,5,Website,4,5
+EMP-11037,John Miller,Male,Sales,Sales Representative,2024-06-03,,No,42678,3,4,LinkedIn,1,3
+EMP-11038,Jessica Williams,Female,Engineering,Engineering Manager,2023-05-25,,No,111122,3,4,LinkedIn,3,4
+EMP-11039,David Martinez,Female,Finance,Finance Manager,2021-05-30,,No,115235,3,4,Indeed,3,4
+EMP-11040,Karen Jones,Female,Marketing,Marketing Coordinator,2022-10-22,,No,58419,3,4,Indeed,3,3
+EMP-11041,Jennifer Williams,Female,Sales,Sales Representative,2022-08-26,2023-04-06,Yes,47705,3,2,Indeed,1,4
+EMP-11042,Joseph Martinez,Male,Sales,Sales Manager,2025-05-31,2025-08-18,Yes,95393,4,3,Website,3,2
+EMP-11043,Susan Martinez,Female,HR,HR Manager,2023-06-06,,No,89807,3,4,Referral,2,0
+EMP-11044,Michael Jones,Male,HR,HR Manager,2020-11-13,,No,89136,4,4,Indeed,3,4
+EMP-11045,Charles Martinez,Female,Operations,Operations Manager,2021-10-12,2025-04-23,Yes,94418,1,3,Indeed,2,1
+EMP-11046,Jennifer Davis,Male,HR,HR Specialist,2020-06-11,,No,53261,3,4,Indeed,3,2
+EMP-11047,Thomas Johnson,Male,Finance,Financial Analyst,2023-03-18,,No,62118,4,4,Career Fair,3,4
+EMP-11048,John Martinez,Male,Engineering,Data Scientist,2021-03-19,,No,77382,3,4,Career Fair,1,4
+EMP-11049,Susan Garcia,Male,Sales,Sales Manager,2023-12-19,,No,96900,4,3,Referral,2,3
+EMP-11050,Barbara Williams,Male,Engineering,Engineering Manager,2023-01-26,,No,106872,3,4,Website,3,2
+EMP-11051,Thomas Smith,Female,Sales,Account Executive,2022-05-04,,No,51979,3,5,Career Fair,3,5
+EMP-11052,Mary Martinez,Male,Operations,Operations Manager,2025-03-02,,No,92470,3,4,Career Fair,1,0
+EMP-11053,Barbara Smith,Male,Operations,Operations Analyst,2021-02-13,2024-10-10,Yes,51303,3,5,LinkedIn,1,2
+EMP-11054,Patricia Rodriguez,Female,Engineering,Software Engineer,2022-10-30,,No,67248,4,3,Referral,3,4
+EMP-11055,James Miller,Female,Operations,Operations Analyst,2020-07-20,,No,46641,4,4,Indeed,1,1
+EMP-11056,Joseph Smith,Female,Finance,Accountant,2025-11-09,,No,69872,3,4,Website,1,2
+EMP-11057,William Rodriguez,Female,Sales,Sales Manager,2023-12-19,,No,95863,4,2,Website,1,0
+EMP-11058,John Williams,Male,Engineering,Data Scientist,2025-01-10,,No,72718,4,5,LinkedIn,3,3
+EMP-11059,John Brown,Female,Operations,Operations Analyst,2021-02-16,2021-12-30,Yes,48146,2,4,Referral,3,3
+EMP-11060,Linda Brown,Female,Engineering,DevOps Engineer,2022-07-05,,No,73858,4,3,Referral,3,2
+EMP-11061,Thomas Davis,Male,Sales,Account Executive,2023-04-13,,No,35757,3,3,Indeed,3,5
+EMP-11062,Elizabeth Brown,Female,Operations,Operations Manager,2020-10-08,,No,95743,4,3,Website,1,0
+EMP-11063,Thomas Williams,Female,Engineering,Engineering Manager,2024-12-28,,No,101301,3,4,Referral,1,2
+EMP-11064,Patricia Garcia,Male,Engineering,Engineering Manager,2024-01-17,,No,108187,3,5,Referral,3,2
+EMP-11065,Jennifer Davis,Male,Sales,Sales Manager,2025-03-30,,No,84401,3,4,Career Fair,4,6
+EMP-11066,Linda Jones,Female,Finance,Financial Analyst,2024-02-08,,No,63526,3,5,Career Fair,1,3
+EMP-11067,Susan Jones,Female,Finance,Accountant,2021-05-24,,No,75804,3,3,Website,2,4
+EMP-11068,Robert Williams,Female,Sales,Sales Representative,2022-08-18,2022-09-18,Yes,47661,4,4,Indeed,2,1
+EMP-11069,Jennifer Jones,Female,Sales,Sales Representative,2022-01-03,2025-03-15,Yes,51732,3,4,Indeed,3,0
+EMP-11070,Jessica Williams,Female,Sales,Sales Manager,2024-09-04,,No,89765,4,5,Career Fair,4,5
+EMP-11071,Linda Johnson,Female,Engineering,Data Scientist,2021-02-18,,No,72385,4,5,Career Fair,4,4
+EMP-11072,Richard Rodriguez,Male,HR,Recruiter,2025-09-12,2025-11-11,Yes,50384,1,5,Website,3,2
+EMP-11073,David Rodriguez,Male,Finance,Finance Manager,2023-05-22,2024-01-23,Yes,103585,3,2,LinkedIn,3,3
+EMP-11074,John Garcia,Female,Operations,Operations Analyst,2023-08-15,,No,54981,3,4,Indeed,1,2
+EMP-11075,Susan Williams,Male,Marketing,Marketing Manager,2024-05-26,,No,87531,3,2,LinkedIn,1,5
+EMP-11076,Richard Smith,Male,HR,HR Specialist,2024-11-20,,No,42217,3,4,Website,4,3
+EMP-11077,Mary Jones,Female,HR,HR Manager,2025-05-24,,No,87859,3,5,LinkedIn,3,6
+EMP-11078,Jessica Garcia,Female,Sales,Sales Representative,2023-08-10,2023-09-16,Yes,57503,4,5,Website,3,5
+EMP-11079,Charles Jones,Male,Finance,Finance Manager,2023-11-14,2025-04-28,Yes,114251,1,3,Career Fair,4,2
+EMP-11080,Mary Martinez,Female,HR,Recruiter,2022-11-14,2024-08-05,Yes,48256,4,1,Referral,3,3
+EMP-11081,James Davis,Female,HR,HR Manager,2020-04-20,,No,88253,2,4,Website,4,1
+EMP-11082,Jennifer Johnson,Male,Engineering,DevOps Engineer,2025-05-20,,No,68391,3,3,Career Fair,2,6
+EMP-11083,Thomas Martinez,Female,Sales,Sales Representative,2022-10-11,,No,60383,1,4,Referral,1,3
+EMP-11084,Thomas Johnson,Female,Operations,Operations Manager,2023-08-05,2025-07-03,Yes,91909,1,5,Career Fair,1,6
+EMP-11085,Susan Johnson,Male,Finance,Financial Analyst,2022-07-31,,No,72150,3,5,Website,1,2
+EMP-11086,Charles Davis,Male,Marketing,Content Strategist,2025-11-10,,No,55151,3,4,Indeed,2,5
+EMP-11087,Elizabeth Jones,Male,Marketing,Marketing Coordinator,2020-02-28,,No,51193,4,3,Career Fair,3,0
+EMP-11088,Linda Brown,Male,Operations,Operations Manager,2021-11-17,,No,88704,3,4,LinkedIn,4,4
+EMP-11089,Susan Martinez,Female,Finance,Financial Analyst,2024-01-17,,No,69018,1,3,Website,4,1
+EMP-11090,Joseph Davis,Male,Finance,Finance Manager,2021-06-12,,No,109641,3,1,Career Fair,1,5
+EMP-11091,Jessica Rodriguez,Female,Sales,Sales Representative,2024-07-03,,No,49813,3,5,Referral,4,0
+EMP-11092,Robert Martinez,Male,Finance,Financial Analyst,2024-10-21,,No,73638,3,5,Career Fair,3,4
+EMP-11093,Jessica Brown,Female,Finance,Accountant,2023-03-21,2023-11-22,Yes,70259,5,2,Website,1,4
+EMP-11094,Elizabeth Williams,Male,Operations,Operations Manager,2024-09-05,,No,93663,3,3,Career Fair,3,2
+EMP-11095,Barbara Johnson,Female,Finance,Finance Manager,2024-07-12,,No,109596,3,4,Career Fair,3,6
+EMP-11096,Joseph Williams,Male,Marketing,Content Strategist,2020-01-11,,No,50393,4,5,Website,1,3
+EMP-11097,Charles Miller,Female,Marketing,Marketing Coordinator,2025-05-31,,No,40008,3,2,LinkedIn,1,4
+EMP-11098,Charles Miller,Male,HR,HR Manager,2022-02-15,2024-04-13,Yes,94581,3,4,Indeed,1,5
+EMP-11099,Karen Miller,Male,Engineering,Engineering Manager,2023-02-20,,No,111732,3,5,Indeed,3,1
+EMP-11100,Elizabeth Johnson,Male,Engineering,Engineering Manager,2023-11-27,,No,114990,4,4,Indeed,2,3
+EMP-11101,Thomas Johnson,Female,Engineering,DevOps Engineer,2023-12-07,2025-06-21,Yes,55518,1,1,LinkedIn,4,6
+EMP-11102,Richard Johnson,Female,HR,HR Manager,2024-07-27,,No,100441,4,4,LinkedIn,1,3
+EMP-11103,Jessica Smith,Female,Marketing,Marketing Manager,2020-05-03,,No,89302,3,5,Referral,4,3
+EMP-11104,Patricia Johnson,Male,HR,HR Manager,2020-12-13,2022-05-24,Yes,95540,3,4,Indeed,4,1
+EMP-11105,William Johnson,Female,Operations,Operations Analyst,2023-11-24,,No,44800,4,5,Career Fair,4,2
+EMP-11106,Joseph Jones,Female,Finance,Accountant,2021-03-11,,No,73063,3,1,Indeed,3,5
+EMP-11107,Elizabeth Jones,Male,Finance,Finance Manager,2022-08-04,2023-05-24,Yes,104732,4,4,Career Fair,2,4
+EMP-11108,Elizabeth Miller,Female,Operations,Operations Analyst,2020-03-28,2024-05-27,Yes,46881,3,2,Indeed,4,3
+EMP-11109,Karen Williams,Female,Operations,Operations Analyst,2024-12-29,,No,59570,3,4,Website,4,5
+EMP-11110,Jennifer Rodriguez,Female,Engineering,Engineering Manager,2023-03-26,2023-11-22,Yes,109046,4,2,LinkedIn,2,1
+EMP-11111,William Martinez,Male,Operations,Operations Analyst,2023-01-12,,No,51087,3,5,Career Fair,2,5
+EMP-11112,Michael Garcia,Male,Marketing,Marketing Manager,2020-11-03,,No,94350,3,3,Referral,1,6
+EMP-11113,Mary Davis,Male,Engineering,Data Scientist,2021-07-21,2025-01-18,Yes,72478,3,4,Indeed,3,4
+EMP-11114,William Johnson,Male,Operations,Operations Analyst,2021-02-15,,No,50752,3,3,Website,4,3
+EMP-11115,Patricia Rodriguez,Male,HR,HR Manager,2020-08-14,,No,91824,3,4,Indeed,1,4
+EMP-11116,Charles Brown,Female,HR,HR Manager,2020-01-30,,No,102017,3,5,Website,4,6
+EMP-11117,Michael Martinez,Female,Sales,Sales Manager,2023-06-19,,No,89711,3,4,Website,4,4
+EMP-11118,Elizabeth Jones,Female,Finance,Accountant,2022-11-25,,No,71005,4,4,Referral,1,6
+EMP-11119,Jennifer Davis,Male,HR,HR Manager,2024-01-01,2024-12-07,Yes,95253,3,2,Career Fair,1,6
+EMP-11120,Joseph Garcia,Male,Engineering,Software Engineer,2021-12-21,,No,75527,3,3,Indeed,4,0
+EMP-11121,Elizabeth Martinez,Male,Finance,Finance Manager,2021-04-25,,No,115935,3,5,Referral,2,4
+EMP-11122,Jennifer Garcia,Female,Operations,Operations Manager,2022-04-16,,No,93193,5,4,Indeed,3,2
+EMP-11123,Robert Jones,Female,Operations,Operations Manager,2022-09-06,,No,84284,3,4,Career Fair,1,6
+EMP-11124,Richard Smith,Female,HR,HR Manager,2021-03-10,,No,98167,4,1,Career Fair,2,5
+EMP-11125,William Jones,Female,Sales,Sales Manager,2023-08-21,2024-04-27,Yes,84268,3,4,Career Fair,4,6
+EMP-11126,William Johnson,Male,Engineering,DevOps Engineer,2022-10-08,,No,71513,5,4,Career Fair,1,6
+EMP-11127,Richard Davis,Male,HR,HR Manager,2024-12-25,2025-10-26,Yes,86228,2,2,Career Fair,3,3
+EMP-11128,Elizabeth Johnson,Female,Engineering,Software Engineer,2022-10-05,,No,69679,4,5,Career Fair,2,4
+EMP-11129,John Davis,Male,HR,HR Manager,2024-08-25,,No,91643,3,5,Referral,2,6
+EMP-11130,John Garcia,Female,Marketing,Marketing Manager,2021-10-29,,No,91606,3,3,Indeed,2,5
+EMP-11131,William Jones,Male,Engineering,Software Engineer,2025-06-18,,No,72109,3,5,Career Fair,1,4
+EMP-11132,Barbara Smith,Female,Sales,Account Executive,2022-10-13,,No,58068,3,4,Website,1,4
+EMP-11133,John Rodriguez,Male,Finance,Accountant,2024-05-14,,No,72267,3,4,LinkedIn,2,6
+EMP-11134,John Miller,Female,Marketing,Content Strategist,2021-04-17,2024-05-01,Yes,48779,2,4,Referral,4,0
+EMP-11135,Richard Martinez,Female,Sales,Account Executive,2023-04-26,2025-10-18,Yes,54820,1,3,LinkedIn,2,4
+EMP-11136,David Rodriguez,Female,Operations,Operations Analyst,2024-11-19,,No,55947,4,4,Referral,2,6
+EMP-11137,Robert Brown,Female,Engineering,Software Engineer,2020-03-22,,No,63861,3,5,Website,3,0
+EMP-11138,David Garcia,Male,Operations,Operations Analyst,2021-09-18,,No,52987,3,5,Referral,2,6
+EMP-11139,Barbara Smith,Male,Marketing,Marketing Coordinator,2023-03-11,,No,53505,3,4,LinkedIn,4,0
+EMP-11140,Joseph Davis,Female,Engineering,DevOps Engineer,2023-03-28,2025-11-17,Yes,68512,4,2,Website,1,1
+EMP-11141,Michael Johnson,Female,Operations,Operations Manager,2022-09-11,,No,96878,3,5,Career Fair,3,3
+EMP-11142,William Rodriguez,Male,Marketing,Marketing Coordinator,2020-01-23,,No,49249,4,4,Career Fair,3,2
+EMP-11143,Elizabeth Johnson,Female,Operations,Operations Manager,2021-12-13,,No,90627,4,5,LinkedIn,1,2
+EMP-11144,David Smith,Male,Engineering,DevOps Engineer,2024-10-20,,No,69134,2,3,LinkedIn,1,0
+EMP-11145,Karen Brown,Female,HR,HR Manager,2023-07-12,,No,90077,3,3,Indeed,2,5
+EMP-11146,Jennifer Garcia,Male,Engineering,Software Engineer,2024-03-25,,No,64518,3,4,Indeed,3,4
+EMP-11147,David Smith,Male,HR,HR Specialist,2024-01-01,2025-08-05,Yes,42799,4,2,LinkedIn,4,6
+EMP-11148,Karen Rodriguez,Male,Engineering,Software Engineer,2020-02-16,,No,77972,4,2,Referral,1,3
+EMP-11149,Joseph Miller,Female,Engineering,Software Engineer,2022-08-25,2025-10-03,Yes,65765,3,5,Career Fair,3,4
+EMP-11150,Patricia Davis,Female,Operations,Operations Analyst,2021-01-25,2024-11-05,Yes,45043,3,5,Indeed,1,5
+EMP-11151,Patricia Miller,Female,Finance,Accountant,2022-02-15,,No,59233,3,4,Indeed,4,5
+EMP-11152,Charles Rodriguez,Female,Engineering,Data Scientist,2023-08-04,,No,66805,4,4,Referral,1,5
+EMP-11153,Richard Smith,Male,Engineering,Software Engineer,2021-03-20,,No,63384,4,3,LinkedIn,1,4
+EMP-11154,Jessica Davis,Female,Engineering,Engineering Manager,2023-11-05,,No,118210,3,3,Indeed,3,5
+EMP-11155,Thomas Garcia,Female,Engineering,Data Scientist,2022-11-25,2024-11-25,Yes,75049,4,4,Career Fair,3,0
+EMP-11156,Barbara Miller,Male,Finance,Accountant,2020-10-20,2024-11-17,Yes,66559,5,5,Indeed,3,1
+EMP-11157,Barbara Jones,Female,Marketing,Marketing Manager,2020-09-14,,No,101262,3,5,Website,2,1
+EMP-11158,Linda Smith,Male,Operations,Operations Manager,2024-06-20,,No,94908,4,4,Website,1,6
+EMP-11159,Sarah Garcia,Male,Operations,Operations Analyst,2023-03-09,,No,48375,2,3,Indeed,2,6
+EMP-11160,Robert Rodriguez,Female,Engineering,Data Scientist,2020-05-31,,No,57502,3,5,Career Fair,4,3
+EMP-11161,David Williams,Female,Sales,Sales Representative,2022-02-19,,No,61454,4,3,Website,1,0
+EMP-11162,Susan Williams,Male,Marketing,Marketing Coordinator,2022-01-23,,No,43052,4,4,Career Fair,2,1
+EMP-11163,Barbara Johnson,Male,HR,HR Specialist,2023-06-01,,No,41773,4,4,LinkedIn,2,3
+EMP-11164,Robert Jones,Female,Sales,Account Executive,2020-12-30,,No,55112,3,2,Website,4,1
+EMP-11165,Joseph Jones,Male,Finance,Finance Manager,2025-03-10,,No,122198,3,5,Career Fair,3,2
+EMP-11166,Mary Miller,Female,Sales,Account Executive,2023-12-20,,No,56921,3,5,Career Fair,4,6
+EMP-11167,Elizabeth Brown,Male,Sales,Account Executive,2025-02-17,,No,52819,4,3,Website,4,6
+EMP-11168,Susan Miller,Male,Operations,Operations Analyst,2022-05-20,,No,52973,5,4,Referral,3,2
+EMP-11169,John Smith,Male,Operations,Operations Manager,2022-01-24,,No,94267,3,4,Website,1,6
+EMP-11170,Jessica Rodriguez,Female,Finance,Finance Manager,2025-09-05,,No,113794,1,2,Career Fair,1,4
+EMP-11171,Patricia Johnson,Male,HR,HR Manager,2025-09-20,,No,91405,3,4,Website,3,5
+EMP-11172,Joseph Davis,Male,Marketing,Marketing Manager,2023-09-03,,No,90521,3,3,LinkedIn,3,0
+EMP-11173,Elizabeth Miller,Male,Operations,Operations Manager,2022-02-26,,No,89687,4,3,Referral,2,2
+EMP-11174,Joseph Smith,Female,Marketing,Marketing Manager,2025-05-26,,No,86230,4,3,Referral,3,5
+EMP-11175,Richard Garcia,Male,Marketing,Marketing Coordinator,2022-11-02,,No,48596,3,4,Referral,2,2
+EMP-11176,Elizabeth Johnson,Male,Operations,Operations Manager,2022-08-30,,No,81535,3,3,Website,3,6
+EMP-11177,Jessica Garcia,Female,Marketing,Content Strategist,2021-05-09,,No,49508,3,2,Indeed,3,6
+EMP-11178,Sarah Rodriguez,Male,Marketing,Marketing Manager,2025-12-01,,No,85057,3,2,LinkedIn,4,6
+EMP-11179,William Williams,Female,Finance,Financial Analyst,2023-05-17,,No,64482,5,2,Indeed,3,4
+EMP-11180,Charles Johnson,Female,Engineering,Engineering Manager,2020-05-06,,No,110899,3,4,Indeed,4,1
+EMP-11181,Linda Brown,Male,Marketing,Marketing Manager,2021-11-01,2025-05-07,Yes,96960,1,3,Indeed,4,6
+EMP-11182,Joseph Miller,Male,Marketing,Marketing Coordinator,2024-05-30,,No,54591,3,4,Website,4,5
+EMP-11183,William Garcia,Female,Marketing,Content Strategist,2023-02-06,,No,42147,3,4,Indeed,2,2
+EMP-11184,Linda Rodriguez,Male,Sales,Account Executive,2024-01-18,,No,45051,3,5,Website,3,5
+EMP-11185,Sarah Brown,Female,HR,HR Manager,2020-06-14,,No,94703,3,4,Career Fair,2,0
+EMP-11186,Sarah Davis,Male,HR,Recruiter,2021-04-04,,No,45087,4,2,LinkedIn,3,5
+EMP-11187,James Martinez,Female,Marketing,Marketing Manager,2021-02-18,,No,88876,3,4,Career Fair,3,2
+EMP-11188,Linda Martinez,Female,Engineering,Data Scientist,2020-01-22,,No,72750,2,5,Website,1,4
+EMP-11189,John Rodriguez,Female,Operations,Operations Analyst,2021-08-27,,No,45158,5,5,Indeed,2,0
+EMP-11190,Jessica Johnson,Female,Sales,Sales Representative,2023-06-07,,No,50526,4,4,Website,4,5
+EMP-11191,Jessica Williams,Female,Engineering,Software Engineer,2022-08-24,,No,63329,3,4,Referral,1,1
+EMP-11192,William Miller,Male,Engineering,Data Scientist,2025-07-03,,No,66993,3,5,LinkedIn,1,4
+EMP-11193,Mary Rodriguez,Male,Operations,Operations Manager,2020-10-23,2022-09-22,Yes,91598,1,5,Indeed,4,2
+EMP-11194,James Martinez,Female,Sales,Sales Representative,2021-08-08,,No,42035,3,4,Website,1,6
+EMP-11195,Robert Martinez,Female,Finance,Accountant,2023-10-01,,No,72202,3,5,Indeed,1,4
+EMP-11196,Patricia Jones,Female,Sales,Sales Manager,2025-10-23,2025-12-04,Yes,89901,3,3,Indeed,2,4
+EMP-11197,David Davis,Female,Marketing,Marketing Coordinator,2025-09-08,2025-12-09,Yes,52762,2,3,Website,2,6
+EMP-11198,Richard Smith,Female,Sales,Sales Manager,2025-08-11,,No,91119,2,4,Website,3,4
+EMP-11199,Charles Martinez,Female,Finance,Finance Manager,2021-09-16,2025-04-20,Yes,116820,3,4,Referral,4,3
+EMP-11200,Susan Miller,Male,Marketing,Marketing Coordinator,2024-03-06,,No,50626,3,4,LinkedIn,4,6
+EMP-11201,Elizabeth Smith,Male,Engineering,Software Engineer,2022-08-12,2024-06-14,Yes,67852,4,4,Website,1,4
+EMP-11202,James Smith,Female,Marketing,Marketing Coordinator,2022-12-28,,No,50611,2,5,Website,2,4
+EMP-11203,Barbara Smith,Male,Sales,Sales Manager,2021-07-30,2022-10-26,Yes,92716,4,2,Indeed,1,0
+EMP-11204,Richard Brown,Male,HR,HR Specialist,2022-01-16,,No,50244,5,5,Referral,3,6
+EMP-11205,Richard Smith,Male,Engineering,DevOps Engineer,2025-04-15,,No,70202,4,4,Referral,3,1
+EMP-11206,William Miller,Male,Marketing,Content Strategist,2023-03-17,,No,46490,4,3,Referral,3,4
+EMP-11207,James Miller,Male,Operations,Operations Manager,2021-02-04,2025-08-12,Yes,86685,2,2,Indeed,4,0
+EMP-11208,Jennifer Rodriguez,Female,Engineering,Data Scientist,2025-10-16,,No,62986,3,3,Career Fair,3,0
+EMP-11209,Patricia Miller,Male,Sales,Account Executive,2024-03-27,,No,58747,2,5,Indeed,1,0
+EMP-11210,Linda Smith,Female,Engineering,Software Engineer,2025-11-24,,No,63780,3,4,LinkedIn,2,3
+EMP-11211,Karen Smith,Male,Engineering,Data Scientist,2020-05-15,,No,66535,1,3,Website,3,1
+EMP-11212,Barbara Davis,Male,Operations,Operations Analyst,2023-04-30,2023-12-04,Yes,46407,3,3,Career Fair,2,2
+EMP-11213,Joseph Smith,Female,Sales,Sales Representative,2025-02-12,,No,54474,3,3,Website,3,0
+EMP-11214,Patricia Johnson,Female,Finance,Finance Manager,2020-02-24,,No,108525,4,4,Website,1,1
+EMP-11215,Patricia Brown,Male,Marketing,Marketing Coordinator,2024-10-14,,No,56238,4,5,LinkedIn,2,6
+EMP-11216,Mary Martinez,Male,Sales,Account Executive,2024-01-20,,No,46632,3,3,Website,4,5
+EMP-11217,Linda Davis,Female,HR,HR Manager,2023-11-14,,No,91394,5,3,Career Fair,3,1
+EMP-11218,Robert Jones,Male,Marketing,Content Strategist,2021-05-13,,No,45823,4,4,Referral,1,3
+EMP-11219,Susan Rodriguez,Male,Marketing,Marketing Coordinator,2025-04-30,,No,60725,3,4,Referral,4,5
+EMP-11220,Joseph Davis,Female,Marketing,Content Strategist,2022-11-15,,No,44062,4,2,Referral,2,1
+EMP-11221,Michael Martinez,Male,Operations,Operations Manager,2023-12-10,,No,91549,4,5,Website,3,1
+EMP-11222,Richard Williams,Female,Sales,Account Executive,2025-07-19,,No,53168,3,5,Career Fair,4,0
+EMP-11223,Michael Brown,Female,Finance,Accountant,2025-08-11,,No,72068,5,4,Career Fair,1,5
+EMP-11224,Michael Miller,Male,HR,HR Manager,2025-10-15,,No,89073,4,4,Website,2,1
+EMP-11225,Susan Garcia,Female,Engineering,DevOps Engineer,2024-02-21,,No,69350,3,5,Referral,1,5
+EMP-11226,Patricia Johnson,Male,Sales,Sales Representative,2020-06-12,,No,50219,4,3,Referral,2,5
+EMP-11227,Robert Brown,Female,Sales,Sales Manager,2025-04-20,,No,89264,3,5,Referral,2,2
+EMP-11228,Elizabeth Johnson,Male,Engineering,DevOps Engineer,2023-07-13,2025-02-27,Yes,74819,3,4,LinkedIn,4,5
+EMP-11229,William Brown,Male,Operations,Operations Analyst,2023-10-14,2024-12-05,Yes,61052,4,2,LinkedIn,4,1
+EMP-11230,James Martinez,Female,Marketing,Marketing Manager,2024-11-11,,No,87212,3,1,Indeed,3,2
+EMP-11231,John Garcia,Male,Engineering,DevOps Engineer,2025-04-22,,No,63150,4,5,Referral,2,5
+EMP-11232,David Jones,Male,HR,HR Manager,2024-03-17,,No,89558,3,4,LinkedIn,3,6
+EMP-11233,William Brown,Female,Finance,Accountant,2024-03-01,2025-02-07,Yes,82898,5,2,Referral,3,3
+EMP-11234,Susan Garcia,Male,HR,HR Manager,2025-08-02,2025-09-03,Yes,85981,4,3,Career Fair,1,2
+EMP-11235,Richard Brown,Female,Marketing,Content Strategist,2020-04-21,,No,58195,4,3,Referral,4,3
+EMP-11236,David Williams,Female,Operations,Operations Manager,2024-09-12,,No,98388,3,3,Indeed,1,6
+EMP-11237,David Rodriguez,Male,Sales,Sales Representative,2020-11-28,2025-06-26,Yes,47232,2,4,Indeed,2,6
+EMP-11238,John Johnson,Male,Operations,Operations Analyst,2022-11-25,,No,52844,2,4,Website,4,5
+EMP-11239,David Johnson,Male,Sales,Account Executive,2021-03-06,2025-04-14,Yes,58141,5,5,Indeed,1,0
+EMP-11240,Susan Brown,Male,Sales,Account Executive,2020-09-03,,No,48104,3,4,Career Fair,2,5
+EMP-11241,Jessica Martinez,Male,Marketing,Content Strategist,2025-10-01,2025-10-31,Yes,48982,4,2,Website,1,1
+EMP-11242,Michael Jones,Male,Finance,Finance Manager,2021-08-11,2023-06-30,Yes,107091,4,2,LinkedIn,2,1
+EMP-11243,Richard Martinez,Female,Finance,Financial Analyst,2024-04-23,,No,64926,3,3,Referral,2,4
+EMP-11244,James Jones,Female,Engineering,Software Engineer,2020-07-10,2024-11-03,Yes,66753,3,5,LinkedIn,4,0
+EMP-11245,Joseph Smith,Male,HR,HR Manager,2023-01-28,2024-12-11,Yes,83880,4,2,Website,4,2
+EMP-11246,Jessica Garcia,Female,HR,Recruiter,2022-08-31,,No,50170,5,3,Website,1,5
+EMP-11247,Barbara Miller,Female,Marketing,Content Strategist,2023-06-06,2025-07-30,Yes,46150,4,4,Career Fair,4,3
+EMP-11248,James Williams,Female,Marketing,Marketing Manager,2021-04-09,,No,91168,3,4,Career Fair,2,1
+EMP-11249,Charles Williams,Male,Sales,Sales Representative,2023-04-30,2024-07-04,Yes,42220,2,3,Career Fair,2,2
+EMP-11250,Sarah Jones,Male,Engineering,Engineering Manager,2025-02-28,,No,111654,3,5,Career Fair,1,2
+EMP-11251,Patricia Johnson,Female,Operations,Operations Manager,2025-03-03,,No,94167,2,4,Referral,2,3
+EMP-11252,Jessica Smith,Female,Operations,Operations Analyst,2022-11-17,2023-09-08,Yes,40031,4,4,Referral,3,2
+EMP-11253,Barbara Williams,Female,Finance,Financial Analyst,2020-07-15,,No,71870,3,4,LinkedIn,3,5
+EMP-11254,Linda Garcia,Female,HR,HR Manager,2022-11-24,,No,96138,4,4,Website,3,6
+EMP-11255,Charles Brown,Male,Engineering,Engineering Manager,2024-10-16,,No,103951,4,3,Career Fair,4,6
+EMP-11256,Robert Martinez,Female,Sales,Account Executive,2024-03-05,,No,58362,3,5,Career Fair,3,0
+EMP-11257,Joseph Miller,Male,HR,HR Manager,2021-03-20,2024-11-05,Yes,92095,4,2,Referral,1,2
+EMP-11258,Barbara Martinez,Female,Finance,Accountant,2022-04-27,,No,66474,3,3,Referral,2,6
+EMP-11259,Michael Martinez,Male,HR,HR Manager,2020-07-07,,No,89721,3,4,Indeed,4,3
+EMP-11260,James Jones,Female,Engineering,DevOps Engineer,2022-07-08,,No,72791,1,4,LinkedIn,3,3
+EMP-11261,Robert Davis,Female,Finance,Accountant,2025-01-19,2025-07-09,Yes,70380,4,2,Career Fair,2,5
+EMP-11262,Karen Davis,Female,Engineering,DevOps Engineer,2022-09-29,,No,72693,2,5,LinkedIn,3,1
+EMP-11263,David Miller,Male,Operations,Operations Manager,2025-07-01,,No,85396,3,3,Referral,1,5
+EMP-11264,Elizabeth Garcia,Male,Finance,Accountant,2021-02-13,2024-02-18,Yes,70846,2,2,Career Fair,2,5
+EMP-11265,Linda Johnson,Female,HR,Recruiter,2020-09-09,2021-02-13,Yes,42931,3,2,Career Fair,4,5
+EMP-11266,Richard Williams,Male,Engineering,Engineering Manager,2021-05-09,,No,109443,4,5,LinkedIn,1,5
+EMP-11267,Sarah Smith,Male,Operations,Operations Analyst,2024-01-27,,No,45480,1,5,LinkedIn,2,4
+EMP-11268,David Garcia,Female,Operations,Operations Manager,2020-02-29,,No,86322,4,4,Website,4,4
+EMP-11269,John Smith,Male,Finance,Accountant,2021-10-10,,No,76180,3,1,Indeed,3,4
+EMP-11270,Jennifer Miller,Male,Engineering,Software Engineer,2025-05-04,,No,75456,3,4,Website,2,6
+EMP-11271,Michael Martinez,Female,HR,HR Specialist,2022-10-13,,No,53045,3,4,Referral,4,4
+EMP-11272,Thomas Miller,Male,Engineering,Software Engineer,2020-05-09,,No,64538,4,4,Career Fair,2,6
+EMP-11273,Charles Jones,Male,Finance,Financial Analyst,2023-01-26,,No,68417,2,4,Career Fair,3,1
+EMP-11274,Thomas Smith,Female,Sales,Sales Representative,2021-07-16,,No,56065,3,5,Referral,3,3
+EMP-11275,Richard Martinez,Male,Marketing,Content Strategist,2024-10-08,,No,50708,3,5,Website,2,0
+EMP-11276,Karen Johnson,Male,Sales,Account Executive,2020-06-04,,No,61596,5,5,LinkedIn,4,5
+EMP-11277,Charles Williams,Male,Sales,Sales Manager,2021-10-30,,No,91966,5,4,Indeed,3,3
+EMP-11278,James Jones,Male,Sales,Sales Manager,2021-03-16,,No,90960,3,5,Referral,2,0
+EMP-11279,James Davis,Male,Sales,Sales Representative,2020-09-24,,No,48454,3,5,Indeed,3,2
+EMP-11280,James Martinez,Female,Sales,Account Executive,2025-11-19,,No,50667,3,4,Indeed,1,3
+EMP-11281,Susan Davis,Female,Engineering,Software Engineer,2024-11-26,,No,69237,4,5,LinkedIn,3,5
+EMP-11282,Jessica Brown,Female,Sales,Account Executive,2022-04-24,2022-08-22,Yes,53540,3,4,Indeed,4,4
+EMP-11283,Jessica Brown,Male,HR,Recruiter,2020-10-01,,No,54783,3,5,Website,3,5
+EMP-11284,Barbara Rodriguez,Male,HR,HR Manager,2025-06-09,,No,86070,3,4,Referral,3,6
+EMP-11285,Elizabeth Williams,Female,Operations,Operations Manager,2023-01-24,2025-02-26,Yes,83343,2,3,Career Fair,4,3
+EMP-11286,Sarah Williams,Male,HR,HR Manager,2025-04-26,,No,80818,3,4,Indeed,2,6
+EMP-11287,Charles Williams,Male,Operations,Operations Manager,2020-09-10,,No,92539,4,5,Career Fair,1,4
+EMP-11288,James Jones,Male,Operations,Operations Analyst,2025-10-26,,No,44483,3,3,Referral,3,4
+EMP-11289,Richard Rodriguez,Female,Engineering,Data Scientist,2023-06-21,2025-06-30,Yes,59235,3,4,LinkedIn,2,5
+EMP-11290,James Rodriguez,Male,Marketing,Marketing Coordinator,2020-08-12,,No,51942,3,4,Referral,1,6
+EMP-11291,Michael Smith,Male,Sales,Sales Manager,2021-01-11,2022-07-14,Yes,102464,3,5,Indeed,4,0
+EMP-11292,Susan Garcia,Female,Sales,Account Executive,2025-01-30,,No,49969,3,4,Referral,4,5
+EMP-11293,Karen Martinez,Male,Operations,Operations Manager,2020-04-07,,No,94192,3,1,Career Fair,4,6
+EMP-11294,Sarah Johnson,Female,Operations,Operations Manager,2025-10-28,,No,90409,5,4,Career Fair,1,3
+EMP-11295,William Rodriguez,Male,Sales,Sales Representative,2025-05-15,,No,49505,3,4,LinkedIn,4,0
+EMP-11296,David Jones,Female,Engineering,Engineering Manager,2020-10-22,,No,114595,4,4,LinkedIn,1,4
+EMP-11297,Joseph Johnson,Male,Marketing,Content Strategist,2025-12-05,,No,48548,3,5,Website,1,2
+EMP-11298,Charles Johnson,Female,Engineering,Engineering Manager,2022-06-30,,No,111336,1,4,Indeed,2,6
+EMP-11299,John Brown,Female,Marketing,Marketing Coordinator,2020-01-18,,No,51608,4,5,Career Fair,4,0
+EMP-11300,Elizabeth Williams,Male,HR,HR Manager,2024-12-18,,No,86659,3,4,Career Fair,1,0
+EMP-11301,Jennifer Williams,Male,Operations,Operations Analyst,2023-09-23,2025-04-12,Yes,54960,3,4,Career Fair,3,5
+EMP-11302,Sarah Johnson,Female,Marketing,Marketing Coordinator,2022-05-16,2023-12-05,Yes,49125,3,4,Career Fair,3,3
+EMP-11303,Richard Rodriguez,Male,Engineering,Software Engineer,2020-03-15,2024-06-21,Yes,66221,2,3,Indeed,3,3
+EMP-11304,John Williams,Female,Sales,Account Executive,2020-05-03,,No,52682,3,3,Indeed,4,0
+EMP-11305,Barbara Smith,Male,Sales,Account Executive,2025-08-30,,No,45507,3,1,Referral,2,2
+EMP-11306,Linda Davis,Male,Engineering,Engineering Manager,2024-01-25,,No,110140,3,3,Career Fair,1,1
+EMP-11307,Robert Rodriguez,Male,Sales,Sales Manager,2024-05-14,,No,89954,3,3,LinkedIn,3,1
+EMP-11308,William Miller,Male,Marketing,Marketing Coordinator,2022-09-22,,No,55429,1,4,Career Fair,4,3
+EMP-11309,Karen Brown,Male,Marketing,Marketing Manager,2024-05-02,,No,92373,3,5,Career Fair,3,3
+EMP-11310,John Miller,Male,Marketing,Marketing Coordinator,2024-10-11,,No,49874,4,5,LinkedIn,1,2
+EMP-11311,William Miller,Female,Marketing,Marketing Manager,2022-11-26,,No,94088,4,4,Referral,4,4
+EMP-11312,Jessica Miller,Male,Marketing,Content Strategist,2020-10-09,,No,56951,5,4,Career Fair,1,2
+EMP-11313,William Jones,Female,Finance,Finance Manager,2021-12-08,,No,112789,5,3,Referral,2,2
+EMP-11314,Elizabeth Brown,Female,Finance,Finance Manager,2023-07-02,,No,110051,3,4,Referral,2,6
+EMP-11315,Elizabeth Brown,Female,Operations,Operations Manager,2021-09-27,,No,83440,3,3,Career Fair,3,5
+EMP-11316,Linda Brown,Female,Engineering,Engineering Manager,2023-03-11,,No,104674,3,4,Indeed,4,4
+EMP-11317,David Williams,Female,Finance,Accountant,2022-02-23,,No,68473,5,5,LinkedIn,1,0
+EMP-11318,Michael Jones,Female,Marketing,Marketing Manager,2024-12-18,,No,86952,3,4,Referral,4,5
+EMP-11319,Jessica Martinez,Male,Marketing,Content Strategist,2023-04-17,2025-08-14,Yes,49065,2,3,Referral,1,0
+EMP-11320,John Jones,Male,Finance,Finance Manager,2022-04-13,,No,110283,4,5,Indeed,2,0
+EMP-11321,Charles Smith,Male,Sales,Sales Manager,2025-04-23,,No,92648,3,3,Referral,3,4
+EMP-11322,Barbara Brown,Male,Sales,Account Executive,2024-12-19,,No,49647,4,3,Referral,4,1
+EMP-11323,Sarah Martinez,Male,Engineering,Software Engineer,2024-11-09,,No,72432,5,3,Website,1,1
+EMP-11324,Susan Brown,Male,Marketing,Marketing Manager,2021-05-29,2025-04-02,Yes,90322,5,3,Indeed,3,3
+EMP-11325,Charles Martinez,Female,Marketing,Marketing Coordinator,2021-12-22,,No,40122,4,4,LinkedIn,2,5
+EMP-11326,Richard Martinez,Female,Sales,Account Executive,2022-04-24,,No,45303,4,4,Indeed,3,2
+EMP-11327,James Davis,Female,Marketing,Marketing Manager,2021-09-30,,No,89279,2,2,Referral,4,1
+EMP-11328,Richard Brown,Male,HR,Recruiter,2023-06-12,,No,43951,3,3,Referral,4,0
+EMP-11329,Charles Brown,Male,Marketing,Marketing Manager,2020-03-08,2025-02-27,Yes,92999,3,4,Career Fair,4,3
+EMP-11330,John Miller,Female,HR,HR Specialist,2022-04-16,2023-08-07,Yes,57653,5,3,Referral,2,6
+EMP-11331,Mary Miller,Female,Sales,Sales Representative,2020-10-06,2021-04-16,Yes,56093,2,4,Indeed,3,3
+EMP-11332,Robert Jones,Male,Marketing,Content Strategist,2021-07-31,2022-03-06,Yes,48932,3,3,Indeed,1,4
+EMP-11333,Jennifer Jones,Female,Marketing,Marketing Coordinator,2022-01-03,,No,57453,4,3,LinkedIn,1,6
+EMP-11334,Patricia Jones,Male,Finance,Accountant,2023-12-08,2024-07-16,Yes,70743,4,4,Website,2,6
+EMP-11335,James Garcia,Male,HR,HR Manager,2020-03-05,2020-10-19,Yes,88314,3,2,Website,4,1
+EMP-11336,Robert Brown,Female,Finance,Financial Analyst,2023-12-07,,No,66932,3,4,Indeed,2,5
+EMP-11337,Karen Smith,Male,Marketing,Marketing Coordinator,2020-01-02,,No,48487,3,5,Referral,4,4
+EMP-11338,Sarah Miller,Female,Operations,Operations Manager,2025-02-24,,No,88059,4,4,Website,4,1
+EMP-11339,Thomas Davis,Male,Sales,Sales Representative,2020-08-16,2025-10-10,Yes,50852,5,5,Website,4,3
+EMP-11340,Richard Jones,Female,Sales,Sales Manager,2024-02-22,,No,90802,4,3,Indeed,2,3
+EMP-11341,Charles Williams,Female,Marketing,Marketing Coordinator,2021-03-18,,No,50015,5,5,LinkedIn,4,3
+EMP-11342,Joseph Garcia,Male,Marketing,Marketing Coordinator,2023-07-15,,No,52184,3,2,LinkedIn,1,2
+EMP-11343,Barbara Smith,Female,Marketing,Content Strategist,2025-07-23,,No,55953,2,3,Career Fair,4,0
+EMP-11344,Jessica Johnson,Female,HR,HR Specialist,2022-08-22,2025-11-14,Yes,54747,3,5,Website,3,0
+EMP-11345,James Rodriguez,Male,Operations,Operations Manager,2020-03-15,,No,82575,3,5,Career Fair,3,2
+EMP-11346,Barbara Smith,Male,Marketing,Content Strategist,2023-09-08,,No,37230,1,5,Website,1,1
+EMP-11347,Richard Garcia,Female,Operations,Operations Manager,2021-03-23,,No,94671,4,3,Indeed,3,3
+EMP-11348,Linda Smith,Male,HR,HR Specialist,2021-02-17,,No,43165,3,3,Indeed,2,3
+EMP-11349,Sarah Martinez,Female,Engineering,Software Engineer,2020-07-24,,No,68876,4,3,Indeed,1,1
+EMP-11350,Joseph Williams,Female,Sales,Sales Representative,2025-09-10,,No,44149,4,3,Career Fair,3,6
+EMP-11351,Jessica Jones,Female,Operations,Operations Manager,2024-06-24,,No,80990,4,5,Indeed,3,6
+EMP-11352,Karen Brown,Male,Sales,Sales Manager,2024-02-10,,No,92707,3,4,Referral,4,0
+EMP-11353,Charles Jones,Female,Sales,Sales Representative,2024-09-20,,No,53795,4,3,Indeed,4,1
+EMP-11354,Patricia Rodriguez,Female,Marketing,Marketing Manager,2023-05-27,,No,87117,3,3,Career Fair,4,5
+EMP-11355,John Garcia,Male,Marketing,Content Strategist,2023-09-04,,No,37044,3,5,Indeed,3,0
+EMP-11356,Elizabeth Brown,Female,Marketing,Content Strategist,2025-01-02,,No,47268,3,5,Indeed,2,2
+EMP-11357,Jennifer Martinez,Female,Finance,Financial Analyst,2020-09-14,2023-10-25,Yes,71959,2,5,LinkedIn,4,3
+EMP-11358,John Williams,Male,Sales,Sales Manager,2021-07-05,2025-06-08,Yes,82605,2,5,LinkedIn,3,5
+EMP-11359,Charles Johnson,Male,Engineering,Data Scientist,2022-10-22,,No,70916,1,4,LinkedIn,1,6
+EMP-11360,Michael Williams,Female,Marketing,Marketing Coordinator,2022-04-10,2025-10-15,Yes,49923,3,5,Website,3,1
+EMP-11361,John Davis,Female,Engineering,Software Engineer,2024-03-22,,No,72896,3,3,Website,3,5
+EMP-11362,Jennifer Davis,Female,HR,HR Manager,2022-08-09,,No,90597,4,5,Referral,2,6
+EMP-11363,Elizabeth Garcia,Male,Engineering,Engineering Manager,2021-04-07,,No,105134,1,2,Indeed,2,0
+EMP-11364,Joseph Williams,Male,Operations,Operations Analyst,2022-05-27,,No,55982,4,4,Referral,4,3
+EMP-11365,Patricia Rodriguez,Female,Operations,Operations Analyst,2024-01-10,,No,49207,3,4,LinkedIn,1,0
+EMP-11366,William Miller,Male,Marketing,Content Strategist,2025-08-07,,No,49863,4,5,Career Fair,3,5
+EMP-11367,Susan Garcia,Male,Sales,Sales Representative,2022-02-17,2022-06-13,Yes,45333,2,5,Career Fair,2,1
+EMP-11368,Thomas Martinez,Female,HR,HR Specialist,2021-07-14,2023-07-16,Yes,47783,1,1,Career Fair,3,2
+EMP-11369,James Johnson,Female,Finance,Accountant,2021-10-17,,No,65575,3,4,Indeed,3,4
+EMP-11370,Richard Rodriguez,Male,Marketing,Marketing Manager,2020-05-02,,No,89135,5,4,Career Fair,4,0
+EMP-11371,Elizabeth Garcia,Male,Marketing,Marketing Manager,2025-05-02,,No,98558,3,5,LinkedIn,2,2
+EMP-11372,Charles Brown,Female,HR,Recruiter,2025-07-18,,No,43140,4,4,LinkedIn,4,2
+EMP-11373,James Rodriguez,Male,Sales,Sales Representative,2023-10-27,,No,41932,3,4,Indeed,3,4
+EMP-11374,Sarah Miller,Male,Finance,Finance Manager,2025-06-11,,No,117355,4,4,Referral,2,4
+EMP-11375,Sarah Jones,Male,Engineering,Engineering Manager,2024-10-08,2025-06-14,Yes,108953,3,4,Referral,1,2
+EMP-11376,Linda Davis,Male,Sales,Sales Representative,2022-03-13,,No,46654,4,4,Indeed,4,1
+EMP-11377,Jennifer Garcia,Male,HR,Recruiter,2024-08-11,2024-11-11,Yes,55199,3,2,Website,1,1
+EMP-11378,John Jones,Male,Sales,Sales Manager,2022-11-14,,No,86971,3,5,LinkedIn,1,3
+EMP-11379,Karen Jones,Male,HR,HR Specialist,2023-01-02,,No,59130,3,3,Indeed,1,4
+EMP-11380,John Johnson,Male,Engineering,Data Scientist,2021-05-13,,No,73389,4,4,Website,3,0
+EMP-11381,David Miller,Female,Sales,Account Executive,2023-06-04,,No,47560,3,4,Indeed,1,5
+EMP-11382,Linda Davis,Female,Marketing,Content Strategist,2025-06-19,,No,60786,3,1,Referral,1,4
+EMP-11383,Barbara Smith,Female,Operations,Operations Manager,2023-07-15,2025-12-24,Yes,86971,5,5,LinkedIn,1,4
+EMP-11384,Thomas Rodriguez,Male,Finance,Accountant,2024-01-10,,No,73710,3,4,Career Fair,1,4
+EMP-11385,Mary Garcia,Male,HR,HR Manager,2023-08-15,,No,91496,1,2,Referral,2,5
+EMP-11386,William Miller,Male,HR,Recruiter,2023-07-04,,No,56508,5,4,LinkedIn,3,3
+EMP-11387,James Smith,Female,HR,HR Specialist,2020-10-16,,No,57807,5,4,Indeed,3,0
+EMP-11388,Patricia Jones,Female,HR,HR Specialist,2021-07-21,,No,50160,3,5,Website,3,2
+EMP-11389,Sarah Rodriguez,Male,Operations,Operations Manager,2024-09-12,,No,86232,2,4,Referral,3,3
+EMP-11390,John Garcia,Female,Operations,Operations Analyst,2021-03-01,2023-12-02,Yes,52299,2,5,LinkedIn,1,3
+EMP-11391,Barbara Miller,Male,HR,HR Specialist,2025-01-09,,No,46611,4,3,Website,2,5
+EMP-11392,Charles Johnson,Male,Marketing,Marketing Coordinator,2021-01-28,,No,60066,4,5,Indeed,2,3
+EMP-11393,James Rodriguez,Female,Finance,Finance Manager,2021-08-05,2025-05-31,Yes,110682,3,2,Career Fair,4,1
+EMP-11394,Thomas Jones,Female,Engineering,Engineering Manager,2025-01-09,,No,108173,5,3,Career Fair,1,5
+EMP-11395,Susan Jones,Female,Sales,Sales Representative,2023-06-13,2024-01-17,Yes,50923,3,3,Website,1,5
+EMP-11396,Linda Williams,Male,Engineering,DevOps Engineer,2020-05-24,2025-11-08,Yes,63264,4,2,LinkedIn,1,4
+EMP-11397,James Brown,Male,Operations,Operations Analyst,2023-07-08,2025-05-31,Yes,45141,3,4,LinkedIn,1,6
+EMP-11398,Barbara Garcia,Female,Marketing,Marketing Manager,2024-05-31,,No,96002,3,3,Referral,2,3
+EMP-11399,Barbara Brown,Male,Marketing,Content Strategist,2022-04-30,2022-10-02,Yes,46715,1,1,Career Fair,1,5
+EMP-11400,Joseph Rodriguez,Female,Engineering,Engineering Manager,2020-12-09,,No,104765,2,3,Referral,1,3
+EMP-11401,Thomas Johnson,Female,HR,Recruiter,2025-06-24,,No,52683,3,4,Indeed,4,3
+EMP-11402,William Williams,Female,Engineering,Engineering Manager,2021-02-18,,No,115928,4,4,LinkedIn,2,0
+EMP-11403,William Garcia,Female,Operations,Operations Analyst,2022-04-24,2025-07-28,Yes,53594,4,4,Website,1,1
+EMP-11404,Elizabeth Jones,Male,Operations,Operations Analyst,2025-05-03,,No,54980,5,1,Career Fair,3,6
+EMP-11405,Sarah Miller,Female,Sales,Sales Manager,2021-08-23,,No,86216,2,3,Indeed,3,5
+EMP-11406,William Martinez,Male,Operations,Operations Manager,2025-09-12,,No,82890,3,4,Website,2,1
+EMP-11407,David Smith,Female,HR,Recruiter,2022-01-19,,No,57506,3,3,Website,1,5
+EMP-11408,John Johnson,Male,Engineering,Engineering Manager,2020-05-16,,No,108386,3,4,Indeed,1,5
+EMP-11409,Sarah Davis,Male,Engineering,DevOps Engineer,2021-11-09,,No,68745,2,3,Referral,4,0
+EMP-11410,William Martinez,Female,Engineering,Software Engineer,2022-11-24,2025-12-27,Yes,76640,3,2,Indeed,2,0
+EMP-11411,Jessica Jones,Male,Operations,Operations Analyst,2024-02-29,,No,52781,4,5,Indeed,2,4
+EMP-11412,William Smith,Female,Operations,Operations Manager,2023-01-13,,No,92279,3,3,Career Fair,1,5
+EMP-11413,William Brown,Male,Engineering,DevOps Engineer,2020-05-20,2023-01-18,Yes,80825,3,3,Indeed,1,5
+EMP-11414,Joseph Brown,Male,Sales,Sales Representative,2021-09-26,,No,46782,3,5,Referral,4,1
+EMP-11415,John Williams,Female,Marketing,Marketing Coordinator,2021-06-16,,No,54639,1,3,Referral,4,0
+EMP-11416,John Williams,Male,Sales,Sales Representative,2023-07-13,2025-08-11,Yes,50285,3,4,LinkedIn,3,3
+EMP-11417,Jennifer Martinez,Male,Marketing,Content Strategist,2021-06-18,,No,51342,4,4,Website,2,5
+EMP-11418,James Brown,Female,HR,Recruiter,2024-07-21,,No,57642,5,5,Career Fair,2,0
+EMP-11419,Linda Rodriguez,Male,Finance,Financial Analyst,2023-05-11,2023-12-11,Yes,72539,4,5,Website,2,6
+EMP-11420,Robert Brown,Male,Finance,Finance Manager,2024-08-16,,No,112691,3,4,LinkedIn,1,2
+EMP-11421,William Garcia,Male,Engineering,Software Engineer,2023-08-21,,No,75362,4,3,Career Fair,2,5
+EMP-11422,John Rodriguez,Male,Finance,Financial Analyst,2020-08-09,,No,68175,4,4,Career Fair,3,3
+EMP-11423,Jennifer Jones,Female,Sales,Sales Representative,2020-02-05,,No,45803,4,4,LinkedIn,1,0
+EMP-11424,David Williams,Male,Sales,Account Executive,2021-08-14,,No,44775,5,2,Career Fair,3,0
+EMP-11425,Karen Smith,Male,HR,Recruiter,2023-03-23,,No,40168,4,4,LinkedIn,3,2
+EMP-11426,Jennifer Johnson,Male,Finance,Finance Manager,2024-11-25,,No,120281,3,4,Website,1,1
+EMP-11427,Jennifer Jones,Male,HR,Recruiter,2023-12-27,2024-03-16,Yes,44483,3,4,LinkedIn,1,5
+EMP-11428,William Brown,Female,HR,HR Manager,2022-11-26,,No,88893,3,4,LinkedIn,4,3
+EMP-11429,Charles Johnson,Male,Marketing,Marketing Coordinator,2022-04-17,,No,48615,3,3,Website,3,2
+EMP-11430,Jennifer Martinez,Female,Operations,Operations Analyst,2024-09-12,2025-05-10,Yes,51537,3,2,LinkedIn,4,4
+EMP-11431,Barbara Smith,Male,Engineering,Software Engineer,2020-07-07,,No,74078,4,5,Referral,3,6
+EMP-11432,Thomas Johnson,Male,HR,HR Manager,2022-03-14,,No,94302,3,4,Indeed,2,4
+EMP-11433,Michael Miller,Male,Finance,Finance Manager,2020-07-18,2024-07-13,Yes,107084,3,3,Career Fair,4,4
+EMP-11434,Elizabeth Williams,Female,Marketing,Content Strategist,2021-05-07,,No,49164,3,4,LinkedIn,3,5
+EMP-11435,Thomas Miller,Male,Sales,Sales Manager,2022-02-21,2025-10-06,Yes,91412,3,1,LinkedIn,4,1
+EMP-11436,Barbara Garcia,Female,Sales,Sales Representative,2023-06-06,,No,48756,4,4,Indeed,2,2
+EMP-11437,Michael Smith,Male,Marketing,Content Strategist,2022-08-14,,No,58036,4,5,Career Fair,1,6
+EMP-11438,Linda Johnson,Female,Engineering,DevOps Engineer,2022-05-05,,No,72454,4,2,Referral,1,5
+EMP-11439,David Smith,Female,Operations,Operations Analyst,2022-06-24,,No,53674,3,3,Indeed,3,1
+EMP-11440,Thomas Jones,Female,Operations,Operations Analyst,2023-05-11,2025-06-07,Yes,53314,4,5,Indeed,4,4
+EMP-11441,Joseph Johnson,Male,Finance,Accountant,2022-01-19,,No,75867,2,4,Website,2,3
+EMP-11442,David Brown,Male,Marketing,Marketing Coordinator,2020-08-26,,No,50905,5,4,LinkedIn,3,3
+EMP-11443,Patricia Davis,Female,Finance,Finance Manager,2024-06-17,,No,103515,1,3,LinkedIn,1,4
+EMP-11444,Patricia Garcia,Female,Sales,Account Executive,2021-02-01,,No,51998,3,1,Website,3,3
+EMP-11445,Jessica Jones,Female,Finance,Accountant,2023-07-14,,No,66743,4,4,LinkedIn,3,1
+EMP-11446,Mary Johnson,Female,Finance,Accountant,2021-01-17,2022-10-07,Yes,67356,3,4,Website,2,1
+EMP-11447,Richard Rodriguez,Female,HR,HR Specialist,2024-12-27,,No,52931,4,4,Indeed,2,1
+EMP-11448,Karen Martinez,Male,Sales,Sales Representative,2023-11-03,2024-01-09,Yes,56191,3,4,Referral,3,1
+EMP-11449,Thomas Rodriguez,Female,Operations,Operations Analyst,2023-02-13,,No,50106,4,3,LinkedIn,4,3
+EMP-11450,Susan Smith,Male,Sales,Account Executive,2021-02-04,2022-04-05,Yes,51544,4,1,Career Fair,1,4
+EMP-11451,Michael Garcia,Female,Marketing,Marketing Manager,2020-10-01,2025-01-04,Yes,98511,3,4,LinkedIn,2,0
+EMP-11452,Jennifer Brown,Female,HR,Recruiter,2020-06-10,,No,51203,3,3,Career Fair,4,5
+EMP-11453,Jessica Miller,Male,Finance,Accountant,2024-06-17,,No,83008,3,5,Referral,3,4
+EMP-11454,James Rodriguez,Female,Engineering,Data Scientist,2022-07-16,,No,72827,3,4,Indeed,2,3
+EMP-11455,Mary Brown,Male,Operations,Operations Manager,2025-03-24,,No,81196,2,4,LinkedIn,1,4
+EMP-11456,Mary Rodriguez,Female,Finance,Finance Manager,2020-07-20,2023-03-04,Yes,113766,3,3,Referral,3,4
+EMP-11457,Jennifer Miller,Female,Finance,Finance Manager,2023-03-13,,No,111905,4,4,Referral,4,0
+EMP-11458,Thomas Jones,Male,Finance,Financial Analyst,2024-12-04,,No,76448,3,4,Career Fair,1,2
+EMP-11459,James Rodriguez,Female,Finance,Finance Manager,2021-08-27,,No,113365,4,2,Indeed,2,2
+EMP-11460,Robert Miller,Female,Finance,Finance Manager,2020-06-19,,No,109307,3,1,Career Fair,2,3
+EMP-11461,Patricia Davis,Female,Sales,Account Executive,2023-10-05,,No,43878,4,3,Indeed,2,4
+EMP-11462,Karen Brown,Female,Operations,Operations Manager,2025-07-13,,No,88954,4,4,Indeed,1,6
+EMP-11463,Elizabeth Smith,Female,Marketing,Marketing Manager,2021-01-01,,No,85747,5,4,Indeed,1,4
+EMP-11464,Robert Miller,Female,Finance,Finance Manager,2021-03-31,,No,107097,4,2,Career Fair,4,2
+EMP-11465,Susan Johnson,Male,Sales,Account Executive,2024-02-06,,No,52942,2,5,Career Fair,2,6
+EMP-11466,Thomas Garcia,Female,Sales,Sales Manager,2021-08-19,,No,98349,3,2,Referral,3,6
+EMP-11467,Thomas Jones,Male,Sales,Sales Representative,2024-01-26,,No,51973,1,4,Indeed,4,3
+EMP-11468,John Smith,Male,Marketing,Marketing Manager,2021-09-19,,No,84020,2,3,LinkedIn,1,0
+EMP-11469,John Miller,Male,Finance,Finance Manager,2022-05-17,,No,112223,3,4,LinkedIn,3,0
+EMP-11470,Joseph Miller,Male,Operations,Operations Analyst,2024-12-14,2025-07-20,Yes,55983,3,4,Career Fair,2,5
+EMP-11471,William Jones,Male,Marketing,Content Strategist,2023-10-07,,No,46951,3,3,Website,4,1
+EMP-11472,Richard Miller,Male,Finance,Accountant,2022-12-06,,No,69329,3,2,LinkedIn,4,3
+EMP-11473,Mary Williams,Male,HR,HR Specialist,2023-05-19,,No,50073,4,3,Website,2,1
+EMP-11474,Joseph Brown,Male,Engineering,Data Scientist,2023-01-16,,No,66075,3,5,Indeed,4,4
+EMP-11475,John Davis,Male,Engineering,DevOps Engineer,2025-10-07,,No,73241,2,3,LinkedIn,2,6
+EMP-11476,Susan Brown,Female,Engineering,Engineering Manager,2024-03-20,,No,109395,3,3,Website,2,3
+EMP-11477,John Rodriguez,Female,HR,Recruiter,2025-01-15,,No,52097,4,3,LinkedIn,1,1
+EMP-11478,Richard Jones,Male,Sales,Sales Manager,2022-05-05,,No,85562,5,3,Referral,3,6
+EMP-11479,Patricia Miller,Female,Finance,Accountant,2021-03-16,,No,67812,4,4,Career Fair,2,0
+EMP-11480,James Williams,Male,Marketing,Marketing Manager,2024-07-24,,No,93611,2,3,Indeed,4,1
+EMP-11481,Charles Rodriguez,Female,Operations,Operations Manager,2025-11-03,,No,88135,3,5,Website,2,6
+EMP-11482,Sarah Brown,Male,Finance,Accountant,2024-08-15,,No,78634,3,3,Referral,4,5
+EMP-11483,James Davis,Female,Marketing,Marketing Manager,2021-01-04,,No,88001,3,2,Career Fair,4,1
+EMP-11484,Richard Rodriguez,Male,Sales,Sales Manager,2020-01-07,,No,91123,3,2,Career Fair,2,1
+EMP-11485,Barbara Garcia,Male,Sales,Sales Manager,2025-10-09,,No,94662,1,3,Referral,1,5
+EMP-11486,William Miller,Male,Operations,Operations Analyst,2024-06-12,,No,42908,2,4,Indeed,4,3
+EMP-11487,Karen Smith,Female,Engineering,Engineering Manager,2025-04-20,,No,101195,3,5,Website,2,1
+EMP-11488,Mary Garcia,Male,Finance,Finance Manager,2021-12-14,,No,102371,3,4,Website,3,4
+EMP-11489,Elizabeth Williams,Female,Finance,Financial Analyst,2025-03-09,2025-10-02,Yes,76312,3,2,Website,4,5
+EMP-11490,Sarah Rodriguez,Female,Sales,Account Executive,2025-07-27,2025-12-06,Yes,47240,2,5,Career Fair,4,3
+EMP-11491,Jessica Brown,Male,Sales,Account Executive,2023-11-05,,No,62790,3,2,Referral,4,3
+EMP-11492,Karen Rodriguez,Female,Marketing,Marketing Manager,2021-04-10,,No,87178,3,4,Website,2,6
+EMP-11493,Robert Garcia,Male,Marketing,Marketing Manager,2020-04-28,,No,90922,3,4,Website,2,5
+EMP-11494,Linda Garcia,Male,Operations,Operations Manager,2020-04-02,,No,97710,4,4,Referral,3,5
+EMP-11495,Joseph Martinez,Male,Sales,Account Executive,2021-01-22,,No,60030,3,4,Indeed,3,6
+EMP-11496,Barbara Jones,Female,Engineering,Engineering Manager,2023-12-02,,No,120307,3,2,Website,3,1
+EMP-11497,Linda Williams,Female,Marketing,Marketing Coordinator,2021-08-27,,No,56041,5,5,Website,3,3
+EMP-11498,Jennifer Jones,Male,Operations,Operations Manager,2021-08-02,,No,95120,4,4,Website,2,2
+EMP-11499,Richard Williams,Male,Marketing,Marketing Manager,2021-11-19,,No,92962,3,4,Indeed,1,1
